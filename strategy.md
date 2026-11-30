@@ -58,7 +58,7 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 
 ## TikTok (grapples.game, connected in Windsor 11-30, read + publish scopes)
 - Existing: "POV: you added a grappling hook" 226 views (avg 4.6s), "Can you survive wave 10?" 147 views.
-- Posting via Windsor is NOT possible: TikTok refuses video_url not on Windsor-verified domains (raw.githubusercontent refused 11-30), Windsor has no file upload for TikTok, and posts would be private until Windsor's app is approved. Owner can't use TikTok without VPN. => Do not try to post to TikTok. Only read its stats weekly. Re-check monthly whether Windsor added file upload.
+- Posting via Windsor is NOT possible: TikTok refuses video_url not on Windsor-verified domains (raw.githubusercontent refused 11-30), Windsor has no file upload for TikTok, and posts would be private until Windsor's app is approved. Owner can't use TikTok without VPN. => Do not try to post to TikTok. DO read its comments daily and reply/hide spam via Windsor (reply_to_comment / hide_comment work), and read its stats weekly. Owner may batch-upload to TikTok Studio via his Chrome + VPN (scheduled up to 10 days ahead) when he says 'VPN готов'. Re-check monthly whether Windsor added file upload.
 
 ## Notes for next runs
 - 2026-12-01 YouTube video (-yt) is ALREADY UPLOADED AND SCHEDULED by Claude via owner's Chrome/YouTube Studio for 12-01 20:00 Tashkent (https://youtube.com/shorts/V6t5zQoxFE). Do NOT upload it again. Still test one Windsor YouTube upload on 12-01 with the NEXT day's video to see if the rate-limit is gone.
