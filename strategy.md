@@ -32,7 +32,14 @@
 
 ## Gaps to close
 - On YouTube but not Instagram: "1 HP vs 14 enemies… squad arrived", "Pick the next skin A/B/C", "30 enemies vs 1 rocket launcher". Source files not available → re-create these concepts with the cloud pipeline and post to IG (and YT as a new cut).
-- On Instagram but not YouTube: short01 (YouTube upload was rate-limited on 11-30).
+- short01: owner uploaded it to YouTube himself on 11-30 — do NOT upload it again.
+
+## Per-platform content (owner's decision 11-30)
+Make a SEPARATE video for each platform every day, tuned to what wins there:
+- YouTube Shorts: short (8–14s), loopable, POV / one-line challenge title, action from frame 1, ends where it can loop. Winner so far: "POV: you added a grappling hook to your shooter" (9s, 428 views).
+- Instagram Reels: 15–22s, solo-dev story framing ("I made… / I added…"), on-screen text + caption, slightly more context. Winner so far: "I made a 3D browser shooter with a grappling hook" (19s, 1204 views, 13s avg watch).
+- Double down on winners: when a video clearly beats the platform average, make new variations of it (same hook, new footage) for that platform in the following days. Never re-upload the identical file.
+- Files: videos/YYYY-MM-DD-yt.mp4 and videos/YYYY-MM-DD-ig.mp4 (+ .txt with caption/title).
 
 ## Schedule
 - YouTube: upload early (~08:15 UTC) as private with publish_at 15:00 UTC (scheduled), because uploads later in the day hit "rate-limited".
@@ -50,4 +57,4 @@
 8. Can you beat wave 10? (with caption this time)
 
 ## Experiment log
-- 2026-11-30: short01 (rocket + MG, 22s, cloud-recorded). IG posted 15:01 UTC; YT rate-limited.
+- 2026-11-30: short01 (rocket + MG, 22s, cloud-recorded). IG posted 15:01 UTC via Windsor; YT via Windsor rate-limited 4x, owner uploaded it to YT manually.
