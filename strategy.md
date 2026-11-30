@@ -56,6 +56,10 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 7. Fail compilation: missed the hook
 8. Can you beat wave 10? (with caption this time)
 
+## TikTok (grapples.game, connected in Windsor 11-30, read + publish scopes)
+- Existing: "POV: you added a grappling hook" 226 views (avg 4.6s), "Can you survive wave 10?" 147 views.
+- Posting via Windsor is NOT possible: TikTok refuses video_url not on Windsor-verified domains (raw.githubusercontent refused 11-30), Windsor has no file upload for TikTok, and posts would be private until Windsor's app is approved. Owner can't use TikTok without VPN. => Do not try to post to TikTok. Only read its stats weekly. Re-check monthly whether Windsor added file upload.
+
 ## Notes for next runs
 - 2026-12-01 YouTube video (-yt) is ALREADY UPLOADED AND SCHEDULED by Claude via owner's Chrome/YouTube Studio for 12-01 20:00 Tashkent (https://youtube.com/shorts/V6t5zQoxFE). Do NOT upload it again. Still test one Windsor YouTube upload on 12-01 with the NEXT day's video to see if the rate-limit is gone.
 - 2026-12-01 videos are ALREADY MADE (videos/2026-12-01-yt.mp4 + .txt, videos/2026-12-01-ig.mp4 + .txt): morning run must NOT make new ones for 12-01 — just upload -yt (scheduled 15:00 UTC) and do stats/comments/backlog. New footage recorder for swings: tools/bot_swing.js (camera follows the hook anchor — much better rope/skyscraper shots than bot.js).
