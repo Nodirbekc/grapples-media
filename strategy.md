@@ -56,5 +56,10 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 7. Fail compilation: missed the hook
 8. Can you beat wave 10? (with caption this time)
 
+## Notes for next runs
+- 2026-12-01 videos are ALREADY MADE (videos/2026-12-01-yt.mp4 + .txt, videos/2026-12-01-ig.mp4 + .txt): morning run must NOT make new ones for 12-01 — just upload -yt (scheduled 15:00 UTC) and do stats/comments/backlog. New footage recorder for swings: tools/bot_swing.js (camera follows the hook anchor — much better rope/skyscraper shots than bot.js).
+- YouTube upload via Windsor returned "rate-limited" on every try 11-30 15:00–16:00 UTC (6 tries). If it still fails on 12-01 morning after 4 tries, send a support request with contact_windsor (category support, in English, include connector youtube, action upload_video, account 138336, error text) and note it here.
+
 ## Experiment log
 - 2026-11-30: short01 (rocket + MG, 22s, cloud-recorded). IG posted 15:01 UTC via Windsor; YT via Windsor rate-limited 4x, owner uploaded it to YT manually.
+- 2026-11-30 evening: made 12-01 pair from a swing-focused take. YT 11.5s loop "POV: your shooter has a GRAPPLING HOOK" (no end card, loops). IG 20.5s dev-story "I added a grappling hook… now you can grapple ANY building" + end card. Both use the new skyscraper-swing footage. Hypothesis: rope + skyscrapers in 1st second lowers skip rate vs ground-level rocket footage.
