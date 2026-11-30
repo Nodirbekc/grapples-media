@@ -57,6 +57,7 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 8. Can you beat wave 10? (with caption this time)
 
 ## Notes for next runs
+- 2026-12-01 YouTube video (-yt) is ALREADY UPLOADED AND SCHEDULED by Claude via owner's Chrome/YouTube Studio for 12-01 20:00 Tashkent (https://youtube.com/shorts/V6t5zQoxFE). Do NOT upload it again. Still test one Windsor YouTube upload on 12-01 with the NEXT day's video to see if the rate-limit is gone.
 - 2026-12-01 videos are ALREADY MADE (videos/2026-12-01-yt.mp4 + .txt, videos/2026-12-01-ig.mp4 + .txt): morning run must NOT make new ones for 12-01 — just upload -yt (scheduled 15:00 UTC) and do stats/comments/backlog. New footage recorder for swings: tools/bot_swing.js (camera follows the hook anchor — much better rope/skyscraper shots than bot.js).
 - YouTube upload via Windsor returned "rate-limited" on every try 11-30 15:00–16:00 UTC (6 tries). If it still fails on 12-01 morning after 4 tries, send a support request with contact_windsor (category support, in English, include connector youtube, action upload_video, account 138336, error text) and note it here.
 
