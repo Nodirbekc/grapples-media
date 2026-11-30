@@ -1,0 +1,53 @@
+# Grapples promo strategy (living doc, updated by the daily task)
+
+## Data as of 2026-11-30
+### Instagram (grapples.game)
+| Date (UTC) | Reel | Views | Avg watch | Skip <3s |
+|---|---|---|---|---|
+| 11-23 14:56 | "I made a 3D browser shooter with a grappling hook" (EN, 19s) | **1204** | 13.1s | 34% |
+| 11-23 14:58 | same, RU caption | 244 | 7.4s | 40% |
+| 11-24 15:26 | "Added a grappling hook… can't stop swinging" (8s) | 158 | 4.4s | 44% |
+| 11-25 17:25 | wave-10 phone clip, NO caption | 24 | 3.3s | 90% |
+| 11-27 17:13 | "1 hook. 30 enemies. 1 rocket." (14s) | 117 | 4.5s | 65% |
+| 11-30 15:01 | short01 "1 hook. 1 rocket." (22s) | new | | |
+
+### YouTube Shorts (Grapples)
+| Date (UTC) | Short | Views |
+|---|---|---|
+| 11-24 18:08 | POV: you added a grappling hook to your shooter (9s) | **428** |
+| 11-28 14:00 | 1 HP vs 14 enemies… then my squad arrived | 113 |
+| 11-26 14:00 | 30 enemies vs 1 rocket launcher | 111 |
+| 11-25 14:00 | Can you survive wave 10? (phone) | 93 |
+| 11-29 14:00 | Pick the next skin: A, B or C? | 90 |
+| 11-27 14:00 | How did I do this? | 89 |
+| 11-24 18:06 | Сделал свою 3D-стрелялку (RU) | 15 |
+| 11-24 18:04 | I made a 3D browser shooter (EN) | 13 |
+
+## What works so far
+- Solo-dev story framing ("I made… / I added a grappling hook…") is the top hook on BOTH platforms. Keep it in rotation.
+- The grappling hook must be visible in the first second. Static or wall shots = skip.
+- English beats Russian everywhere. Post in English.
+- A reel with no caption died (90% skip on IG). Always caption + on-screen hook text.
+- Same video does very differently per platform (IG winner flopped on YT and vice versa) → always post to BOTH, the algorithm decides.
+
+## Gaps to close
+- On YouTube but not Instagram: "1 HP vs 14 enemies… squad arrived", "Pick the next skin A/B/C", "30 enemies vs 1 rocket launcher". Source files not available → re-create these concepts with the cloud pipeline and post to IG (and YT as a new cut).
+- On Instagram but not YouTube: short01 (YouTube upload was rate-limited on 11-30).
+
+## Schedule
+- YouTube: upload early (~08:15 UTC) as private with publish_at 15:00 UTC (scheduled), because uploads later in the day hit "rate-limited".
+- Instagram: post ~14:45–15:15 UTC (EU evening / US daytime). Best IG reel so far went out at 14:56 UTC.
+- 1 new video per day on each platform. Data is still thin: re-check this every week.
+
+## Idea backlog (task picks one per day, adds new ones)
+1. "I made a browser game where you can grapple anything" (dev-story, hook in 1st second)
+2. 1 HP vs 14 enemies (re-create for IG)
+3. Pick the next weapon / skin: A, B or C? (comment bait)
+4. Sniper only challenge
+5. Boss fight in 15 seconds
+6. "This game is free and runs in your browser" + phone vs PC split screen
+7. Fail compilation: missed the hook
+8. Can you beat wave 10? (with caption this time)
+
+## Experiment log
+- 2026-11-30: short01 (rocket + MG, 22s, cloud-recorded). IG posted 15:01 UTC; YT rate-limited.
