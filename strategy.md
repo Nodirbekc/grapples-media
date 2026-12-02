@@ -96,3 +96,9 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - Comments 12-02: none new on IG / YT / TikTok.
 - 2026-12-02 evening (~14:50 UTC): IG posted 2026-12-02-ig (https://www.instagram.com/reel/Dgczi35BrHF/, media 18149686873591457). Comments: none new on IG / YT / TikTok (TikTok only our own link comment). Stats: YT 12-01 POV Short V-6t5zQoxFE 439 views in ~24h (new best, beats KtJv70K1LwA 429) — POV + swing-in-1st-second confirmed for YT; keep the POV loop format. YT 0 subs. IG 12-01 views 149 / reach 131, 0 followers. TikTok 1134 views (30d), 0 followers. Evening task tomorrow: post 2026-12-03-ig.
 - 12-02 YT check ~15:05 UTC: XHmAMI1kGa8 (floor is lava) exists on channel, scheduled 15:00Z; vidIQ didn't see it public yet (likely lag). Not re-uploaded. Morning run: confirm it's public; if still private, flag to owner.
+
+## NEW REQUIREMENT (owner, 2026-12-02 evening): 3 videos/day on EACH platform (IG, YT, TikTok), growing daily
+- Owner allows any times (same time or spread). Ideas: pick strong ones myself, no mistakes, no spam/fake boosting/foreign music/characters.
+- Owner wants me to use his browser + laptop (needed for TikTok: Studio via Chrome+VPN, and YT Studio). A scheduled cloud run has NO access to his computer. Needs: scheduled task set to "Require this computer" in the Claude desktop app (laptop on, app open, VPN for TikTok).
+- Plan: morning run makes 3 videos/day per platform (distinct hooks: 1 POV loop, 1 dev-story, 1 comment-bait/challenge), uploads YT via Windsor (private + publish_at, spread e.g. 08:00/12:00/15:00 UTC), IG via Windsor (immediate, evening spread), TikTok batch via Studio only when browser is available.
+- Windsor limits: IG API can't schedule posts; YT upload may rate-limit — cap 3 uploads/day, 2-min pauses.
