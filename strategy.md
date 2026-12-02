@@ -1,6 +1,6 @@
 # Grapples promo strategy (living doc, updated by the daily task)
 
-## Data as of 2026-12-01 (Windsor, last 30d)
+## Data as of 2026-12-02 08:30 UTC (Windsor IG, vidIQ/Windsor YT, last 30d)
 ### Instagram (grapples.game)
 | Date (UTC) | Reel | Views | Avg watch | Skip <3s |
 |---|---|---|---|---|
@@ -9,23 +9,28 @@
 | 11-24 15:26 | "Added a grappling hook… can't stop swinging" (8s) | 158 | 4.4s | 44% |
 | 11-25 17:25 | wave-10 phone clip, NO caption | 24 | 3.3s | 90% |
 | 11-27 17:13 | "1 hook. 30 enemies. 1 rocket." (14s) | 117 | 4.5s | 65% |
-| 11-30 15:01 | short01 "1 hook. 1 rocket." (22s) | 130 | 6.9s | 66% |
+| 11-30 15:01 | short01 "1 hook. 1 rocket." (22s) | 132 | 6.8s | 65% |
+| 12-01 14:48 | "I added a grappling hook… grapple ANY building" (20.5s) | 148 | 5.8s | 56% |
 
 ### YouTube Shorts (Grapples)
 | Date (UTC) | Short | Views |
 |---|---|---|
-| 11-24 18:08 | POV: you added a grappling hook to your shooter (9s) | **428** |
+| 12-01 15:00 | POV: your shooter has a GRAPPLING HOOK (12s, V-6t5zQoxFE) | **436** (in 17h!) |
+| 11-24 18:08 | POV: you added a grappling hook to your shooter (9s) | **429** |
+| 12-02 15:00 | POV: the floor is LAVA but you have a GRAPPLING HOOK (XHmAMI1kGa8) | scheduled |
+| 12-03 15:00 | POV: scared of heights… but you have a GRAPPLING HOOK (DBTy7eGQaDE) | scheduled |
 | 11-28 14:00 | 1 HP vs 14 enemies… then my squad arrived | 113 |
 | 11-26 14:00 | 30 enemies vs 1 rocket launcher | 111 |
 | 11-25 14:00 | Can you survive wave 10? (phone) | 93 |
-| 11-29 14:00 | Pick the next skin: A, B or C? | 90 |
-| 11-30 15:27 | short01 "1 hook. 1 rocket. How many…" (owner upload) | 90 |
-| 12-01 15:00 | POV: your shooter has a GRAPPLING HOOK (scheduled via Studio, V-6t5zQoxFE) | pending |
+| 11-29 14:00 | Pick the next skin: A, B or C? | 92 |
+| 11-30 15:27 | short01 "1 hook. 1 rocket. How many…" (owner upload) | 93 |
 | 11-27 14:00 | How did I do this? | 89 |
 | 11-24 18:06 | Сделал свою 3D-стрелялку (RU) | 15 |
 | 11-24 18:04 | I made a 3D browser shooter (EN) | 13 |
 
 ## What works so far
+- YT: "POV: … GRAPPLING HOOK" is a proven formula — 2 of 2 tries hit ~430 views (4–5x every other Short). Everything else on YT sits at ~90–110. Keep POV + GRAPPLING HOOK in every YT title/hook until it stops working; vary the POV situation (lava, heights, …).
+- IG: since 11-23 no reel beat ~160 views; the plain 11-23 hook "I made a 3D browser shooter with a grappling hook" is still the only IG hit (34% skip). 12-01 swing-footage variant got skip down to 56% (vs 65% for rocket footage) but not views.
 - Rocket/ground footage (11-27, 11-30) = ~65% skip on IG vs 34–44% for grappling-hook dev-story reels. Lead with the hook/swing, not rockets.
 - Solo-dev story framing ("I made… / I added a grappling hook…") is the top hook on BOTH platforms. Keep it in rotation.
 - The grappling hook must be visible in the first second. Static or wall shots = skip.
@@ -61,6 +66,9 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 9. (12-01, vidIQ IG outliers) "Watch this twice and you could be the reason my game finds its players" / "Stay 20 seconds and you'll change my life" — solo-dev appeal hook + looping montage (desktopfactory 124x, liquidsquident 43x median). Try on IG next.
 10. (12-01, YT outliers: "scared of heights", "Bro is in the rafters", "Descending the leg") — height/vertigo hook: "Don't watch this if you're scared of heights" with top-of-skyscraper swing footage. Try on YT.
 11. Genre-mashup hook: "Spider-Man movement but it's a shooter" style — NO brand names on screen; use "what if a shooter had swinging like a superhero?".
+12. (12-02, vidIQ IG outliers: playmoonrite 23x "I'm a gamedev. Be honest…", kennethchanny 10x "watch to the end… helping a solo indie dev", zotenhold 25x "gamers will watch 15 seconds of my indie game") — IG first-3s text: "I'm a solo dev. Be honest — would you play this?" over looping swing footage, no end card (loop). Try on IG 12-04.
+13. (12-02, YT outlier "Watch this if you're scared of heights" 180K/6x) — confirmed vertigo hook; if 12-03 heights POV beats 400, make "POV: you look down…" with camera pitched straight down at the street mid-swing (needs bot tweak: P.pitch=-1.2 during swing).
+14. YT POV series ideas for next days: "POV: you're late for school but you have a GRAPPLING HOOK", "POV: the elevator is broken…", "POV: you dropped your phone off the roof…".
 
 ## TikTok (grapples.game, connected in Windsor 11-30, read + publish scopes)
 - Existing: "POV: you added a grappling hook" 226 views (avg 4.6s), "Can you survive wave 10?" 147 views.
@@ -75,6 +83,7 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 
 ## Yandex Games
 - 2026-12-01: WebSearch "Grapples yandex.ru/games" — not found in the Yandex Games catalog.
+- 2026-12-02: WebSearch "Grapples yandex.ru/games" — still not found (only Yandex Games help pages).
 
 ## Experiment log
 - 2026-11-30: short01 (rocket + MG, 22s, cloud-recorded). IG posted 15:01 UTC via Windsor; YT via Windsor rate-limited 4x, owner uploaded it to YT manually.
@@ -83,3 +92,5 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - Comments 12-01: no new comments needing a reply on IG / YT / TikTok.
 - Windsor is on TRIAL plan (force_refresh unavailable).
 - 2026-12-01 evening: IG posted 2026-12-01-ig 14:48 UTC (https://www.instagram.com/reel/DgaOvjPCROO/). Windsor YouTube upload_video WORKS again (1st try, 14:50 UTC): 2026-12-02-yt uploaded as XHmAMI1kGa8, private, publish_at 2026-12-02T15:00Z — do NOT upload 12-02-yt again; morning run only makes 12-03 videos and uploads 12-03-yt scheduled 15:00 UTC. Rate-limit was probably morning-only/temporary; ticket 61135588 can be ignored. 12-01 YT Short published 15:00 UTC, correct id V-6t5zQoxFE (https://youtube.com/shorts/V-6t5zQoxFE). Comments: none new on IG/YT/TikTok. Stats: YT channel 0 subs, best Short still KtJv70K1LwA 428; IG followers ~0, latest reels 117–132 views; TikTok 1133 views total (30d), 0 followers. YT data via Windsor lags ~2 days: use vidiq_channel_videos channelId UCT_I29pXpECXNSfF1MEP60Q for fresh public counts.
+- 2026-12-02 morning (08:15 UTC): made 12-03 pair from a new bot_swing take on v12 (48s, 7 fps virtual, 40s after dedupe; usable swing segments 11–18.5, 33–36.5, 5–8.5, 20.5–22). YT 11s loop "POV: scared of heights / but you have a GRAPPLING HOOK" (POV winner x vidIQ heights outlier), beat.py 140bpm +5 seed23. IG 20s = remake of the 11-23 IG winner hook on new footage: "I made a 3D browser shooter / with a GRAPPLING HOOK" → "solo dev · 0 budget · 1 hook" → "swing off ANY building" → "shoot mid-air" → end card "FREE · no download · would you play this? · link in bio", beat.py 118bpm 0 seed4. Text placed at y≈560–700 (below the HUD radio box — earlier y=300 overlapped it). Windsor upload_video 12-03-yt worked 1st try at 08:25 UTC: DBTy7eGQaDE, private, publish_at 2026-12-03T15:00Z (12-02 slot already taken by XHmAMI1kGa8). Evening task: post 2026-12-02-ig today; 2026-12-03-ig tomorrow. Next morning: make 12-04 pair, upload 12-04-yt for 12-04 15:00Z.
+- Comments 12-02: none new on IG / YT / TikTok.
