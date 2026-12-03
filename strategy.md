@@ -1,6 +1,6 @@
 # Grapples promo strategy (living doc, updated by the daily task)
 
-## Data as of 2026-12-02 08:30 UTC (Windsor IG, vidIQ/Windsor YT, last 30d)
+## Data as of 2026-12-03 08:30 UTC (older rows from 12-02 table) (Windsor IG, vidIQ/Windsor YT, last 30d)
 ### Instagram (grapples.game)
 | Date (UTC) | Reel | Views | Avg watch | Skip <3s |
 |---|---|---|---|---|
@@ -10,14 +10,16 @@
 | 11-25 17:25 | wave-10 phone clip, NO caption | 24 | 3.3s | 90% |
 | 11-27 17:13 | "1 hook. 30 enemies. 1 rocket." (14s) | 117 | 4.5s | 65% |
 | 11-30 15:01 | short01 "1 hook. 1 rocket." (22s) | 132 | 6.8s | 65% |
-| 12-01 14:48 | "I added a grappling hook… grapple ANY building" (20.5s) | 148 | 5.8s | 56% |
+| 12-01 14:48 | "I added a grappling hook… grapple ANY building" (20.5s) | 161 | 5.7s | 56% |
+| 12-02 14:48 | "I'm building a 3D shooter ALONE…" (19s) | 98 | 3.9s | **71%** (worst w/ caption) |
+| 12-03 ~08:20 | "I made a 3D browser shooter with a GRAPPLING HOOK" remake (20s, media 18136061062828573) | new | | |
 
 ### YouTube Shorts (Grapples)
 | Date (UTC) | Short | Views |
 |---|---|---|
-| 12-01 15:00 | POV: your shooter has a GRAPPLING HOOK (12s, V-6t5zQoxFE) | **436** (in 17h!) |
+| 12-01 15:00 | POV: your shooter has a GRAPPLING HOOK (12s, V-6t5zQoxFE) | **440** |
 | 11-24 18:08 | POV: you added a grappling hook to your shooter (9s) | **429** |
-| 12-02 15:00 | POV: the floor is LAVA but you have a GRAPPLING HOOK (XHmAMI1kGa8) | scheduled |
+| 12-02 15:00 | POV: the floor is LAVA but you have a GRAPPLING HOOK (XHmAMI1kGa8) | 138 (17h) — weaker |
 | 12-03 15:00 | POV: scared of heights… but you have a GRAPPLING HOOK (DBTy7eGQaDE) | scheduled |
 | 11-28 14:00 | 1 HP vs 14 enemies… then my squad arrived | 113 |
 | 11-26 14:00 | 30 enemies vs 1 rocket launcher | 111 |
@@ -54,6 +56,11 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - Instagram: post ~14:45–15:15 UTC (EU evening / US daytime). Best IG reel so far went out at 14:56 UTC.
 - 1 new video per day on each platform. Data is still thin: re-check this every week.
 
+## What we learned 12-03
+- YT: POV works but the situation matters: "your shooter has a GRAPPLING HOOK" 440 vs "floor is LAVA" 138 in 17h. Plain/relatable POV > gimmick. 12-04 tests 3 hooks (POV late-for-school / solo-dev honest / don't-touch-ground countdown) at 09/12/15 UTC → compare.
+- IG: "I'm building … ALONE" hook = 71% skip; "I added a grappling hook…" 56%. Lead with the HOOK MECHANIC in the first words, not "solo dev". 12-04 ig2 tests idea 12 ("I'm a solo dev. Be honest") once; if skip >65%, drop solo-dev-first openers on IG.
+- TikTok (30d): 1232 views, 0 followers; 12-01 POV avg watch 6.2s (best), 12-02 short01 2.4s → POV swing >> rocket on TikTok too.
+
 ## Idea backlog (task picks one per day, adds new ones)
 1. "I made a browser game where you can grapple anything" (dev-story, hook in 1st second)
 2. 1 HP vs 14 enemies (re-create for IG)
@@ -68,7 +75,9 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 11. Genre-mashup hook: "Spider-Man movement but it's a shooter" style — NO brand names on screen; use "what if a shooter had swinging like a superhero?".
 12. (12-02, vidIQ IG outliers: playmoonrite 23x "I'm a gamedev. Be honest…", kennethchanny 10x "watch to the end… helping a solo indie dev", zotenhold 25x "gamers will watch 15 seconds of my indie game") — IG first-3s text: "I'm a solo dev. Be honest — would you play this?" over looping swing footage, no end card (loop). Try on IG 12-04.
 13. (12-02, YT outlier "Watch this if you're scared of heights" 180K/6x) — confirmed vertigo hook; if 12-03 heights POV beats 400, make "POV: you look down…" with camera pitched straight down at the street mid-swing (needs bot tweak: P.pitch=-1.2 during swing).
-14. YT POV series ideas for next days: "POV: you're late for school but you have a GRAPPLING HOOK", "POV: the elevator is broken…", "POV: you dropped your phone off the roof…".
+15. (12-03) "Don't touch the ground" countdown 10→0 on screen as a recurring series: 'Day 2: 20 seconds', 'Day 3: 30 seconds' (series = return viewers). Used 12-04 yt3/tt3.
+16. (12-03) "Rate this swing 1–10" comment bait (used 12-04 ig3); variants: 'Rate my map 1–10', 'Which building should I add next? A/B'.
+14. YT POV series ideas for next days (12-04 used 'late for school'): "POV: you're late for school but you have a GRAPPLING HOOK", "POV: the elevator is broken…", "POV: you dropped your phone off the roof…".
 
 ## TikTok (grapples.game, connected in Windsor 11-30, read + publish scopes)
 - Existing: "POV: you added a grappling hook" 226 views (avg 4.6s), "Can you survive wave 10?" 147 views.
@@ -82,6 +91,7 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - YouTube upload via Windsor returned "rate-limited" on every try 11-30 15:00–16:00 UTC (6 tries). If it still fails on 12-01 morning after 4 tries, send a support request with contact_windsor (category support, in English, include connector youtube, action upload_video, account 138336, error text) and note it here.
 
 ## Yandex Games
+- 2026-12-03: WebSearch — still not on yandex.ru/games.
 - 2026-12-01: WebSearch "Grapples yandex.ru/games" — not found in the Yandex Games catalog.
 - 2026-12-02: WebSearch "Grapples yandex.ru/games" — still not found (only Yandex Games help pages).
 
@@ -102,3 +112,11 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - Owner wants me to use his browser + laptop (needed for TikTok: Studio via Chrome+VPN, and YT Studio). A scheduled cloud run has NO access to his computer. Needs: scheduled task set to "Require this computer" in the Claude desktop app (laptop on, app open, VPN for TikTok).
 - Plan: morning run makes 3 videos/day per platform (distinct hooks: 1 POV loop, 1 dev-story, 1 comment-bait/challenge), uploads YT via Windsor (private + publish_at, spread e.g. 08:00/12:00/15:00 UTC), IG via Windsor (immediate, evening spread), TikTok batch via Studio only when browser is available.
 - Windsor limits: IG API can't schedule posts; YT upload may rate-limit — cap 3 uploads/day, 2-min pauses.
+
+## 2026-12-03 morning run (08:15–09:00 UTC)
+- New pipeline: scratch edit.py (JSON spec → segments + drawtext + beat.py + end card; tt=true → 720p, bitrate fit to ≤3.3 MB). Countdown text: %{eif:max(0,min(10,ceil(10.4-t))):d}. Two bot_swing takes of 60s on v12 (single process, ~7.6 fps, 52s/49s usable). Wall/dark frames to avoid: A 13-15, 27-29, 31-33, 35-37; B 9-11, 17-21, 25-27, 31-33, 35-37, 39-41, 43-45.
+- Made 12-04 x9 (videos/2026-12-04-yt1..3, ig1..3, tt1..3 + .txt), all raw links 200. 3 frames each checked.
+- YT uploaded via Windsor 1st try each: yt1 U0wq7JdEtsQ (09:00Z "POV late for school"), yt2 nU_zbKbDDmI (12:00Z "I'm a solo dev. Be honest"), yt3 JqI2sjRiN84 (15:00Z "Don't touch the ground 10s"). All private + publish_at 2026-12-04. Do NOT re-upload.
+- IG: posted 2026-12-03-ig ~08:20 UTC (media 18136061062828573). There are no 12-03 ig2/ig3 files (old 1/day naming). Evening task 12-04: post 2026-12-04-ig2 and -ig3 (spread, ~14:45 and ~17:00 UTC); next morning run posts 2026-12-04-ig1? NO — morning 12-04 posts 2026-12-04-ig1 (today's ig1 rule).
+- TikTok: no browser tools in this cloud run → TikTok queue WAITING: 2026-12-04-tt1/tt2/tt3 committed, not posted. Owner must enable 'Require this computer' + VPN for TikTok Studio batch upload. Evening report: mention in ONE line.
+- Comments 12-03: no new on IG/YT/TikTok (counts unchanged).
