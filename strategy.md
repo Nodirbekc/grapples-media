@@ -120,3 +120,9 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - IG: posted 2026-12-03-ig ~08:20 UTC (media 18136061062828573). There are no 12-03 ig2/ig3 files (old 1/day naming). Evening task 12-04: post 2026-12-04-ig2 and -ig3 (spread, ~14:45 and ~17:00 UTC); morning run 12-04 posts 2026-12-04-ig1 and makes 12-05 x9.
 - TikTok: no browser tools in this cloud run → TikTok queue WAITING: 2026-12-04-tt1/tt2/tt3 committed, not posted. Owner must enable 'Require this computer' + VPN for TikTok Studio batch upload. Evening report: mention in ONE line.
 - Comments 12-03: no new on IG/YT/TikTok (counts unchanged).
+
+## 2026-12-03 evening run (~14:50–15:10 UTC)
+- IG rolling scheme (decided 12-03 evening, to hit 3/day): files are made a day ahead, so EVENING runs post the NEXT day's ig2 + ig3 (made that morning), MORNING runs post that day's ig1. Today: 12-03-ig (morning) + 2026-12-04-ig2 14:50Z (https://www.instagram.com/reel/DgfYXHhqIhH/, media 17977268457196178) . 2026-12-04-ig3: create_video_post timed out (180s) twice at 15:05 and 15:15Z, NOT on the feed (checked). => 12-04 morning posts 2026-12-04-ig1 AND ig3 (check feed first, 15 min apart); 12-04 evening posts 2026-12-05-ig2/ig3. If timeouts repeat, re-encode to a smaller file.
+- YT: today's DBTy7eGQaDE scheduled 15:00Z (not re-uploaded). 12-04 x3 already scheduled. YT has 1 Short today; from 12-04 it's 3/day.
+- Comments 12-03 evening: none new on IG / YT / TikTok.
+- Stats: IG 0 followers; 12-03 morning reel 120 views/104 reach (~6h), 12-02 106. YT 0 subs, V-6t5zQoxFE 442, XHmAMI1kGa8 140. TikTok 1232 views (30d), 0 views on 12-02, 0 followers — TikTok queue (12-04-tt1..3) still waiting for owner's browser.
