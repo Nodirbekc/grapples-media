@@ -1,6 +1,6 @@
 # Grapples promo strategy (living doc, updated by the daily task)
 
-## Data as of 2026-12-03 08:30 UTC (older rows from 12-02 table) (Windsor IG, vidIQ/Windsor YT, last 30d)
+## Data as of 2026-12-04 08:20 UTC (older rows from 12-02 table) (Windsor IG, vidIQ/Windsor YT, last 30d)
 ### Instagram (grapples.game)
 | Date (UTC) | Reel | Views | Avg watch | Skip <3s |
 |---|---|---|---|---|
@@ -12,7 +12,9 @@
 | 11-30 15:01 | short01 "1 hook. 1 rocket." (22s) | 132 | 6.8s | 65% |
 | 12-01 14:48 | "I added a grappling hook… grapple ANY building" (20.5s) | 161 | 5.7s | 56% |
 | 12-02 14:48 | "I'm building a 3D shooter ALONE…" (19s) | 98 | 3.9s | **71%** (worst w/ caption) |
-| 12-03 ~08:20 | "I made a 3D browser shooter with a GRAPPLING HOOK" remake (20s, media 18136061062828573) | new | | |
+| 12-03 08:18 | "I made a 3D browser shooter with a GRAPPLING HOOK" remake (20s) | 123 | 6.6s | 64% |
+| 12-03 14:49 | 12-04-ig2 "I'm a solo dev. Be honest" | 111 | 4.5s | 69% → solo-dev-first opener DROPPED on IG |
+| 12-04 ~08:20 | 12-04-ig1 POV "finally added a grappling hook" (media 17959396326291276) | new | | |
 
 ### YouTube Shorts (Grapples)
 | Date (UTC) | Short | Views |
@@ -20,7 +22,7 @@
 | 12-01 15:00 | POV: your shooter has a GRAPPLING HOOK (12s, V-6t5zQoxFE) | **440** |
 | 11-24 18:08 | POV: you added a grappling hook to your shooter (9s) | **429** |
 | 12-02 15:00 | POV: the floor is LAVA but you have a GRAPPLING HOOK (XHmAMI1kGa8) | 138 (17h) — weaker |
-| 12-03 15:00 | POV: scared of heights… but you have a GRAPPLING HOOK (DBTy7eGQaDE) | scheduled |
+| 12-03 15:00 | POV: scared of heights… but you have a GRAPPLING HOOK (DBTy7eGQaDE) | **248 in 17h** (2nd-best pace) |
 | 11-28 14:00 | 1 HP vs 14 enemies… then my squad arrived | 113 |
 | 11-26 14:00 | 30 enemies vs 1 rocket launcher | 111 |
 | 11-25 14:00 | Can you survive wave 10? (phone) | 93 |
@@ -77,6 +79,9 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 13. (12-02, YT outlier "Watch this if you're scared of heights" 180K/6x) — confirmed vertigo hook; if 12-03 heights POV beats 400, make "POV: you look down…" with camera pitched straight down at the street mid-swing (needs bot tweak: P.pitch=-1.2 during swing).
 15. (12-03) "Don't touch the ground" countdown 10→0 on screen as a recurring series: 'Day 2: 20 seconds', 'Day 3: 30 seconds' (series = return viewers). Used 12-04 yt3/tt3.
 16. (12-03) "Rate this swing 1–10" comment bait (used 12-04 ig3); variants: 'Rate my map 1–10', 'Which building should I add next? A/B'.
+17. (12-04) "Name my game — WRONG answers only" comment bait (used 12-05 ig3). Variant: 'Guess what this game is called'.
+18. (12-04) Look-down footage: tools/bot_down (bot_swing + pitch -0.75 mid-swing, recipe in log 12-04) — use for every heights hook.
+19. (12-04) "Count the grapples" comment bait (used 12-05 yt3); variant 'I grappled X buildings in 10s — beat it'.
 14. YT POV series ideas for next days (12-04 used 'late for school'): "POV: you're late for school but you have a GRAPPLING HOOK", "POV: the elevator is broken…", "POV: you dropped your phone off the roof…".
 
 ## TikTok (grapples.game, connected in Windsor 11-30, read + publish scopes)
@@ -91,6 +96,7 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - YouTube upload via Windsor returned "rate-limited" on every try 11-30 15:00–16:00 UTC (6 tries). If it still fails on 12-01 morning after 4 tries, send a support request with contact_windsor (category support, in English, include connector youtube, action upload_video, account 138336, error text) and note it here.
 
 ## Yandex Games
+- 2026-12-04: WebSearch — still not on yandex.ru/games.
 - 2026-12-03: WebSearch — still not on yandex.ru/games.
 - 2026-12-01: WebSearch "Grapples yandex.ru/games" — not found in the Yandex Games catalog.
 - 2026-12-02: WebSearch "Grapples yandex.ru/games" — still not found (only Yandex Games help pages).
@@ -126,3 +132,12 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - YT: today's DBTy7eGQaDE scheduled 15:00Z (not re-uploaded). 12-04 x3 already scheduled. YT has 1 Short today; from 12-04 it's 3/day.
 - Comments 12-03 evening: none new on IG / YT / TikTok.
 - Stats: IG 0 followers; 12-03 morning reel 120 views/104 reach (~6h), 12-02 106. YT 0 subs, V-6t5zQoxFE 442, XHmAMI1kGa8 140. TikTok 1232 views (30d), 0 views on 12-02, 0 followers — TikTok queue (12-04-tt1..3) still waiting for owner's browser.
+
+## 2026-12-04 morning run (~08:15–08:40 UTC)
+- Stats: YT heights POV DBTy7eGQaDE 248 views in 17h (vs lava 138) → heights/vertigo hook confirmed; V-6t5zQoxFE 444. IG: all reels since 11-23 at 106–161; solo-dev-first openers 69–71% skip → dropped on IG. TikTok 30d: 12-01 93 views (6.2s avg), 12-02 89, 12-03 59; 0 new comments.
+- IG: posted 2026-12-04-ig1 (media 17959396326291276). 2026-12-04-ig3 post was BLOCKED by the session's permission classifier (not by Instagram) → NOT posted. Evening task: post 2026-12-04-ig3 + 2026-12-05-ig2 (or ig2+ig3 of 12-05 if 12-04-ig3 is judged stale; never re-post 12-04-ig1/ig2).
+- Made 12-05 x9 (two new 60s takes on v12: A=bot_swing, B=bot_swing + camera pitch -0.75 during swing frames 10–26 = look-down). Good segments A 5-8, 27-29, 33-35, 43-46, 47-49, 50-52; B 18-24, 27-29, 33-35, 39-42, 44-47, 51-55. Hooks: yt1 POV elevator broken, yt2 'I made a game where you can grapple ANY building', yt3 'How many buildings did I grapple? COUNT'; ig1 grapple ANY building dev-story, ig2 'Don't watch if scared of heights' (look-down), ig3 'Name my game WRONG answers only'; tt1 POV scared of heights, tt2 dev-story, tt3 'Don't touch the ground 15s, Day 2' countdown. Raw links 200; 3 frames each checked.
+- YT uploaded 1st try each (no rate-limit): yt1 R2nY_wskwjU 09:00Z, yt2 NKYd8ZwSOgk 12:00Z, yt3 slPfDeM0b0U 15:00Z, all 2026-12-05, private+publish_at. Do NOT re-upload.
+- TikTok: no browser in cloud run → queue WAITING: 2026-12-04-tt1..3 and 2026-12-05-tt1..3 (6 files). Evening report: one line.
+- Comments: none new on IG / YT / TikTok.
+- Edit pipeline (scratch, recreate each run): JSON spec {segs:[[A|B,start,end]], texts:[[txt,t0,t1,y,size,color]], end:[[txt,size,color]], count:N, tt:bool, music:[bpm,shift,seed]} → ffmpeg trim/concat, scale 1080x1920 (tt 720x1280, bitrate fit ≤3.3MB), drawtext Inter-Black via textfile (no emoji), box black@0.45, end card = drawbox black@0.6 last 3s. Text lines ≤22 chars at size 66–76.
