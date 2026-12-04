@@ -141,3 +141,9 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - TikTok: no browser in cloud run → queue WAITING: 2026-12-04-tt1..3 and 2026-12-05-tt1..3 (6 files). Evening report: one line.
 - Comments: none new on IG / YT / TikTok.
 - Edit pipeline (scratch, recreate each run): JSON spec {segs:[[A|B,start,end]], texts:[[txt,t0,t1,y,size,color]], end:[[txt,size,color]], count:N, tt:bool, music:[bpm,shift,seed]} → ffmpeg trim/concat, scale 1080x1920 (tt 720x1280, bitrate fit ≤3.3MB), drawtext Inter-Black via textfile (no emoji), box black@0.45, end card = drawbox black@0.6 last 3s. Text lines ≤22 chars at size 66–76.
+
+## 2026-12-04 evening run (~14:47–15:15 UTC)
+- IG: posted 2026-12-04-ig3 14:49Z (https://www.instagram.com/reel/Dgh9F7HPaST/, media 17981448938930809) and 2026-12-05-ig2 ~15:05Z (https://www.instagram.com/reel/Dgh-id7iGr0/, media 18401886856161742). Both 1st try, no timeout (13.5 MB file OK). IG today = 3 (ig1 morning + 2 evening). 12-05 morning: post 2026-12-05-ig1 (+ig3 if time); 12-05 evening: 2026-12-05-ig3 (if not posted) + 2026-12-06-ig2. Never re-post 12-04-ig1/2/3 or 12-05-ig2.
+- YT: U0wq7JdEtsQ (09Z) 76 views, nU_zbKbDDmI "I'm a solo dev. Be honest" (12Z) **421 views in ~3h, 2 comments** = best pace ever on YT. JqI2sjRiN84 (15Z) not yet visible in vidIQ (lag, uploaded in morning) — not re-uploaded. Insight: solo-dev "be honest, would you play" hook flops on IG (69% skip) but wins on YT + drives comments → keep 1 solo-dev/comment-bait Short per day on YT.
+- Comments: replied to 2 on YT (nU_zbKbDDmI: @sushi339, @FitszyNotHorror) via Windsor youtube reply_to_comment (vidIQ reply fails: no channel connected in vidIQ). IG: 0 comments. TikTok: only our own link comment.
+- Stats: IG 0 followers; reels 106–161 views. YT 0 subs (per earlier), latest Shorts 76/421. TikTok 1324 views 30d (+92 vs yesterday), 0 followers. TikTok queue still waiting (12-04-tt1..3, 12-05-tt1..3): no browser in cloud run.
