@@ -9,3 +9,4 @@
 5. Edit 1080x1920 with drawtext (Inter Black/Bold), hook text first 3s, end card last 3.5s.
 6. Commit to videos/, public URL = https://raw.githubusercontent.com/Nodirbekc/grapples-media/main/videos/<file>
 7. Post via Windsor: YouTube upload_video, Instagram create_video_post.
+8. tools/edit.py <spec.json> <out.mp4>: JSON spec editor (see strategy log 12-04 for the format); expects A.mp4/B.mp4 in /home/claude/work.
