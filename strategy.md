@@ -166,3 +166,11 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - IG: posted 2026-12-05-ig1 (media 18133166992698410). Evening 12-05: post 2026-12-05-ig3 + 2026-12-06-ig2. Morning 12-06: 2026-12-06-ig1.
 - TikTok: no browser in this cloud run → queue WAITING: 2026-12-04-tt1..3, 12-05-tt1..3, 12-06-tt1..3 (9 files). Evening report: one line.
 - Yandex Games 12-05: WebSearch — still not on yandex.ru/games.
+
+## 2026-12-05 evening run (~14:47–15:10 UTC)
+- IG: posted 2026-12-05-ig3 14:49Z (https://www.instagram.com/reel/Dgkh-Nqhrj-/, media 17977167879154470) and 2026-12-06-ig2 15:04Z (https://www.instagram.com/reel/Dgkjvj_hPD3/, media 18112392223907381). Both 1st try. IG today = 3. 12-06 morning: post 2026-12-06-ig1; 12-06 evening: 2026-12-06-ig3 + 2026-12-07-ig2. Never re-post 12-05-ig1/ig3 or 12-06-ig2.
+- YT: today's R2nY_wskwjU (elevator POV) 1136 views, NKYd8ZwSOgk (grapple ANY building) 867 in ~3h = best day ever (~+2150/day, channel total ~5.7k). slPfDeM0b0U (15Z) not yet in vidIQ (lag, same as 12-04) — scheduled, NOT re-uploaded. nU_zbKbDDmI 1040/13 comments.
+- IG: heights 'Don't watch if scared' reel 895 views/835 reach (7x others) → heights/look-down is THE IG hook; account views 12-04 687. Still 0 followers, 0 comments.
+- Comments: YT replied to @joshua18figone51 ('no'). Others already answered. IG 0, TikTok only our own link comment. No spam.
+- TikTok: 12-01..03 98/92/75, 12-04 0 (nothing posted since 12-03), 0 followers. Queue 12-04/05/06 tt1..3 (9 files) waiting — no browser in cloud run.
+- Next: morning 12-06 make 12-07 x9 with ≥2 heights/look-down hooks for IG, keep elevator/building POV + solo-dev bait on YT.
