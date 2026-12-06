@@ -1,6 +1,6 @@
 # Grapples promo strategy (living doc, updated by the daily task)
 
-## Data as of 2026-12-05 08:15 UTC (IG/YT rows updated 12-05) (older rows from 12-02 table) (Windsor IG, vidIQ/Windsor YT, last 30d)
+## Data as of 2026-12-06 08:15 UTC (IG/YT rows updated 12-06) (older rows from 12-02 table) (Windsor IG, vidIQ/Windsor YT, last 30d)
 ### Instagram (grapples.game)
 | Date (UTC) | Reel | Views | Avg watch | Skip <3s |
 |---|---|---|---|---|
@@ -16,15 +16,21 @@
 | 12-03 14:49 | 12-04-ig2 "I'm a solo dev. Be honest" | 111 | 4.5s | 69% → solo-dev-first opener DROPPED on IG |
 | 12-04 08:14 | 12-04-ig1 POV "finally added a grappling hook" | 123 | 4.2s | 56% |
 | 12-04 14:48 | 12-04-ig3 "Rate this swing 1–10" | 126 | 3.9s | 56% |
-| 12-04 15:01 | 12-05-ig2 "Don't watch if scared of heights" (look-down) | **437** | 4.7s | **52%** → 2nd-best IG ever: HEIGHTS hook wins on IG too |
-| 12-05 08:20 | 12-05-ig1 "grapple ANY building" (media 18133166992698410) | new | | |
+| 12-04 15:01 | 12-05-ig2 "Don't watch if scared of heights" (look-down) | **917** | 4.5s | 56% → 2nd-best IG ever: HEIGHTS hook wins on IG |
+| 12-05 08:21 | 12-05-ig1 "grapple ANY building" | 133 | 4.8s | 55% |
+| 12-05 14:49 | 12-05-ig3 "Name my game WRONG answers only" | 117 | 3.9s | 65% → comment-bait w/o heights flops on IG |
+| 12-05 15:04 | 12-06-ig2 "POV: you look down mid-swing" | **351** (17h) | 5.6s | **46%** (best skip since 11-23) |
+| 12-06 08:15 | 12-06-ig1 "game for people NOT scared of heights" (media 18116111141177605) | new | | |
 
 ### YouTube Shorts (Grapples)
 | Date (UTC) | Short | Views |
 |---|---|---|
-| 12-04 12:00 | I'm a solo dev. Be honest — would you play this? (nU_zbKbDDmI) | **931 / 11 comments** (best ever; comments partly 'AI slop / rough') |
-| 12-04 15:00 | Don't touch the ground for 10 seconds (JqI2sjRiN84) | **604** (2nd best) |
-| 12-04 09:00 | POV: late for school… GRAPPLING HOOK (U0wq7JdEtsQ) | 138 |
+| 12-04 12:00 | I'm a solo dev. Be honest — would you play this? (nU_zbKbDDmI) | **1246 / 15 comments** (best ever; comments partly 'AI slop / rough') |
+| 12-05 09:00 | POV: the elevator is broken… GRAPPLING HOOK (R2nY_wskwjU) | **1157** |
+| 12-05 12:00 | I made a game where you can grapple ANY building (NKYd8ZwSOgk) | **1121** |
+| 12-05 15:00 | How many buildings did I grapple? Count (slPfDeM0b0U) | 176 → count-bait weak |
+| 12-04 15:00 | Don't touch the ground for 10 seconds (JqI2sjRiN84) | **645** |
+| 12-04 09:00 | POV: late for school… GRAPPLING HOOK (U0wq7JdEtsQ) | 227 / 3 comments |
 | 12-01 15:00 | POV: your shooter has a GRAPPLING HOOK (12s, V-6t5zQoxFE) | **446** |
 | 11-24 18:08 | POV: you added a grappling hook to your shooter (9s) | **429** |
 | 12-02 15:00 | POV: the floor is LAVA but you have a GRAPPLING HOOK (XHmAMI1kGa8) | 138 (17h) — weaker |
@@ -91,6 +97,8 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 20. (12-05) Answer-the-critics dev-story: "People call my game 'AI slop'. Fair. Here's what I fixed" — reply-to-comment video (YT allows comment-sticker style), honest, shows a before/after. Needs a new game build with a visible fix; use when owner ships v13.
 21. (12-05) "Rate my game 1–10, be brutal" (doubles the 931-view 'be honest' Short; used 12-06 yt2). Variant for IG: 'What's the WORST part of my game?'.
 22. (12-05) "What do I add next? A) wall-run B) jetpack C) wingsuit" vote (used 12-06 ig3) — if comments come, tell owner the winner as a real feature request.
+23. (12-06) 'Would you jump? YES or NO' heights comment-bait with look-down footage (used 12-07 ig3) — heights + binary vote, cheapest comment.
+24. (12-06) Relatable-floor POV family that won on YT (elevator 1157): 'forgot your keys on the 40th floor' (used 12-07 yt1/tt1); next: 'POV: pizza delivery to the 60th floor', 'POV: fire alarm on the 50th floor'.
 14. YT POV series ideas for next days (12-04 used 'late for school'): "POV: you're late for school but you have a GRAPPLING HOOK", "POV: the elevator is broken…", "POV: you dropped your phone off the roof…".
 
 ## TikTok (grapples.game, connected in Windsor 11-30, read + publish scopes)
@@ -174,3 +182,14 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - Comments: YT replied to @joshua18figone51 ('no'). Others already answered. IG 0, TikTok only our own link comment. No spam.
 - TikTok: 12-01..03 98/92/75, 12-04 0 (nothing posted since 12-03), 0 followers. Queue 12-04/05/06 tt1..3 (9 files) waiting — no browser in cloud run.
 - Next: morning 12-06 make 12-07 x9 with ≥2 heights/look-down hooks for IG, keep elevator/building POV + solo-dev bait on YT.
+
+## 2026-12-06 morning run (~08:14–08:45 UTC)
+- vidIQ: OUT OF CREDITS (paid tools fail) → YT stats via Windsor youtube video_view_count (fields: video, video_title, video_view_count, video_comment_count; comments: comment_video_id). Works fine, no owner action needed.
+- Stats: YT top = solo-dev 'be honest' 1246/15c, elevator POV 1157, 'grapple ANY building' 1121, don't-touch-ground 645; count-bait 176. IG: heights reel 917, look-down POV 351 with 46% skip; non-heights reels 117–133. TikTok: 12-04 1 view, 12-05 0 (nothing posted since 12-03), 0 followers.
+- IG: posted 2026-12-06-ig1 (media 18116111141177605). Evening 12-06: post 2026-12-06-ig3 + 2026-12-07-ig2. Morning 12-07: 2026-12-07-ig1 (+ ig3 in evening with 12-08-ig2).
+- Made 12-07 x9 from two new 60s takes on v12 (A=bot_swing ~7.8fps, B=bot_down: pitch -0.75 at swing frames 10–26 via sed on bot_swing). Good segs A 2.5-7.5, 10-13.5, 20-25, 36-43, 44-53; B 13-19, 27-40 (look-down 29-33, 39-41.5), 43-47.5. Hooks: yt1 POV forgot keys 40th floor, yt2 'I made this game ALONE. Be honest: fun or boring?', yt3 Don't touch the ground Day 3 14s; ig1 'Don't watch if scared of heights PART 2', ig2 'I added a look-down camera… scared of my own game', ig3 'Would you jump? YES or NO'; tt1 POV keys, tt2 heights look-down, tt3 Don't touch the ground Day 4 15s. Raw links 200; 3 frames each checked.
+- YT uploaded 1st try: yt1 cMI4XpMxwto 09:00Z, yt2 gfupPmJhdww 12:00Z, yt3 Tjul4cI79ns 15:00Z (all 2026-12-07, private+publish_at). Do NOT re-upload.
+- Comments: none new on YT (all 6 recent top-level already answered), IG 0, TikTok only our own link comment.
+- TikTok: no browser in this cloud run → queue WAITING: 2026-12-04..12-07 tt1..3 (12 files). Evening report: one line.
+- Yandex Games 12-06: WebSearch — still not on yandex.ru/games.
+- Recorder setup each run: rec.py from tools with paths → /home/claude/work (vt.js + bot as argv[6]), local.html = game with three r128 from npm and Playgama bridge script line removed.
