@@ -193,3 +193,11 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - TikTok: no browser in this cloud run → queue WAITING: 2026-12-04..12-07 tt1..3 (12 files). Evening report: one line.
 - Yandex Games 12-06: WebSearch — still not on yandex.ru/games.
 - Recorder setup each run: rec.py from tools with paths → /home/claude/work (vt.js + bot as argv[6]), local.html = game with three r128 from npm and Playgama bridge script line removed.
+
+## 2026-12-06 evening run (~14:47–15:06 UTC)
+- IG: posted 2026-12-06-ig3 14:48Z (https://www.instagram.com/reel/DgnGsIBytZ-/, media 18131499688904475) and 2026-12-07-ig2 15:04Z (https://www.instagram.com/reel/DgnIfhCNHWf/, media 18199607350400149). Both 1st try. IG today = 3. 12-07 morning: post 2026-12-07-ig1; 12-07 evening: 2026-12-07-ig3 + 2026-12-08-ig2. Never re-post 12-06-ig1/ig3 or 12-07-ig2.
+- YT: today's tsrl39CmmhU (POV 50 floors) 312, AKXa6Vgru40 (solo dev rate 1-10) 334, I0oTTL7Vjms (15Z) scheduled, 0 yet. Channel total ~7.1k (+~1.4k vs 12-05 evening), subscribers 2 (first subs!). 12-07 x3 scheduled.
+- IG: account views 12-05 1092 (record day), 12-04 687; 30d ~4.2k; 12-06-ig1 'NOT scared of heights' 141 reach (~7h) — heights in caption but no look-down footage hook → weaker than look-down reels. Still 0 followers, 0 comments.
+- Comments: none new on YT (all answered), IG 0, TikTok only our own link comment. No spam.
+- TikTok: 0 views 12-05/12-06, 0 followers; queue 12-04..12-07 tt1..3 (12 files) waiting — no browser in cloud run.
+- Windsor note: force_refresh not available on TRIAL plan (cached data is fine).
