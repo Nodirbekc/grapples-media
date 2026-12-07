@@ -215,3 +215,11 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - Comments: none new on YT (only answered ones), IG 0, TikTok no new posts.
 - TikTok: no browser in this cloud run → queue WAITING: 2026-12-04..12-08 tt1..3 (15 files). Evening report: one line.
 - Yandex Games 12-07: WebSearch — still not on yandex.ru/games.
+
+## 2026-12-07 evening run (~14:48–15:05 UTC)
+- IG: posted 2026-12-07-ig3 14:48Z (media 18003870771111042). IG today = 3. 2026-12-08-ig2: create_video_post timed out (180s) at 15:04Z, NOT on feed at 15:09Z (cache 2 min); retry blocked (duplicate risk). => 12-08 MORNING: check feed for caption '50 floors up. 1 rope. I built this game alone' — if absent post 2026-12-08-ig2, then 15 min later 2026-12-08-ig1. 12-08 evening: 2026-12-08-ig3 + 2026-12-09-ig2. Never re-post 12-07-ig1/ig3.
+- YT: all 3 of today on channel: cMI4XpMxwto (POV keys 40th floor) 182, gfupPmJhdww ('made ALONE, fun or boring?') 262 / 4 comments, Tjul4cI79ns (Day 3, 15Z) scheduled. Channel total ~7.9k (+~0.8k vs 12-06 evening) — slower day: POV + countdown weaker than 12-05's elevator/any-building. 12-08 x3 scheduled.
+- Comments: YT replied 3 on gfupPmJhdww (@solarnova-051 'AI made it?', @SozzoeGD 'bad copy of Redmatch 2', @Bockwursteis_yt 'did you use AI') — honest: AI tools helped, solo, early build, asked what to fix. 'AI' accusation is now the #1 comment theme. IG 0, TikTok only our link comment. No spam.
+- IG: account views 12-06 506, 12-07 169 (partial); 12-07-ig1 heights Part 2 168 views (~7h) — sequel weaker than original 918. Followers 0.
+- TikTok: 0 views 12-06/12-07, 0 followers; queue 12-04..12-08 tt1..3 (15 files) waiting — no browser in cloud run.
+- vidIQ still out of credits (Windsor covers YT stats/comments).
