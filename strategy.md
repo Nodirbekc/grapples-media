@@ -1,6 +1,6 @@
 # Grapples promo strategy (living doc, updated by the daily task)
 
-## Data as of 2026-12-06 08:15 UTC (IG/YT rows updated 12-06) (older rows from 12-02 table) (Windsor IG, vidIQ/Windsor YT, last 30d)
+## Data as of 2026-12-07 08:20 UTC (see 12-07 morning log for newest IG/YT numbers) (IG/YT rows updated 12-06) (older rows from 12-02 table) (Windsor IG, vidIQ/Windsor YT, last 30d)
 ### Instagram (grapples.game)
 | Date (UTC) | Reel | Views | Avg watch | Skip <3s |
 |---|---|---|---|---|
@@ -19,8 +19,11 @@
 | 12-04 15:01 | 12-05-ig2 "Don't watch if scared of heights" (look-down) | **917** | 4.5s | 56% → 2nd-best IG ever: HEIGHTS hook wins on IG |
 | 12-05 08:21 | 12-05-ig1 "grapple ANY building" | 133 | 4.8s | 55% |
 | 12-05 14:49 | 12-05-ig3 "Name my game WRONG answers only" | 117 | 3.9s | 65% → comment-bait w/o heights flops on IG |
-| 12-05 15:04 | 12-06-ig2 "POV: you look down mid-swing" | **351** (17h) | 5.6s | **46%** (best skip since 11-23) |
-| 12-06 08:15 | 12-06-ig1 "game for people NOT scared of heights" (media 18116111141177605) | new | | |
+| 12-05 15:04 | 12-06-ig2 "POV: you look down mid-swing" | **425** | 5.6s | **46%** (best skip since 11-23) |
+| 12-06 08:15 | 12-06-ig1 "game for people NOT scared of heights" (media 18116111141177605) | 184 | 5.9s | 47% |
+| 12-06 14:48 | 12-06-ig3 "What do I add next? A/B/C" | 114 | 3.3s | **76%** → A/B/C vote flops on IG |
+| 12-06 15:04 | 12-07-ig2 "I added a look-down camera… scared of my own game" | 135 | 5.6s | 48% |
+| 12-07 08:15 | 12-07-ig1 "Don't watch if scared of heights PART 2" (media 18122240276077723) | new | | |
 
 ### YouTube Shorts (Grapples)
 | Date (UTC) | Short | Views |
@@ -99,6 +102,8 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 22. (12-05) "What do I add next? A) wall-run B) jetpack C) wingsuit" vote (used 12-06 ig3) — if comments come, tell owner the winner as a real feature request.
 23. (12-06) 'Would you jump? YES or NO' heights comment-bait with look-down footage (used 12-07 ig3) — heights + binary vote, cheapest comment.
 24. (12-06) Relatable-floor POV family that won on YT (elevator 1157): 'forgot your keys on the 40th floor' (used 12-07 yt1/tt1); next: 'POV: pizza delivery to the 60th floor', 'POV: fire alarm on the 50th floor'.
+25. (12-07) 'How high would you swing? 10/50/100 floors' heights number-bait (used 12-08 ig3). Next: 'POV: your Wi-Fi only works on the roof' (relatable-floor POV), 'POV: the fire alarm on the 50th floor'.
+26. (12-07) Doubling YT winner 'I'm a solo dev. Would you play this?' as 'YES or NO' (used 12-08 yt2/tt3) and heights outlier title 'Don't watch this if you're scared of heights' on YT (12-08 yt3).
 14. YT POV series ideas for next days (12-04 used 'late for school'): "POV: you're late for school but you have a GRAPPLING HOOK", "POV: the elevator is broken…", "POV: you dropped your phone off the roof…".
 
 ## TikTok (grapples.game, connected in Windsor 11-30, read + publish scopes)
@@ -201,3 +206,12 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - Comments: none new on YT (all answered), IG 0, TikTok only our own link comment. No spam.
 - TikTok: 0 views 12-05/12-06, 0 followers; queue 12-04..12-07 tt1..3 (12 files) waiting — no browser in cloud run.
 - Windsor note: force_refresh not available on TRIAL plan (cached data is fine).
+
+## 2026-12-07 morning run (~08:14–08:40 UTC)
+- Stats: YT elevator POV 1233, solo-dev 'be honest' 1240/15c, 'grapple ANY building' 1124, don't-touch 10s 673, BUT 'Day 2' 93 → countdown series dropped on YT (not repeated 12-08). POV 50 floors 334, rate 1-10 342. IG: heights look-down 918 & 425; 12-06-ig3 A/B/C vote 76% skip (worst) → no A/B/C votes on IG. TikTok: 12-04 1, 12-05 8, 12-06 0 views (nothing posted), 0 followers.
+- IG: posted 2026-12-07-ig1 (media 18122240276077723). Evening 12-07: post 2026-12-07-ig3 + 2026-12-08-ig2. Morning 12-08: 2026-12-08-ig1.
+- Made 12-08 x9 from two new 60s takes on v12 (A=bot_swing, B=bot_down; ~6–7 fps). Good segs A 5.5-7.5, 15-16.8, 18-19.8, 29-31 (street from above), 32-33.8, 35.6-38.5, 46.8-49.5; B 11-12.8, 18-22.8, 27-28.8, 31-34.5, 37-41.5 (look-down), 46-48.8, 50-52. Hooks: yt1 POV pizza delivery 60th floor, yt2 'I'm a solo dev. Would you play this? YES or NO', yt3 'Don't watch this if you're scared of heights'; ig1 'POV: you look down mid-swing Part 2', ig2 '50 floors up. 1 rope. I built this ALONE', ig3 'How high would you swing? 10/50/100'; tt1 POV pizza, tt2 heights, tt3 solo-dev YES/NO. Raw 200; 3 frames each checked (fixed wall-first frames).
+- YT uploaded 1st try: yt1 wJKQOAPEHEE 09:00Z, yt2 Yws42UFr0nA 12:00Z, yt3 nDfl1jOkaaQ 15:00Z (all 2026-12-08, private+publish_at). Do NOT re-upload.
+- Comments: none new on YT (only answered ones), IG 0, TikTok no new posts.
+- TikTok: no browser in this cloud run → queue WAITING: 2026-12-04..12-08 tt1..3 (15 files). Evening report: one line.
+- Yandex Games 12-07: WebSearch — still not on yandex.ru/games.
