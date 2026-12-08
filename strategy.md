@@ -23,11 +23,16 @@
 | 12-06 08:15 | 12-06-ig1 "game for people NOT scared of heights" (media 18116111141177605) | 184 | 5.9s | 47% |
 | 12-06 14:48 | 12-06-ig3 "What do I add next? A/B/C" | 114 | 3.3s | **76%** → A/B/C vote flops on IG |
 | 12-06 15:04 | 12-07-ig2 "I added a look-down camera… scared of my own game" | 135 | 5.6s | 48% |
-| 12-07 08:15 | 12-07-ig1 "Don't watch if scared of heights PART 2" (media 18122240276077723) | new | | |
+| 12-07 08:15 | 12-07-ig1 "Don't watch if scared of heights PART 2" (media 18122240276077723) | 173 | 4.0s | 63% → heights sequel weak |
+| 12-07 14:48 | 12-07-ig3 'Would you jump? YES or NO' | 118 | 4.5s | 58% |
+| 12-08 ~08:10 | 12-08-ig2 '50 floors up. 1 rope. built ALONE' (media 18007207599039390) | new | | |
+| 12-08 08:23 | 12-08-ig1 'POV look down Part 2' (media 18087608171707930) | new | | |
 
 ### YouTube Shorts (Grapples)
 | Date (UTC) | Short | Views |
 |---|---|---|
+| 12-07 12:00 | I made this game ALONE. Be honest — fun or boring? (gfupPmJhdww) | **831 / 9 comments in ~1 day** → solo-dev 'be honest' = YT winner x2 |
+| 12-07 09:00 / 15:00 | POV keys 40th floor (cMI4XpMxwto) / Don't touch Day 3 (Tjul4cI79ns) | 214 / 277 |
 | 12-04 12:00 | I'm a solo dev. Be honest — would you play this? (nU_zbKbDDmI) | **1246 / 15 comments** (best ever; comments partly 'AI slop / rough') |
 | 12-05 09:00 | POV: the elevator is broken… GRAPPLING HOOK (R2nY_wskwjU) | **1157** |
 | 12-05 12:00 | I made a game where you can grapple ANY building (NKYd8ZwSOgk) | **1121** |
@@ -104,6 +109,8 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 24. (12-06) Relatable-floor POV family that won on YT (elevator 1157): 'forgot your keys on the 40th floor' (used 12-07 yt1/tt1); next: 'POV: pizza delivery to the 60th floor', 'POV: fire alarm on the 50th floor'.
 25. (12-07) 'How high would you swing? 10/50/100 floors' heights number-bait (used 12-08 ig3). Next: 'POV: your Wi-Fi only works on the roof' (relatable-floor POV), 'POV: the fire alarm on the 50th floor'.
 26. (12-07) Doubling YT winner 'I'm a solo dev. Would you play this?' as 'YES or NO' (used 12-08 yt2/tt3) and heights outlier title 'Don't watch this if you're scared of heights' on YT (12-08 yt3).
+27. (12-08) 'Every comment = 1 floor higher' comment-bait series (used 12-09 yt3/ig3): next days 'Today: floor 60/70…' with reply-video naming the floor = returning viewers.
+28. (12-08) 'Don't look down. (you will)' — reverse-psychology heights hook, look-down footage first frame (used 12-09 ig1/tt2). Also 'I made this game ALONE. Roast it' (used 12-09 yt2/tt3) doubling the 831/1242 'be honest' winners.
 14. YT POV series ideas for next days (12-04 used 'late for school'): "POV: you're late for school but you have a GRAPPLING HOOK", "POV: the elevator is broken…", "POV: you dropped your phone off the roof…".
 
 ## TikTok (grapples.game, connected in Windsor 11-30, read + publish scopes)
@@ -118,6 +125,7 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - YouTube upload via Windsor returned "rate-limited" on every try 11-30 15:00–16:00 UTC (6 tries). If it still fails on 12-01 morning after 4 tries, send a support request with contact_windsor (category support, in English, include connector youtube, action upload_video, account 138336, error text) and note it here.
 
 ## Yandex Games
+- 2026-12-08: WebSearch — still not on yandex.ru/games.
 - 2026-12-05: WebSearch — still not on yandex.ru/games.
 - 2026-12-04: WebSearch — still not on yandex.ru/games.
 - 2026-12-03: WebSearch — still not on yandex.ru/games.
@@ -223,3 +231,11 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - IG: account views 12-06 506, 12-07 169 (partial); 12-07-ig1 heights Part 2 168 views (~7h) — sequel weaker than original 918. Followers 0.
 - TikTok: 0 views 12-06/12-07, 0 followers; queue 12-04..12-08 tt1..3 (15 files) waiting — no browser in cloud run.
 - vidIQ still out of credits (Windsor covers YT stats/comments).
+
+## 2026-12-08 morning run (~08:00–08:25 UTC)
+- !! Windsor YouTube now: 'daily upload limit for this team: 1 upload a day' (resets midnight PT = 08:00 UTC). Only 2026-12-09-yt1 uploaded: T080AmDeB9k, publish 2026-12-09 09:00Z. yt2 (Roast it) + yt3 (Every comment = 1 floor) NOT uploaded — next morning runs: upload 1/day from the backlog of made yt files (oldest unuploaded first, publish_at next free slot), or 3/day if owner upgrades Windsor / connects YouTube in vidIQ (vidiq_social_account_list = 0 accounts; vidIQ social_post publish is free and also supports TikTok). Owner notified once.
+- Stats: YT gfupPmJhdww 'ALONE be honest' 831/9c (winner), elevator 1233, any building 1236, POV keys 214, Day 3 277. IG: 12-07-ig1 heights Part 2 173 (63% skip), 12-07-ig3 YES/NO 118. TikTok 12-04..07: 1/8/3/0 views, 0 followers.
+- IG: 2026-12-08-ig2 was NOT on feed → posted now (media 18007207599039390), then 2026-12-08-ig1 (18087608171707930). Evening 12-08: 2026-12-08-ig3 + 2026-12-09-ig2. Morning 12-09: 2026-12-09-ig1.
+- Made 12-09 x9 from 2 new 60s takes on v12 (A=bot_swing 7.8fps, B=bot_down 9fps). Good openers A30.3, A44.3, B43.3, B47.9; walls B24.5-26, A24 start, A16 start. Hooks: yt1 POV elevator broken AGAIN 99th floor, yt2 'made ALONE. Roast it', yt3 'Every comment = 1 floor higher'; ig1 "Don't look down. (you will)", ig2 'I built a whole city… just to swing off it', ig3 'Every comment = 1 floor higher'; tt1 POV elevator, tt2 Don't look down, tt3 Roast it. Raw 200, 3 frames each checked.
+- Comments: YT replied @alenaweinberger6550 ('boring but…') on gfupPmJhdww. IG 0, TikTok nothing new.
+- TikTok: no browser in this cloud run → queue WAITING: 2026-12-04..12-09 tt1..3 (18 files). Evening report: one line.
