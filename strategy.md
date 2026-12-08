@@ -239,3 +239,10 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - Made 12-09 x9 from 2 new 60s takes on v12 (A=bot_swing 7.8fps, B=bot_down 9fps). Good openers A30.3, A44.3, B43.3, B47.9; walls B24.5-26, A24 start, A16 start. Hooks: yt1 POV elevator broken AGAIN 99th floor, yt2 'made ALONE. Roast it', yt3 'Every comment = 1 floor higher'; ig1 "Don't look down. (you will)", ig2 'I built a whole city… just to swing off it', ig3 'Every comment = 1 floor higher'; tt1 POV elevator, tt2 Don't look down, tt3 Roast it. Raw 200, 3 frames each checked.
 - Comments: YT replied @alenaweinberger6550 ('boring but…') on gfupPmJhdww. IG 0, TikTok nothing new.
 - TikTok: no browser in this cloud run → queue WAITING: 2026-12-04..12-09 tt1..3 (18 files). Evening report: one line.
+
+## 2026-12-08 evening run (~14:47–15:05 UTC)
+- IG: posted 2026-12-08-ig3 14:48Z (media 18661856362025840) and 2026-12-09-ig2 15:04Z (media 18390312370237555), both 1st try. IG today = 3. Morning 12-09: post 2026-12-09-ig1; evening 12-09: 2026-12-09-ig3 + 2026-12-10-ig2. Never re-post 12-08-ig1/ig2/ig3 or 12-09-ig2.
+- YT: all 3 of today on channel: wJKQOAPEHEE (POV pizza 60th floor) 83, Yws42UFr0nA (solo dev YES/NO) 395 in ~3h, nDfl1jOkaaQ (heights, 15Z) scheduled. Channel total 8489 (+~0.6k vs 12-07 evening), subs 2. T080AmDeB9k scheduled 12-09 09Z. Solo-dev hook keeps winning on YT, POV variants fading (83–215).
+- IG: account views 12-07 290, 12-08 255 (partial); 30d ~5.2k. 12-08-ig2 'built ALONE' 139, 12-08-ig1 POV look down Part 2 119. FIRST follower (1). Look-down sequels fading (~120–170) → need a new IG hook format.
+- Comments: YT no new (all 4 recent answered), IG 0, TikTok only our link comment. No spam.
+- TikTok: 12-07/12-08 0 views, 0 followers; queue 12-04..12-09 tt1..3 (18 files) waiting — no browser in cloud run.
