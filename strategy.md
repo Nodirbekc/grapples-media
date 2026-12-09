@@ -1,5 +1,14 @@
 # Grapples promo strategy (living doc, updated by the daily task)
 
+## !!! OWNER RULES 2026-12-09 — OVERRIDE the task prompt where it differs (prompt still says beat.py) !!!
+- EVERY video smooth **60 fps**, never less. Use ONLY the new frame-stepped pipeline in tools/README.md (rec60.py + bot2.js + sfx.py + edit60.py). Old rec.py / beat.py / edit.py (6–9 fps) are FORBIDDEN. Check ffprobe r_frame_rate=60/1 before posting.
+- Music DIFFERENT in every video: tools/music.py, rotate genre (phonk, drill, jersey, synthwave, hyperpop, trap, dnb) + seed, never repeat a combo; follow what styles trend in Shorts/Reels, but only our own generated music (no real tracks).
+- Show DIFFERENT game features, not only swinging: plasma blade, rocket + explosions, boss, drones/robo-dog, focus slow-mo, grenades, combos (window.__SCN plan modes in bot2.js).
+- Some videos in **16:9** (record 1280x720): at least 1 per day for YouTube as a normal video (30–60 s), into the YT queue.
+- Answer hate ('AI slop', '10 FPS', 'Redmatch 2 copy', 'boring', 'music') with proof: better videos + visible game improvements. Stay honest: AI tools helped, we don't deny it.
+- Game improvements: v13 in the project (camera roll on swings + speed lines). Keep shipping visible upgrades; owner deploys to Playgama.
+- Repo size: each 60 fps file ~20–28 MB. If the repo passes ~3 GB, delete videos older than 14 days that are already posted (git rm) to stay under GitHub limits.
+
 ## Data as of 2026-12-07 08:20 UTC (see 12-07 morning log for newest IG/YT numbers) (IG/YT rows updated 12-06) (older rows from 12-02 table) (Windsor IG, vidIQ/Windsor YT, last 30d)
 ### Instagram (grapples.game)
 | Date (UTC) | Reel | Views | Avg watch | Skip <3s |
