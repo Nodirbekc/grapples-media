@@ -26,7 +26,7 @@ STY = {
     "calm":    dict(speed=1.0,  pitch=0.0,  hp=80,  lp=11000, presence=1.2, drive=1.1, rev=0.05),
 }
 def bw(x, fc, sr, kind):
-    b, a = butter(2, fc / (sr / 2), kind); return lfilter(b, a, x)
+    b, a = butter(2, min(fc, 0.95 * sr / 2) / (sr / 2), kind); return lfilter(b, a, x)
 def synth(text, voice="am_puck", style="hype", lang="en-us"):
     from kokoro_onnx import Kokoro
     st = STY.get(style, STY["calm"])
