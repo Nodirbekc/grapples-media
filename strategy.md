@@ -262,3 +262,11 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - Comments: YT replied @БомжС-Дробовиком ('don't like that music') on wJKQOAPEHEE. IG 0, TikTok none.
 - Made 12-10 x9 from 2 new 60s takes on v12 (A bot_swing 7fps 49.5s, B bot_down 8.4fps 56s). Good segs A 6-8, 11-19, 27.5-30, 31-33, 37-39, 42-45; B 13-17, 19-20, 23-24, 27-28, 39-40, 47-51 (street from above), 53-55. A27.0-27.5 = dark wall. Hooks: yt1/tt1 POV Wi-Fi only on the roof; yt2/tt3/ig2 AI slop honest; yt3/ig3 Name a game with BETTER swinging; ig1/tt2 Day 1 until 1,000 players. Calmer beats 92–112 bpm. Raw 200, 3 frames each checked (fixed 2 dark openers).
 - TikTok: no browser in this cloud run → queue WAITING: 2026-12-04..12-10 tt1..3 (21 files). Evening report: one line.
+
+## 2026-12-09 evening run (~14:50–15:10 UTC)
+- IG: posted 2026-12-09-ig3 (media 18102880724434927) and 2026-12-10-ig2 15:04Z (media 18452488762192033). IG today = 3. Morning 12-10: post 2026-12-10-ig1; evening 12-10: 2026-12-10-ig3 + 2026-12-11-ig2. Never re-post 12-09-ig1/ig2/ig3 or 12-10-ig2.
+- YT: today on channel T080AmDeB9k (POV elevator AGAIN) 59, D6SQ_YfK468 ('made ALONE. Roast it') 747/6c in ~3h → solo-dev/roast = clear winner again; POV sequels dead (59–121). 12-09-yt3 upload as public refused (Windsor 1 upload/day, 0 left) — 1 attempt only. Channel total ~10.4k views (+~1.9k vs 12-08 evening). vidIQ out of credits.
+- !! Comment '10 FPS' on Roast video: our clips are recorded at 6–9 fps and LOOK laggy. Next morning runs: record takes at higher fps (≥24–30, lower resolution/headless GPU flags if needed) or interpolate (ffmpeg minterpolate) before cutting. This is likely hurting retention on all platforms.
+- Comments: YT replied 3 on D6SQ_YfK468 (@yeieiiye 10 FPS/AI slop, @KINGZYVR 'we know it's ai', @user-qf3lj1xz6v 'game is ia') — honest: AI tools helped, one dev, asked what to fix. IG 0, TikTok 0. No spam.
+- IG: account views 12-08 502, 12-09 164 (partial); followers 1. Reels 12-08/09: 104–165 each.
+- TikTok 12-03..08: 75/1/8/3/4/0 views, 0 followers; queue 12-04..12-10 tt1..3 (21 files) waiting — no browser in cloud run.
