@@ -8,7 +8,7 @@ async def main(html, bot, out, secs, w, h, setup, pre=2.5):
         await ctx.add_init_script(path=__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)),"vt60.js")); await ctx.add_init_script(path=bot)
         pg = await ctx.new_page()
         pg.on("pageerror", lambda e: print("ERR", e))
-        await pg.goto("file://"+html); await pg.wait_for_timeout(3000); await pg.add_style_tag(content="#hookHint,#lockHint,#radio{display:none!important}")
+        await pg.goto("file://"+html); await pg.wait_for_timeout(3000); await pg.add_style_tag(content="#hookHint,#lockHint,#radio,div[style*=\"top: 24%\"],div[style*=\"top:24%\"]{display:none!important}")
         await pg.evaluate(setup or "window.__grp.startEndless(1)")
         await pg.wait_for_timeout(800)
         await pg.evaluate("window.__vt.on(); window.__bot.start()"); await pg.evaluate("window.__vt.step(%d)" % int(pre*60))
@@ -23,4 +23,4 @@ async def main(html, bot, out, secs, w, h, setup, pre=2.5):
         print("done", n, "frames in", round(time.time()-t0,1), "s")
         await ctx.close(); await b.close()
 a=sys.argv
-asyncio.run(main(a[1], a[2], a[3], float(a[4]), int(a[5]), int(a[6]), a[7] if len(a)>7 else None))
+asyncio.run(main(a[1], a[2], a[3], float(a[4]), int(a[5]), int(a[6]), a[7] if len(a)>7 else None, float(a[8]) if len(a)>8 else 2.5))
