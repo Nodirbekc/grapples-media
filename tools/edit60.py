@@ -40,7 +40,18 @@ m = sp.get("music")
 mus = os.path.join(tmp, "m.wav")
 run(["python3", "-I", os.path.join(TOOLS, "music.py"), mus, str(total + 0.5), m.get("genre", "phonk"), str(m.get("seed", 0))])
 inputs += ["-i", mus]
-fc.append(f"[{n}:a]volume={m.get('vol',0.55)}[mu];[sfx]volume={sp.get('sfx_vol',0.9)}[sx];[mu][sx]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[ao]")
+vos = sp.get("vo", [])
+if vos:
+    import numpy as np, soundfile as sf
+    sys.path.insert(0, TOOLS); from voice import synth
+    SRV = 24000; track = np.zeros(int(SRV * (total + 1)))
+    for v_ in vos:
+        a_, sr_ = synth(v_["text"], v_.get("voice", "am_puck"), v_.get("style", "hype"), v_.get("lang", "en-us"))
+        i_ = int(v_["t"] * SRV); j_ = min(len(track), i_ + len(a_)); track[i_:j_] += a_[:j_ - i_] * v_.get("gain", 1.0)
+    vop = os.path.join(tmp, "vo.wav"); sf.write(vop, track.astype(np.float32), SRV); inputs += ["-i", vop]
+    fc.append(f"[{n+1}:a]aresample=44100,volume={sp.get('vo_vol',1.5)},asplit=2[vo1][vo2];[{n}:a]volume={m.get('vol',0.55)}[mu0];[mu0][vo1]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=250[mu];[sfx]volume={sp.get('sfx_vol',0.9)}[sx];[mu][sx][vo2]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.95[ao]")
+else:
+    fc.append(f"[{n}:a]volume={m.get('vol',0.55)}[mu];[sfx]volume={sp.get('sfx_vol',0.9)}[sx];[mu][sx]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[ao]")
 crf = sp.get("crf", 18)
 cmd = ["ffmpeg", "-v", "error", "-y"] + inputs + ["-filter_complex", ";".join(fc), "-map", "[vo]", "-map", "[ao]", "-t", str(total),
        "-c:v", "libx264", "-preset", "medium", "-crf", str(crf), "-profile:v", "high", "-pix_fmt", "yuv420p", "-r", "60",

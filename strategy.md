@@ -7,6 +7,9 @@
 - Some videos in **16:9** (record 1280x720): at least 1 per day for YouTube as a normal video (30–60 s), into the YT queue.
 - Answer hate ('AI slop', '10 FPS', 'Redmatch 2 copy', 'boring', 'music') with proof: better videos + visible game improvements. Stay honest: AI tools helped, we don't deny it.
 - Game improvements: v13 in the project (camera roll on swings + speed lines). Keep shipping visible upgrades; owner deploys to Playgama.
+- Voiceover with emotion in most videos (tools/voice.py, styles hype/epic/shock/whisper/cocky/calm, rotate voices).
+- Edits: 1–2 LONG continuous shots (bot3.js), no jumpy multi-cuts — owner said the old cut-up flight looked weird.
+- References: owner sent example promo videos in IG DM with nodirbek_.akhmedov (Windsor can't read DMs). When a browser on his laptop is available or he attaches them, study them and log learnings under '## References'.
 - Repo size: each 60 fps file ~20–28 MB. If the repo passes ~3 GB, delete videos older than 14 days that are already posted (git rm) to stay under GitHub limits.
 
 ## Data as of 2026-12-07 08:20 UTC (see 12-07 morning log for newest IG/YT numbers) (IG/YT rows updated 12-06) (older rows from 12-02 table) (Windsor IG, vidIQ/Windsor YT, last 30d)

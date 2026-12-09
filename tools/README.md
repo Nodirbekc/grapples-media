@@ -2,6 +2,8 @@
 
 USE tools/bot3.js (cinematic pilot: starts on the tallest roof, smooth rate-limited camera, hooks only real building tops ahead via raycast, releases on the upswing). Game copy for recording must expose internals: replace `window.__grp={goFull,` with `window.__grpx={rayWorld,boxes,releaseHook};window.__grp={goFull,`. Pass preroll 0.3 as the 8th arg of rec60.py. Owner 12-09 (2): jumpy multi-cut edits look weird → build each video from 1–2 LONG continuous shots (5–10 s), cut only on the beat; trim the first ~2.5 s (bot aims at sky).
 
+VOICEOVER: tools/voice.py (Kokoro TTS, setup in its header; models live in /home/claude/work/kokoro, re-download each run). edit60 spec field "vo": [{"t":0.15,"text":"...","voice":"am_puck","style":"cocky"}], music is auto-ducked under the voice.
+
 RULES (owner, 12-09): every video smooth **60 fps**, never less. Different music in every video (rotate genres). Show different game features (blade, rocket, boss, drones, focus slow-mo, grenade), not only swinging. Some videos in **16:9** too. Answer hate with proof (videos + game improvements).
 
 1. Game: latest `claude/grapples-vNN.html` from the project (v13 = v12 + camera roll on swings + speed lines) → /home/claude/work/game.html; replace the three.js CDN with `file:///home/claude/work/node_modules/three/build/three.min.js` (`npm i three@0.128.0` in /home/claude/work).
