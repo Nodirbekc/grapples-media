@@ -12,6 +12,38 @@
 - References: owner sent example promo videos in IG DM with nodirbek_.akhmedov (Windsor can't read DMs). When a browser on his laptop is available or he attaches them, study them and log learnings under '## References'.
 - Repo size: each 60 fps file ~20–28 MB. If the repo passes ~3 GB, delete videos older than 14 days that are already posted (git rm) to stay under GitHub limits.
 
+## References (owner's DM picks, studied 2026-12-09)
+Source: IG Direct thread nodirbek_.akhmedov → grapples.game, Oct 18 – Dec 9 2026, ~150 shared reels. Most are AI/Claude, business and motion-design clips; per the owner's choice only the **game-promo / game-dev** reels were broken down (12 that played; DeMwkLJgzhY, DfThAOHqPEc, DgoRBzDhNQB, DgZg-aLM4do, DZPiLF9gaE_, DggY4khqsmL would not play in the browser, so only their cover + caption were used).
+Method: Chrome, 18 frames per reel (0.1/0.6/1.2/1.8/2.5 s + even spread), caption, audio label. **Audio was NOT heard**: vidIQ (the tool that listens) had 0 credits. "Voice" below = what the burned-in word captions show was said + the audio label; voice emotion/timbre is NOT assessed. Re-check with vidIQ when credits renew (Dec 31).
+
+| # | Reel | Len | Hook (0–2 s) | Shot / camera | Edit & pace | On-screen text | Voice | Music | End / CTA |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | hqgamesofficiall DgqbOJ3B8BS "All 11 kingdoms of our new Roblox game" | 38 s | Camera spins + dives from the sky onto the map, already moving in frame 1 | Game footage, smooth forward dolly through each world, low behind-player height | 1 long shot per world (~3 s), hard cut on the beat, 11 chapters | Persistent 2-line header at top the whole video + chapter label bottom ("KINGDOM 03 · ICE") | none visible | not captured | last world = biggest; no spoken CTA |
+| 2 | bloxy_bro123 DgcZ80xIjqv "Claude vs Claude+ForgeGUI" | 11.5 s | Plain sword on a pad (the "before") | Locked camera, centred object | 1 hard cut at 4.5 s from before → after (VFX explosion) | Small top label "Claude vs Claude + ForgeGUI" whole time | none | Jackson 5 "Who's Lovin' You" **1.5× sped-up remix** | loops; payoff = the after |
+| 3 | goofy.studiodev DgMmAoKALfE "What would you upgrade?" | 23.6 s | Character with purple aura running at camera, first word already on screen | Gameplay + screen captures of the Roblox dashboard (85/100 players) | ~1.5–3 s shots | **One-word karaoke captions** centre-low; overlays: timer 7:44, "HARDER RACES?", "COMMENT BELOW" speech bubble | Original audio; dev-log VO ("problem… honest… stay… races") | original audio | "COMMENT BELOW" + game logo "Run from the Tsunami" |
+| 4 | adamdoesrobloxx DgYQ9Y2T6Xm "Websites/tools all Roblox devs should know" | 48.7 s | Face + title text, talking from frame 1 | Static talking head, hand gestures | no cuts, chapter titles change (1. Creator exchange / 2. Obsidian / 3. Claude) | Top title + numbered chapter + karaoke word | Original audio, direct-to-camera VO | none visible | listicle, no hard CTA |
+| 5 | neyroblox23 DgnUHfCx-Le "In this town, every—" | 66 s | Street wide → character walks in; first word "town" at 0.6 s | Animated story, shot/reverse-shot, close-ups of faces | cut every ~3–5 s, story beats | karaoke words in yellow | Original audio, narrated story | original audio | twist + "Look at his hand at the end" (rewatch bait) |
+| 6 | greninja05_tv DgnTVDoMibO "9 prompts → Rainbow Road kart racer" | 46.4 s | Empty baseplate + prompt being typed "Make the Rainbow Road" | Behind-the-kart chase cam, continuous | each prompt → one long gameplay shot showing the result | Prompt box overlay + karaoke words; HUD coins/1st place | Original audio VO | original audio | brand end card "ForgeGUI" last ~1 s |
+| 7 | 3ddamien.off DgV7kAXiFfc "Comment PS2" | 27.8 s | Character bursts through a door into an office | PS2-style 3D, square 1:1, slow push-ins | shot/reverse-shot dialogue, ~2 s cuts | yellow subtitles bottom | Original audio, character dialogue | n/a | **Comment-keyword CTA** "PS2" |
+| 8 | fartypants69420 DgaL8REIlQX "ForgeGUI is goated" | 21.6 s | Shop UI pops in on sky bg | Screen recording of UI | menu pages switch ~1.5 s | Top header "Completely made by AI bro 😭✌" all video; bottom "Claude + ForgeGUI MCP" | Original audio | n/a | none |
+| 9 | yelik.dev Dfo7Y1YOwfC "Same price. One game pass sells" | 56.6 s | Question title "Why can't they leave?" in frame 1 (open loop) | Split: top = 3D scene/UI demo, bottom = cartoon presenter | new chapter title every ~4 s, keyword in red | Chapter title top (one word red), karaoke under presenter | Original audio, explainer VO | n/a | "Comment TIMER" → resource |
+| 10 | lamtenrblx DgrVLRzRNeO "Which hatch is better?" | 14 s | Two eggs already animating, title "WHICH HATCH IS BETTER?" | Two stacked panels OLD/NEW, locked camera | no cuts, both play in sync | Header + "COMMENT YOUR PICK · OLD or NEW?" bottom whole video | Original audio | n/a | vote in comments; short → loops |
+| 11 | groundybloxx DgoRBzDhNQB (cover only) | – | Phone filming a monitor, "GFX artists are not ready for this 😭" | handheld phone-at-screen | – | 1 caption line | – | – | "which one would you pick" |
+| 12 | fartotheweststudios DgZg-aLM4do (cover only) | – | Game icon "Throw a Rope for Cars" | – | – | – | – | – | "help us get to 100 highly engaged players" → 134 comments |
+Also seen (not broken down, not game promo): segmentzerostories DggY4khqsmL "Comment ZERO and I'll send the Claude Code skill behind these 3D Shorts" — 7.7k comments on 3.6k likes = keyword-CTA works extremely well; rxzdev DfThAOHqPEc editorial "This skill" layout, 600K→6K, 7.5k likes; nolfinil DZPiLF9gaE_ numbered-list cover "7 настроек YouTube Shorts".
+
+### 10 techniques to apply to Grapples
+1. **Moving frame 1.** Never open on a static/sky frame (#1, #3, #5): cut the bot's first ~2.5 s and start mid-swing.
+2. **Persistent header** for the whole video (#1, #2, #8, #10): a 1–2 line title at the top that stays, so a viewer who scrolls in at 5 s still knows what this is.
+3. **Word-by-word captions of the voiceover** (#3, #4, #5, #6, #9): 1–3 words at a time, centre-low, big. Every reel with a VO had them.
+4. **Chapters with labels** (#1, #4, #9): "01 · GRAPPLING HOOK / 02 · ROCKET / 03 · BLADE" — turns a feature tour into a countdown people wait out.
+5. **One long shot per chapter, cut only on the beat** (#1, #6): 3–6 s continuous shots — exactly the owner's rule.
+6. **Open loop in the first second** (#9 "Why can't they leave?", #10 "Which is better?"): ask the question on screen, answer at the end.
+7. **Comment-keyword CTA** (#7, #9, segmentzero 7.7k comments): "Comment HOOK and I'll send you the link" instead of "link in bio".
+8. **A-vs-B vote** (#2, #10): two options on screen + "comment 1 or 2" — cheap comments, and a reason to rewatch.
+9. **Honest dev goal with a number** (#3 "85/100 players", #12 "help us get to 100 players"): ask for a concrete, small goal; no fake stats.
+10. **Fast, sped-up-feel music + brand end card** (#2 sped-up remix, #6 ForgeGUI card): our own music at a higher tempo (hyperpop/jersey/dnb), last 1.5–2 s = GRAPPLES card, ending that loops back into frame 1.
+
 ## Data as of 2026-12-07 08:20 UTC (see 12-07 morning log for newest IG/YT numbers) (IG/YT rows updated 12-06) (older rows from 12-02 table) (Windsor IG, vidIQ/Windsor YT, last 30d)
 ### Instagram (grapples.game)
 | Date (UTC) | Reel | Views | Avg watch | Skip <3s |
