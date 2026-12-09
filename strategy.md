@@ -25,8 +25,11 @@
 | 12-06 15:04 | 12-07-ig2 "I added a look-down camera… scared of my own game" | 135 | 5.6s | 48% |
 | 12-07 08:15 | 12-07-ig1 "Don't watch if scared of heights PART 2" (media 18122240276077723) | 173 | 4.0s | 63% → heights sequel weak |
 | 12-07 14:48 | 12-07-ig3 'Would you jump? YES or NO' | 118 | 4.5s | 58% |
-| 12-08 ~08:10 | 12-08-ig2 '50 floors up. 1 rope. built ALONE' (media 18007207599039390) | new | | |
-| 12-08 08:23 | 12-08-ig1 'POV look down Part 2' (media 18087608171707930) | new | | |
+| 12-08 ~08:10 | 12-08-ig2 '50 floors up. 1 rope. built ALONE' (media 18007207599039390) | 165 | 5.1s | 52% |
+| 12-08 08:23 | 12-08-ig1 'POV look down Part 2' (media 18087608171707930) | 122 | 4.8s | 56% |
+| 12-08 14:48 | 12-08-ig3 'How high would you swing? 10/50/100' | 114 | 4.0s | 60% |
+| 12-08 15:04 | 12-09-ig2 'I built a whole city… just to swing off it' | 104 | 3.5s | 67% → 'built a city' flop |
+| 12-09 ~08:20 | 12-09-ig1 "Don't look down. (you will)" (media 17882312340634647) | new | | |
 
 ### YouTube Shorts (Grapples)
 | Date (UTC) | Short | Views |
@@ -111,6 +114,10 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 26. (12-07) Doubling YT winner 'I'm a solo dev. Would you play this?' as 'YES or NO' (used 12-08 yt2/tt3) and heights outlier title 'Don't watch this if you're scared of heights' on YT (12-08 yt3).
 27. (12-08) 'Every comment = 1 floor higher' comment-bait series (used 12-09 yt3/ig3): next days 'Today: floor 60/70…' with reply-video naming the floor = returning viewers.
 28. (12-08) 'Don't look down. (you will)' — reverse-psychology heights hook, look-down footage first frame (used 12-09 ig1/tt2). Also 'I made this game ALONE. Roast it' (used 12-09 yt2/tt3) doubling the 831/1242 'be honest' winners.
+29. (12-09) 'Day 1 of posting my game until 1,000 people play it' — day-counter series (IG/TT standard for indie devs; follow-bait 'Follow for Day 2'). Used 12-10 ig1/tt2. If it beats ~150 on IG, continue Day 2, 3… daily with the same opener.
+30. (12-09) 'People call my game AI slop. Yes, AI tools helped. Tell me what to fix' — owns the #1 YT comment theme (used 12-10 yt2/ig2/tt3).
+31. (12-09) 'Name a game with BETTER swinging. I'll wait' — comment-bait without brands (used 12-10 yt3/ig3). Next: 'POV: your Wi-Fi only works on the roof' used 12-10 yt1/tt1; 'POV: fire alarm on the 50th floor' still unused.
+32. (12-09) Music feedback (YT comment 'don't like that music') → try calmer 90–105 bpm beats (12-10 uses 92–112); next: ask 'what music should my game have?' as a comment-bait video.
 14. YT POV series ideas for next days (12-04 used 'late for school'): "POV: you're late for school but you have a GRAPPLING HOOK", "POV: the elevator is broken…", "POV: you dropped your phone off the roof…".
 
 ## TikTok (grapples.game, connected in Windsor 11-30, read + publish scopes)
@@ -125,6 +132,7 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - YouTube upload via Windsor returned "rate-limited" on every try 11-30 15:00–16:00 UTC (6 tries). If it still fails on 12-01 morning after 4 tries, send a support request with contact_windsor (category support, in English, include connector youtube, action upload_video, account 138336, error text) and note it here.
 
 ## Yandex Games
+- 2026-12-09: WebSearch — still not on yandex.ru/games.
 - 2026-12-08: WebSearch — still not on yandex.ru/games.
 - 2026-12-05: WebSearch — still not on yandex.ru/games.
 - 2026-12-04: WebSearch — still not on yandex.ru/games.
@@ -246,3 +254,11 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - IG: account views 12-07 290, 12-08 255 (partial); 30d ~5.2k. 12-08-ig2 'built ALONE' 139, 12-08-ig1 POV look down Part 2 119. FIRST follower (1). Look-down sequels fading (~120–170) → need a new IG hook format.
 - Comments: YT no new (all 4 recent answered), IG 0, TikTok only our link comment. No spam.
 - TikTok: 12-07/12-08 0 views, 0 followers; queue 12-04..12-09 tt1..3 (18 files) waiting — no browser in cloud run.
+
+## 2026-12-09 morning run (~08:13–08:45 UTC)
+- IG: posted 2026-12-09-ig1 (media 17882312340634647). Evening 12-09: 2026-12-09-ig3 + 2026-12-10-ig2. Morning 12-10: 2026-12-10-ig1 (then ig3 + 12-11-ig2 evening). Never re-post 12-09-ig1/ig2.
+- YT: Windsor limit still 1 upload/day (2nd try refused). Uploaded 2026-12-09-yt2 (Roast it) as D6SQ_YfK468, publish 2026-12-09 12:00Z. NOT uploaded yet (oldest first, 1/day): 12-09-yt3 (Every comment = 1 floor), 12-10-yt1/yt2/yt3. Suggest next morning: 12-10-yt2 (AI slop, solo-dev = YT winner) before older yt3 — solo-dev beats everything on YT.
+- Stats: YT 'be honest' nU_zbKbDDmI 1244/15c, any building 1240, elevator 1237, 'ALONE fun or boring' 845/10c, YES/NO 495 (~1 day), POV pizza 121, heights title nDfl1jOkaaQ 156 → POV + heights titles fading on YT, solo-dev keeps winning. IG: 12-08/09 reels 104–165, 'built a city' 67% skip. TikTok 12-04..08: 1/8/3/4/0 views, 0 followers, no comments.
+- Comments: YT replied @БомжС-Дробовиком ('don't like that music') on wJKQOAPEHEE. IG 0, TikTok none.
+- Made 12-10 x9 from 2 new 60s takes on v12 (A bot_swing 7fps 49.5s, B bot_down 8.4fps 56s). Good segs A 6-8, 11-19, 27.5-30, 31-33, 37-39, 42-45; B 13-17, 19-20, 23-24, 27-28, 39-40, 47-51 (street from above), 53-55. A27.0-27.5 = dark wall. Hooks: yt1/tt1 POV Wi-Fi only on the roof; yt2/tt3/ig2 AI slop honest; yt3/ig3 Name a game with BETTER swinging; ig1/tt2 Day 1 until 1,000 players. Calmer beats 92–112 bpm. Raw 200, 3 frames each checked (fixed 2 dark openers).
+- TikTok: no browser in this cloud run → queue WAITING: 2026-12-04..12-10 tt1..3 (21 files). Evening report: one line.
