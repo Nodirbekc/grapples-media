@@ -19,3 +19,7 @@ RULES (owner, 12-09): every video smooth **60 fps**, never less. Different music
 6. Commit to videos/, public URL = https://raw.githubusercontent.com/Nodirbekc/grapples-media/main/videos/<file>
 7. Post via Windsor: YouTube upload_video (1/day limit), Instagram create_video_post.
 Old pipeline (rec.py/vt.js/bot*.js/beat.py/edit.py) = real-time capture at 6–9 fps → DO NOT USE.
+
+THUMBNAILS / COVERS (free, replaces vidIQ generate_thumbnail): `python3 -I tools/thumb.py RAW_TAKE.mp4 --text "ЛЕТАЙ КАК|SPIDER-MAN" --hl SPIDER-MAN --badge "FREE GAME" --size both --out thumb` (fonts: `cd /home/claude/work && npm i @fontsource/anton @fontsource/oswald`). Feed RAW takes (*_s.mp4), not edited videos (their captions end up in the cover); 9:16 cover from a 9:16 take, 16:9 from a 16:9 take. Auto-picks the sharpest, most colorful frame; --t N to force a second.
+
+NOT POSSIBLE FREE IN THIS SANDBOX (checked 2026-12-10): AI text-to-video (no GPU, 2 CPU); Whisper/Vosk speech-to-text (huggingface.co, openaipublic, alphacephei blocked by the session network — owner can allow huggingface.co in claude.ai Settings > Capabilities). YouTube/Google suggest are blocked from the shell too → keyword/trend research via WebSearch + Windsor analytics.
