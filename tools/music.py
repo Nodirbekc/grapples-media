@@ -1,6 +1,6 @@
 # Original music generator, several trending-style genres. No samples, no copyrighted material.
 # usage: python3 -I music.py out.wav seconds genre seed
-# genres: phonk, drill, jersey, synthwave, hyperpop, trap, dnb
+# genres: phonk, drill, jersey, synthwave, hyperpop, trap, dnb, funk
 import numpy as np, sys
 from scipy.io import wavfile
 from scipy.signal import butter, lfilter
@@ -67,6 +67,7 @@ cfg = {
     'hyperpop':  dict(bpm=(150, 165), scale='minor'),
     'trap':      dict(bpm=(130, 145), scale='minor'),
     'dnb':       dict(bpm=(170, 175), scale='minor'),
+    'funk':      dict(bpm=(128, 134), scale='phrygian'),  # Brazilian phonk / funk-style (2026 Shorts trend), own synthesis
 }[genre]
 bpm = rng.uniform(*cfg['bpm']); beat = 60 / bpm; st = beat / 4
 root = 55 * 2 ** (rng.integers(0, 12) / 12)  # A1..G#2
@@ -124,6 +125,13 @@ for k in range(steps):
         if s % 2 == 1: add(hat(), tm, 0.25)
         if s in (0, 6, 10): add(lp(saw(note(ch, 1), st * 2), 600) * 0.35, tm)
         if s == 0: add(pad(note(ch, 2), beat * 4), tm)
+    elif genre == 'funk':
+        # tamborzao-style groove: kick 0,3,6,10 + 808 hits, snappy claps, cowbell lead on off-steps, distorted
+        if s in (0, 3, 6, 10) and not intro: add(np.tanh(kick(1.5, 0.3) * 2.5) * 0.8, tm)
+        if s in (0, 6, 10): add(np.tanh(b808(note(ch, 1), st * 3) * 2.0) * 0.7, tm)
+        if s in (4, 12, 14): add(clap(), tm, 0.1, 0.9 if s != 14 else 0.5)
+        if s % 2 == 0: add(hat(), tm, 0.25, 0.6)
+        if s in (1, 3, 6, 9, 11, 14): add(cowbell(note(mel[(k // 2) % 8] + ch, 3)), tm, -0.2, 1.1)
 mix = np.stack([L, R], 1)[:int(SR * dur)]
 mix = np.stack([reverb(mix[:, 0], 0.12), reverb(mix[:, 1], 0.12)], 1)
 fade = int(SR * 1.5); mix[-fade:] *= np.linspace(1, 0, fade)[:, None]

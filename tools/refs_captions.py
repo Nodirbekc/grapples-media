@@ -4,15 +4,15 @@ import json, sys
 sys.path.insert(0, "/home/claude/grapples-media/tools")
 from voice import synth
 sp = json.load(open(sys.argv[1]))
-H = sp.get("h", 1920); vert = H > sp.get("w", 1080)
+H = sp.get("h", 1920); vert = H > sp.get("w", 1080); SC = sp.get("w", 1080) / (1080 if vert else 1280)
 total = sum(b - a for _, a, b in sp["segs"])
 end0 = total - sp["end"]["dur"]
 texts = []
 hd = sp.pop("header", None)
 if hd:
-    texts.append({"t0": 0, "t1": round(end0, 2), "text": hd, "size": 64 if vert else 50, "y": 0.18 if vert else 0.20})
+    texts.append({"t0": 0, "t1": round(end0, 2), "text": hd, "size": int((64 if vert else 50) * SC), "y": 0.18 if vert else 0.20})
 for c in sp.pop("chapters", []):
-    texts.append({"t0": c[0], "t1": c[1], "text": c[2], "size": 58 if vert else 44, "y": 0.80 if vert else 0.84})
+    texts.append({"t0": c[0], "t1": c[1], "text": c[2], "size": int((58 if vert else 44) * SC), "y": 0.80 if vert else 0.84})
 for v in sp.get("vo", []):
     a, sr = synth(v["text"], v.get("voice", "am_puck"), v.get("style", "hype"), v.get("lang", "en-us"))
     dur = len(a) / sr
@@ -29,7 +29,7 @@ for v in sp.get("vo", []):
         d = dur * (len(c) + 1) / L
         if t >= end0 - 0.05: break
         texts.append({"t0": round(t, 2), "t1": round(min(t + d, end0), 2),
-                      "text": c.upper().strip(".,"), "size": 92 if vert else 66, "y": 0.62 if vert else 0.70})
+                      "text": c.upper().strip(".,"), "size": int((92 if vert else 66) * SC), "y": 0.62 if vert else 0.70})
         t += d
     print(f'vo @{v["t"]}: {dur:.2f}s  "{v["text"]}"')
 sp["texts"] = texts

@@ -14,7 +14,7 @@ window.__ev=[];window.__bot={frames:0,start(){
   const P=g.P,HK=g.HK;
   const wrap=a=>Math.atan2(Math.sin(a),Math.cos(a));
   const cam=()=>g.camera.position;
-  let H=P.yaw,f=0,att=-1,lastAlive=0,plan=null,planT=-99,airT=0,rocketT=0,lastHook=-99;
+  let nadeT=-1,H=P.yaw,f=0,att=-1,lastAlive=0,plan=null,planT=-99,airT=0,rocketT=0,lastHook=-99;
   const RATE=S.rate||0.035;
   const turn=(ty,tp,rate)=>{const dy=wrap(ty-P.yaw);P.yaw+=Math.max(-rate,Math.min(rate,dy*0.14));P.pitch+=Math.max(-rate,Math.min(rate,(tp-P.pitch)*0.14));return Math.abs(wrap(ty-P.yaw))+Math.abs(tp-P.pitch);};
   const dirOf=(yaw,p)=>{const cp=Math.cos(p);return [-Math.sin(yaw)*cp,Math.sin(p),-Math.cos(yaw)*cp];};
@@ -52,7 +52,12 @@ window.__ev=[];window.__bot={frames:0,start(){
     const c=cam(); if(f%30===0)E('y'+Math.round(c.y));
     // optional rocket beat: from height, crowd on the street ahead
     if(S.rocket && f>90 && f%(S.every||420)===0 && c.y>10 && rocketT<=0){try{g.selectWeapon(2);}catch(e){}
-      for(let i=0;i<7;i++){try{g.spawnEnemyAt('grunt',P.x-Math.sin(H)*30+(i-3)*2.2,0,P.z-Math.cos(H)*30+((i*7)%5-2));}catch(e){}} rocketT=150;}
+      const cr=S.crowd||['grunt'],ct=cr[Math.floor(f/(S.every||420))%cr.length]; const nC=ct==='boss'||ct==='colossus'?1:7;
+      for(let i=0;i<nC;i++){try{g.spawnEnemyAt(ct==='mix'?['grunt','runner','tank'][i%3]:ct,P.x-Math.sin(H)*30+(i-3)*2.2,0,P.z-Math.cos(H)*30+((i*7)%5-2));}catch(e){}}
+      if(nC===1)for(let i=0;i<4;i++){try{g.spawnEnemyAt('grunt',P.x-Math.sin(H)*26+(i-1.5)*3,0,P.z-Math.cos(H)*26);}catch(e){}}
+      if(S.focus){try{P.focus=100;g.startFocus();E('focus');}catch(e){}}
+      rocketT=S.rlen||150; nadeT=S.nade?40:-1;}
+    if(nadeT>0&&--nadeT===0){try{P.gren=Math.max(P.gren,2);g.throwGrenade();E('nade');}catch(e){}}
     if(rocketT>0){rocketT--; const a=alive().sort((p,q)=>Math.hypot(p.x-P.x,p.z-P.z)-Math.hypot(q.x-P.x,q.z-P.z))[0];
       if(a){const ty=Math.atan2(-(a.x-c.x),-(a.z-c.z)),tp=Math.atan2(a.y+0.3-c.y,Math.hypot(a.x-c.x,a.z-c.z)); const d=turn(ty,tp,0.05); if(d<0.06&&rocketT%35===0)g.tryFire();}
       else rocketT=0; if(rocketT===0){try{g.selectWeapon(0);}catch(e){}} return;}

@@ -1,0 +1,4 @@
+TITLE: I'm Building a Grappling Hook Shooter ALONE — 40 Seconds of Real 60 FPS Gameplay
+DESC: Solo dev, zero budget. This is raw in-game footage at 60 FPS: swinging between skyscrapers, rockets fired from the rooftops, a boss, drone pets, grenades and the slow-mo Focus ability. Yes, I used AI tools to help build it — I'm not hiding that. I post progress every day; tell me what to fix or add next in the comments.
+▶ Play free in your browser (no download): https://playgama.ai/play/jqnswxkj52ztwn
+#indiegame #gamedev #solodev #browsergame #grapplinghook
