@@ -12,7 +12,7 @@ hd = sp.pop("header", None)
 if hd:
     texts.append({"t0": 0, "t1": round(end0, 2), "text": hd, "size": int((64 if vert else 50) * SC), "y": 0.18 if vert else 0.20})
 for c in sp.pop("chapters", []):
-    texts.append({"t0": c[0], "t1": c[1], "text": c[2], "size": int((58 if vert else 44) * SC), "y": 0.80 if vert else 0.84})
+    texts.append({"t0": c[0], "t1": c[1], "text": c[2], "size": int((58 if vert else 44) * SC), "y": 0.80 if vert else 0.29})
 for v in sp.get("vo", []):
     a, sr = synth(v["text"], v.get("voice", "am_puck"), v.get("style", "hype"), v.get("lang", "en-us"))
     dur = len(a) / sr

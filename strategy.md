@@ -6,7 +6,7 @@
 - Show DIFFERENT game features, not only swinging: plasma blade, rocket + explosions, boss, drones/robo-dog, focus slow-mo, grenades, combos (window.__SCN plan modes in bot2.js).
 - Some videos in **16:9** (record 1280x720): at least 1 per day for YouTube as a normal video (30–60 s), into the YT queue.
 - Answer hate ('AI slop', '10 FPS', 'Redmatch 2 copy', 'boring', 'music') with proof: better videos + visible game improvements. Stay honest: AI tools helped, we don't deny it.
-- Game improvements: v13 in the project (camera roll on swings + speed lines). Keep shipping visible upgrades; owner deploys to Playgama.
+- Game improvements: v14 in the project (12-10: altitude meter "▲ 54 M" while airborne, gold ≥35 m, red "DEADLY HEIGHT" ≥60 m + air-kill micro slow-mo with "AIR KILL!" — owner to deploy on Playgama). v13 = camera roll on swings + speed lines. Keep shipping visible upgrades; owner deploys to Playgama.
 - Voiceover with emotion in most videos (tools/voice.py, styles hype/epic/shock/whisper/cocky/calm, rotate voices).
 - Edits: 1–2 LONG continuous shots (bot3.js), no jumpy multi-cuts — owner said the old cut-up flight looked weird.
 - References: owner sent example promo videos in IG DM with nodirbek_.akhmedov (Windsor can't read DMs). When a browser on his laptop is available or he attaches them, study them and log learnings under '## References'.
@@ -81,11 +81,17 @@ Also seen (not broken down, not game promo): segmentzerostories DggY4khqsmL "Com
 | 12-08 08:23 | 12-08-ig1 'POV look down Part 2' (media 18087608171707930) | 122 | 4.8s | 56% |
 | 12-08 14:48 | 12-08-ig3 'How high would you swing? 10/50/100' | 114 | 4.0s | 60% |
 | 12-08 15:04 | 12-09-ig2 'I built a whole city… just to swing off it' | 104 | 3.5s | 67% → 'built a city' flop |
-| 12-09 ~08:20 | 12-09-ig1 "Don't look down. (you will)" (media 17882312340634647) | new | | |
+| 12-09 08:15 | 12-09-ig1 "Don't look down. (you will)" (media 17882312340634647) | **411** | 4.3s | 57% → reverse-psychology heights hook = 3rd-best IG |
+| 12-09 14:48 | 12-09-ig3 'Every comment = 1 floor higher' | 114 | 3.3s | 61% |
+| 12-09 15:04 | 12-10-ig2 'People call my game AI slop' (first 60 fps reel) | 118 | **5.5s** | **48%** + 1st IG comment ever ('nobody gonna play ts') |
+| 12-10 08:2x | 12-10-ig1 'Day 1 until 1,000 people play it' (media 18003181410020110) | new | | |
 
 ### YouTube Shorts (Grapples)
 | Date (UTC) | Short | Views |
 |---|---|---|
+| 12-09 12:00 | I made this game ALONE. Roast it (D6SQ_YfK468) | **1004 / 7 comments in ~1 day** ('AI slop', '10 FPS') |
+| 12-09 09:00 | POV elevator AGAIN (T080AmDeB9k) | 116 → POV sequels dead |
+| 12-10 12:00 | "10 FPS AI slop" — OK. Here's 60 FPS (7vuPXzwBPa4, uploaded 12-10 morning) | scheduled |
 | 12-07 12:00 | I made this game ALONE. Be honest — fun or boring? (gfupPmJhdww) | **831 / 9 comments in ~1 day** → solo-dev 'be honest' = YT winner x2 |
 | 12-07 09:00 / 15:00 | POV keys 40th floor (cMI4XpMxwto) / Don't touch Day 3 (Tjul4cI79ns) | 214 / 277 |
 | 12-04 12:00 | I'm a solo dev. Be honest — would you play this? (nU_zbKbDDmI) | **1246 / 15 comments** (best ever; comments partly 'AI slop / rough') |
@@ -170,6 +176,9 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 30. (12-09) 'People call my game AI slop. Yes, AI tools helped. Tell me what to fix' — owns the #1 YT comment theme (used 12-10 yt2/ig2/tt3).
 31. (12-09) 'Name a game with BETTER swinging. I'll wait' — comment-bait without brands (used 12-10 yt3/ig3). Next: 'POV: your Wi-Fi only works on the roof' used 12-10 yt1/tt1; 'POV: fire alarm on the 50th floor' still unused.
 32. (12-09) Music feedback (YT comment 'don't like that music') → try calmer 90–105 bpm beats (12-10 uses 92–112); next: ask 'what music should my game have?' as a comment-bait video.
+33. (12-10) Hater-quote-as-hook series: put the real comment on screen in quotes ("Nobody's gonna play this", "It's just a copy", "10 FPS AI slop") + calm cocky VO + proof footage. Used 12-11 ig3 (IG comment), yt3 (copy). If ≥2x avg, make it a daily slot on YT.
+34. (12-10) Altitude-meter challenge (needs v14 live on Playgama): "Screenshot your highest ▲ meters — I'll pin the record" + "Can you hit DEADLY HEIGHT?" — real in-game number = honest comment-bait, pairs with the heights hooks that win on IG.
+35. (12-10) Trend: Brazilian phonk/funk dominates Shorts edits in 2026 (tubefilter) → own 'funk' genre added to music.py; test it on the best-footage videos and compare retention.
 14. YT POV series ideas for next days (12-04 used 'late for school'): "POV: you're late for school but you have a GRAPPLING HOOK", "POV: the elevator is broken…", "POV: you dropped your phone off the roof…".
 
 ## TikTok (grapples.game, connected in Windsor 11-30, read + publish scopes)
@@ -184,6 +193,7 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - YouTube upload via Windsor returned "rate-limited" on every try 11-30 15:00–16:00 UTC (6 tries). If it still fails on 12-01 morning after 4 tries, send a support request with contact_windsor (category support, in English, include connector youtube, action upload_video, account 138336, error text) and note it here.
 
 ## Yandex Games
+- 2026-12-10: WebSearch — still not on yandex.ru/games.
 - 2026-12-09: WebSearch — still not on yandex.ru/games.
 - 2026-12-08: WebSearch — still not on yandex.ru/games.
 - 2026-12-05: WebSearch — still not on yandex.ru/games.
