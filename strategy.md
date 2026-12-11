@@ -6,7 +6,7 @@
 - Show DIFFERENT game features, not only swinging: plasma blade, rocket + explosions, boss, drones/robo-dog, focus slow-mo, grenades, combos (window.__SCN plan modes in bot2.js).
 - Some videos in **16:9** (record 1280x720): at least 1 per day for YouTube as a normal video (30–60 s), into the YT queue.
 - Answer hate ('AI slop', '10 FPS', 'Redmatch 2 copy', 'boring', 'music') with proof: better videos + visible game improvements. Stay honest: AI tools helped, we don't deny it.
-- Game improvements: v14 in the project (12-10: altitude meter "▲ 54 M" while airborne, gold ≥35 m, red "DEADLY HEIGHT" ≥60 m + air-kill micro slow-mo with "AIR KILL!" — owner to deploy on Playgama). v13 = camera roll on swings + speed lines. Keep shipping visible upgrades; owner deploys to Playgama.
+- Game improvements: **v15 in the project (12-11): height record — best airborne altitude saved (🏆 NN next to the ▲ meter, meter glows + 'NEW HEIGHT RECORD!' banner when beaten, 'Max height' on the game-over screen) — owner to deploy v15 on Playgama.** v14 in the project (12-10: altitude meter "▲ 54 M" while airborne, gold ≥35 m, red "DEADLY HEIGHT" ≥60 m + air-kill micro slow-mo with "AIR KILL!" — owner to deploy on Playgama). v13 = camera roll on swings + speed lines. Keep shipping visible upgrades; owner deploys to Playgama.
 - Voiceover with emotion in most videos (tools/voice.py, styles hype/epic/shock/whisper/cocky/calm, rotate voices).
 - Edits: 1–2 LONG continuous shots (bot3.js), no jumpy multi-cuts — owner said the old cut-up flight looked weird.
 - References: owner sent example promo videos in IG DM with nodirbek_.akhmedov (Windsor can't read DMs). When a browser on his laptop is available or he attaches them, study them and log learnings under '## References'.
@@ -183,6 +183,9 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 33. (12-10) Hater-quote-as-hook series: put the real comment on screen in quotes ("Nobody's gonna play this", "It's just a copy", "10 FPS AI slop") + calm cocky VO + proof footage. Used 12-11 ig3 (IG comment), yt3 (copy). If ≥2x avg, make it a daily slot on YT.
 34. (12-10) Altitude-meter challenge (needs v14 live on Playgama): "Screenshot your highest ▲ meters — I'll pin the record" + "Can you hit DEADLY HEIGHT?" — real in-game number = honest comment-bait, pairs with the heights hooks that win on IG.
 35. (12-10) Trend: Brazilian phonk/funk dominates Shorts edits in 2026 (tubefilter) → own 'funk' genre added to music.py; test it on the best-footage videos and compare retention.
+36. (12-11) **'Name a game with better X. I'll wait'** series — 12-10-ig3 'BETTER swinging' hit 1209 views on IG (tied best ever). Next: 'better ROCKETS' (12-12-ig2), 'better slow-mo', 'better night city', 'better height'. Same opener, new feature each time. On YT combined with solo-dev opener (12-12-yt1).
+37. (12-11) Height-record challenge (v15): 'My record is 122 m. Beat it and comment your 🏆' — once v15 is live on Playgama; reply-video pins the best number.
+38. (12-11) Night-mode heights ('Don't look down Part 4: NIGHT', 'POV: night shift 110 m up') — moon + lit windows, new visual for the fading look-down series.
 14. YT POV series ideas for next days (12-04 used 'late for school'): "POV: you're late for school but you have a GRAPPLING HOOK", "POV: the elevator is broken…", "POV: you dropped your phone off the roof…".
 
 ## TikTok (grapples.game, connected in Windsor 11-30, read + publish scopes)
@@ -197,6 +200,7 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - YouTube upload via Windsor returned "rate-limited" on every try 11-30 15:00–16:00 UTC (6 tries). If it still fails on 12-01 morning after 4 tries, send a support request with contact_windsor (category support, in English, include connector youtube, action upload_video, account 138336, error text) and note it here.
 
 ## Yandex Games
+- 2026-12-11: WebSearch — still not on yandex.ru/games.
 - 2026-12-10: WebSearch — still not on yandex.ru/games.
 - 2026-12-09: WebSearch — still not on yandex.ru/games.
 - 2026-12-08: WebSearch — still not on yandex.ru/games.
@@ -357,3 +361,17 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - Comments: IG @emircankrtl 'even your replies are ai just quit' → honest reply (yes, AI helps with replies, game is mine, what to fix first). YT @yeieiiye on 7vuPXzwBPa4: 'better, but screen moves too fast, hurts eyes — make camera smoother' → thanked, promised smoother camera. YT @user-qf3lj1xz6v 'ia game' on wJKQOAPEHEE → replied in Spanish (note: morning had left this duplicate alone; don't reply to his further 'ia' comments). TikTok: only our link comment. No spam.
 - **Hate/feedback → ideas:** (a) 'your replies are AI' → owner's real voice/face-cam 10 s 'I'm a real guy, here's my desk' clip would kill this; replies must stay short + personal. (b) 'camera moves too fast, hurts eyes' (from the 10-FPS hater, now positive!) → for videos: slower bot4 camera (lower turn rate, fewer whip-pans, longer straight swings); for the game: camera smoothing / FOV-kick option. Reply-video idea: '"It hurts my eyes" — OK, smoother now' side-by-side.
 - Stats: YT subs 2 total; analytics lags (to 12-07): 30d views ~8.8k (12-04 1.8k, 12-05 2.8k, 12-06 1.0k, 12-07 1.35k); Roast it 1008/7c, 60 FPS answer 219 in ~3h (weaker start than roast). IG: FIRST follower (1); views 12-09 644, 30d ~6.1k; 'AI slop' reel 124 views but 3 comments (first IG comment thread); Don't look down 412. TikTok 12-04..09: 1/8/3/4/0/0 views, 0 followers (no posts since 12-03).
+
+## 2026-12-11 morning run (~08:14–09:50 UTC)
+- Stats (Windsor): IG **12-10-ig3 'Name a game with BETTER swinging. I'll wait' 1209 views** (51% skip) = tied best IG ever → new series (#36). 12-10-ig1 'Day 1 until 1,000' 392 / 47% skip → Day series continues. 'Don't look down Part 3' 244. YT: rate/roast/solo-dev keep winning (Roast 1015/7c, 'be honest' 1247/15c), 60 FPS answer 313/2c. TikTok 12-05..10: 8/3/4/0/2/0 views, 0 followers (nothing posted since 12-03).
+- YT (Windsor 1/day): uploaded 2026-12-11-yt1 'I made this game ALONE. Is it fun now?' as **rv1pLklSlTs**, private, publish 2026-12-11 12:00Z, cat 20.
+- IG: posted 2026-12-11-ig1 'Day 2 until 1,000' (media 18010689863792004). Evening 12-11: post 2026-12-11-ig3 + **2026-12-12-ig2 ('Name a game with BETTER rockets' = doubling the 1209 winner)**. Morning 12-12: 2026-12-12-ig1 (Day 3). Never re-post 12-11-ig1/ig2.
+- **YT QUEUE (not uploaded, best first):** 2026-12-12-yt1 (solo dev + 'Name a game with better swinging. I'll wait' = both winners), 2026-12-11-yt16x9, 2026-12-12-yt16x9 (v15 update, 32.6 s), 2026-12-12-yt3 ('Your game is boring' hater-quote), 2026-12-11-yt3 ('It's just a copy'), 2026-12-12-yt2 ('camera hurts my eyes'), 2026-12-11-yt2, 2026-12-10-yt3, 2026-12-10-yt1. Next morning: upload 12-12-yt1 for 12-12 12:00Z.
+- Made 12-12 x10, all 60 fps (rec60 + bot4 + sfx + Kokoro VO + edit60), v15 game, bot camera rate 0.020–0.024 (smoother, answers 'camera hurts my eyes'). Takes: A vertical dusk rockets/boss/focus/nade (best: 0.7–2.6 step off 122 m roof, 28.3–36.6 swing up → slow-mo → rockets from 100 m), B 16:9 day rockets (0.4–9.3, 23.5–29.5, 31–42), C vertical sunset pure swing (0.6–7.6 excellent roof-to-roof, 29.6–34.4), D vertical night boss/mix (0.4–2.6 moon roof, 6.4–9.8, 21.8–24.2, 36.4–40; lots of black frames otherwise). bot4 takes still drop to street level ~50% of the time.
+- 12-12 hooks: yt1 'I'm a solo dev. Name a game with BETTER swinging' (C), yt2 '"The camera hurts my eyes"' (D), yt3 '"Your game is boring"' (A), yt16x9 'Solo dev update v15' chapters (B), ig1 'Day 3 until 1,000' (C+A), ig2 'Name a game with BETTER rockets' (A), ig3 "Don't look down Part 4: NIGHT" (D), tt1 'POV: you step off a 122 m roof' (A), tt2 'Rate this swing 1-10' (C), tt3 'POV: night shift 110 m up' (D). All frames checked, ffprobe 60/1, raw 200.
+- **Music log 12-12:** ig2 funk 121, tt1 phonk 122, yt3 drill 123, yt16x9 synthwave 124, yt1 hyperpop 125, tt2 jersey 126, ig1 trap 127, yt2 dnb 128, ig3 phonk 129, tt3 drill 130. Next run: seeds 131+. Trend check (WebSearch 12-11): phonk / Brazilian funk still dominate Shorts edits.
+- VO voices 12-12: am_fenrir (ig2, tt3), am_puck (tt1, yt1), bm_george (yt3, yt2), am_michael (16x9, ig1), af_bella (tt2, ig3).
+- **Game v15** saved to project (claude/grapples-v15.html), tested in recorder (no errors, 🏆 shows). Note: rec60 hides the top-24% announce banner, so 'NEW HEIGHT RECORD!' isn't in footage — only the glowing meter.
+- Comments: none new on IG / YT (all answered); TikTok none. No spam.
+- TikTok: no browser in this cloud run → queue WAITING: 2026-12-04..12-12 tt1..3 (27 files; 12-10+ all 60 fps). Evening report: one line.
+- Yandex Games 12-11: still not listed.
