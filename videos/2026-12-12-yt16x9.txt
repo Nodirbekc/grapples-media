@@ -1,0 +1,10 @@
+TITLE: Solo Dev Update: Height Records + Smoother Camera — Grappling Hook Shooter (60 FPS)
+DESC: Day 11 of building Grapples, a 3D grappling-hook shooter that runs in your browser — solo dev, zero budget.
+What's new in v15:
+0:00 Height record — your best altitude is saved and shown live (🏆), with a NEW HEIGHT RECORD alert
+0:09 Focus slow-mo + rockets
+0:16 Look down from 100 m
+0:22 Rooftop bazooka
+A viewer said the camera moved too fast and hurt their eyes — the camera in these clips is smoother now. Yes, I use AI tools to help build it, I'm not hiding that. Tell me what to add next 👇
+▶ Play free in your browser (no download): https://playgama.ai/play/jqnswxkj52ztwn
+#indiegame #gamedev #solodev #browsergame #grapplinghook
