@@ -375,3 +375,11 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - Comments: none new on IG / YT (all answered); TikTok none. No spam.
 - TikTok: no browser in this cloud run → queue WAITING: 2026-12-04..12-12 tt1..3 (27 files; 12-10+ all 60 fps). Evening report: one line.
 - Yandex Games 12-11: still not listed.
+
+## 2026-12-11 evening run (~14:53–15:12 UTC)
+- IG: posted 2026-12-11-ig3 '"Nobody's gonna play this"' 14:54Z (media 18370989892216859; 60 fps ✓; music phonk 117; VO voice not logged by 12-10 morning run) and 2026-12-12-ig2 'Name a game with BETTER rockets' 15:10Z (media 17956949559346893; 60 fps ✓; music funk 121, VO am_fenrir). IG today = 3. Morning 12-12: post 2026-12-12-ig1 (Day 3); evening 12-12: 2026-12-12-ig3 + 2026-12-13-ig2. Never re-post 12-11-ig1/ig2/ig3 or 12-12-ig2.
+- YT: rv1pLklSlTs ('I made this game ALONE. Is it fun now?') is on the channel (Windsor cache shows 0 views — cache older than 12:00Z publish). Windsor upload used this morning → none tonight. Queue unchanged (next: 12-12-yt1).
+- Stats: **IG 'Day 2 until 1,000' = 1374 views in ~10 h → NEW IG BEST** (beats 'Name a game with BETTER swinging' 1216). Day series + 'Name a game with BETTER X' = the two IG winners; keep both daily. IG account views 12-10: 1835 (best day), followers 1. YT subs 2; analytics lags to 12-08 (809 views). '60 FPS answer' 321 / 2c. TikTok 12-08..11: 0/2/0/0 views, 0 followers (nothing posted since 12-03).
+- Comments: IG on Day 2 — @gz_f13 'Story or online?' → honest answer (single-player waves/drones/boss, no story, online on wishlist, asked if he'd play with friends). @anton.albrecht.wmr 'Holy Ai dev' → honest (AI tools help, one person, every update my call). YT: nothing new. TikTok: only our link comment. No spam.
+- **Hate/feedback → ideas:** (a) 'Holy AI dev' (3rd AI comment in 3 days) → idea #39: 'Things AI can't do in my game: I still decide everything' — owner's real hands on keyboard + game, 10 s; or 'AI wrote 0% of this level design' only if true. (b) 'Story or online?' → real player question: idea #40 '1v1 online? comment YES' vote video; game idea: simple ghost-race / leaderboard of 🏆 height record (cheap 'online' feel without servers).
+- TikTok: no browser in cloud → queue WAITING (12-04..12-12 tt1..3).
