@@ -1,0 +1,5 @@
+TITLE: I added a HOOK CHAIN counter to my grappling hook game (solo dev update v16)
+DESC: Solo dev update: v16 adds a live HOOK CHAIN counter — every grapple without touching the ground adds +1, and your best chain is saved 🏆. Plus the height record from v15, smoother camera, rockets and slow-mo from 100 m up. Real 60 FPS gameplay, no download.
+What's your best chain? Comment it 👇
+Play free in your browser: https://playgama.ai/play/jqnswxkj52ztwn
+#indiegame #gamedev #solodev #browsergame #grapplinghook

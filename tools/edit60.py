@@ -8,7 +8,7 @@ sp = json.load(open(sys.argv[1])); W, H = sp.get("w", 1080), sp.get("h", 1920)
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 FONT = "/usr/share/fonts/opentype/inter/Inter-Black.otf"
 tmp = tempfile.mkdtemp()
-def esc(s): return s.replace("\\", "\\\\").replace(":", "\\:").replace("'", "’").replace("%", "\\%")
+def esc(s): return s.replace("\\", "\\\\").replace(":", "\\:").replace("'", "’")
 def run(c): subprocess.run(c, check=True)
 inputs, fc, labels = [], [], []
 for i, (src, a, b) in enumerate(sp["segs"]):
@@ -23,7 +23,7 @@ def text_filters(txt, t0, t1, size, y, box=True):
     out = []; lines = txt.split("\n"); lh = int(size * 1.18)
     y0 = int(H * y) - lh * len(lines) // 2
     for j, ln in enumerate(lines):
-        out.append(f"drawtext=fontfile={FONT}:text='{esc(ln)}':fontsize={size}:fontcolor=white:borderw={max(4,size//12)}:bordercolor=black@0.9:"
+        out.append(f"drawtext=fontfile={FONT}:expansion=none:text='{esc(ln)}':fontsize={size}:fontcolor=white:borderw={max(4,size//12)}:bordercolor=black@0.9:"
                    f"x=(w-text_w)/2:y={y0 + j*lh}:enable='between(t,{t0},{t1})'")
     return out
 flt = []
