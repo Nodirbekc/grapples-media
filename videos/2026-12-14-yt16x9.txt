@@ -1,0 +1,11 @@
+TITLE: Solo dev update v17: you said my game looks fake, so I fixed it
+DESC: I'm one person making a free 3D grappling-hook shooter that runs in the browser. Commenters said the UI, SFX and player model look fake — v17 starts with first-person hands, plus the hook chain counter, rockets from 100 m and the boss wave. Yes, AI tools help me build it; every change comes from your comments. What should I fix next?
+
+Play free in your browser: https://playgama.ai/play/jqnswxkj52ztwn
+
+0:00 First-person hands
+0:06 Hook chain
+0:15 Rockets from 100 m
+0:22 Boss wave
+
+#indiegame #gamedev #solodev #browsergame #grapplinghook
