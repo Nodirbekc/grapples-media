@@ -1,0 +1,10 @@
+TITLE: Solo dev update v18: you said the UI looks fake, so I rebuilt it
+DESC: Real gameplay, 60 fps. Three of you said the UI gives away that AI helped make this game. You were right — so v18 has a HUD I designed myself: a new font, angled panels, a segmented health bar, cleaner weapon and altitude readouts. Yes, AI tools helped me code it; I decide what goes in and fix what you point out.
+
+00:00 The complaint
+00:06 New HUD
+00:14 Rockets from 100 m
+00:22 What's next (sounds)
+
+Play free in your browser, no download: https://playgama.ai/play/jqnswxkj52ztwn
+#indiegame #gamedev #solodev #browsergame #grapplinghook

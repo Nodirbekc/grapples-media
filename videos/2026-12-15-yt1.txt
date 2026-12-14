@@ -1,0 +1,4 @@
+TITLE: I'm a solo dev. "You can tell AI made it by the UI" — so I redrew it 🪝 #shorts
+DESC: Three comments said the UI gives it away. Fair. v18: my own HUD — new font, angled panels, segmented health bar. Before: v17, after: v18. What should I fix next? 👇
+Play free in your browser: https://playgama.ai/play/jqnswxkj52ztwn
+#shorts #indiegame #gamedev #solodev #browsergame
