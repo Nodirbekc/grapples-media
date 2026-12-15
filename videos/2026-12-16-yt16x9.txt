@@ -1,0 +1,5 @@
+TITLE: Solo dev update v19: I remade every sound in my game (sound ON) 🔊
+DESC: You said the sound effects made it feel fake, so v19 replaces them: a heavier hook launch with a cable whir, a metal claw that bites into concrete, wind that grows with your speed, layered explosions with sub-bass and a city echo. All synthesized in the browser, no sample packs. First the old sounds, then the new ones.
+Play free in your browser (PC + mobile, no download): https://playgama.ai/play/jqnswxkj52ztwn
+Part 3 of replacing every part people called fake: hands (v17), HUD (v18), sounds (v19). What should go next?
+#indiegame #gamedev #solodev #browsergame #sounddesign #grapplinghook
