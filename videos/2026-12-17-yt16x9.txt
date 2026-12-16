@@ -1,0 +1,5 @@
+TITLE: Solo dev update v20: I replaced the sky (real clouds) | Grapples, free browser game
+DESC: Part 4 of replacing every part of my game you called fake. v20 adds a living sky: procedural clouds that drift, lit by the sun, with a different look for day, sunset, dusk and night. Real 60 fps gameplay, captured frame by frame, game sounds from the game itself.
+Chapters are on screen. Hands (v17), HUD (v18), sounds (v19), sky (v20) — all from your comments. What should be part 5?
+Play free in your browser: https://playgama.ai/play/jqnswxkj52ztwn
+#indiegame #gamedev #solodev #browsergame #devlog

@@ -1,0 +1,4 @@
+TITLE: Replacing every AI part of my game — part 4: the sky ☁️ #shorts
+DESC: A commenter asked: if you replace every part of a ship, is it the same ship? So I'm swapping my game's parts one by one. Hands, HUD, sounds — now the sky: real moving clouds, lit by the sun, different at day, sunset and night (v20). Old sky first, then new. What's part 5? 👇
+Play free in your browser: https://playgama.ai/play/jqnswxkj52ztwn
+#shorts #indiegame #gamedev #solodev #browsergame #shipoftheseus
