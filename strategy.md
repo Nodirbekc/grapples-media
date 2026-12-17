@@ -557,3 +557,10 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - TikTok: no browser in this cloud run → queue WAITING (12-04..12-18 tt1..3, 45 files; 12-10+ all 60 fps). Evening report: one line.
 - Yandex Games 12-17: still not listed.
 - Repo .git = 2.5 GB → ~3 GB by ~12-19; then git rm posted videos older than 14 days.
+
+## 2026-12-17 evening run (~14:52–15:15 UTC)
+- IG: posted 2026-12-17-ig3 'Name a game with a BETTER sky' 14:53Z (media 18107390054413365; 60/1 ✓; music funk seed 177, VO am_fenrir) and 2026-12-18-ig2 '"AI sounds." 1/2/3' ~15:10Z (media 18169110682545324; 60/1 ✓; music trap seed 186, VO bm_george). IG today = 3. Morning 12-18: post 2026-12-18-ig1 (Day 9, rope); evening 12-18: 2026-12-18-ig3 + 2026-12-19-ig2 (if made). Never re-post 12-17-ig1/ig2/ig3 or 12-18-ig2.
+- YT: ZdgytVdg4uU ('4 days ago… "Looks way better"') live 12:00Z → only **212 views / 0c in ~3 h** — hater→fan arc is weak on YT too (CzYjUZjTAwk sounds was 459 at the same point). Confirms: lead with a hater QUOTE or a visible before/after, not the happy ending. Windsor upload used this morning → none tonight. Next morning: 2026-12-18-yt1 (rope before/after split) as planned.
+- Stats: IG Day 8 (sky) **1779** in ~9 h = new best Day episode; account views 12-15 4212, 12-16 3593, 12-17 partial 1825; new followers 0 (Windsor cache). YT lifetime ≈ 15.8k across 37 Shorts (+~800 since last night), CzYjUZjTAwk 956/3c. TikTok 12-11..16: 0/5/3/0/0/0 views, 0 followers.
+- Comments: nothing new on IG/YT/TikTok since the morning (abusive @nayan_.sm already hidden). Replies 0.
+- TikTok: no browser in this cloud run → queue WAITING (12-04..12-18 tt1..3, 45 files).
