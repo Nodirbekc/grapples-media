@@ -1,0 +1,5 @@
+"AI sounds." 🔊 Fair — every sound in my game is synthesized in code, no recorded samples yet. Sound ON: 1 = hook, 2 = rocket, 3 = explosion. Which one sounds fake? Comment the number, I fix that one first 👇
+
+▶ Grapples — free in your browser, link in bio
+
+#indiegame #gamedev #solodev #browsergame #gaming #sounddesign

@@ -1,0 +1,4 @@
+TITLE: Solo dev update v21: my grappling rope was a flat line. Now it's a real cable (60 fps gameplay)
+DESC: Part 5 of replacing every part of my browser game that looked fake. Until v20 the grappling rope was a 2D line drawn on top of the screen. v21 makes it a real 3D steel cable: it uncoils when you fire, snaps tight when the claw hits a building, and shakes under tension. Old vs new side by side, then real gameplay at 60 fps — swinging between towers, rockets from the clouds. Already replaced: hands, HUD, sounds, sky. I'm one person; AI tools help me write code, your comments decide what changes next. What's part 6?
+Play free in your browser, no download: https://playgama.ai/play/jqnswxkj52ztwn
+#indiegame #gamedev #solodev #browsergame #grapplinghook

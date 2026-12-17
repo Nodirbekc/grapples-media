@@ -1,0 +1,4 @@
+TITLE: I'm a solo dev. My grappling rope was a flat 2D line. So I made it real 🪝 #shorts
+DESC: Part 5 of replacing every part of my game that looked fake: the rope. Until today it was a 2D line drawn on top of the screen. Now it's a real 3D steel cable — it uncoils when you fire, snaps tight when the claw hits, and shakes under tension. Same flight, old vs new. AI tools help me with code; the fixes come from your comments. What's next? 👇
+Play free in your browser: https://playgama.ai/play/jqnswxkj52ztwn
+#shorts #indiegame #gamedev #solodev #browsergame #grapplinghook

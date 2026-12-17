@@ -1,0 +1,6 @@
+Day 9 of posting my game until 1,000 people play it 🪝 Part 5 of replacing every part that looked fake: the ROPE. It was a flat 2D line drawn on the screen. Now it's a real 3D steel cable — uncoils when you fire, snaps tight when the claw hits, shakes under tension. Hands #1, HUD #2, sounds #3, sky #4, rope #5. What's #6? 👇
+
+Follow for Day 10 👀
+▶ Grapples — free in your browser, link in bio
+
+#indiegame #gamedev #solodev #browsergame #gaming #grapplinghook
