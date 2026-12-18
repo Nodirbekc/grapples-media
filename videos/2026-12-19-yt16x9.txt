@@ -1,0 +1,4 @@
+TITLE: Solo dev update v22: "the swinging is choppy" — so I rebuilt the swing physics (60 fps gameplay)
+DESC: Part 6 of replacing every part of my browser game that people called out. A viewer said the gravity is too strong and the swinging is choppy. v22 "Swing 2.0": the rope used to force your velocity onto its length every frame (that was the choppy feel) — now it only removes the outward pull and keeps your momentum; gravity is softer while you're on the rope and for a moment after you let go; you hang briefly at the top of each arc. Old vs new from the same roof, then real 60 fps gameplay: swings, rockets from height, explosions. Already replaced: hands, HUD, sounds, sky, rope. I'm one person; AI tools help me write code, your comments decide what changes next. What's part 7?
+Play free in your browser, no download: https://playgama.ai/play/jqnswxkj52ztwn
+#indiegame #gamedev #solodev #browsergame #grapplinghook

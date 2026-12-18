@@ -1,0 +1,5 @@
+"Honestly the gravity is a bit too strong and the swinging is kinda choppy." 🪝 Real comment, and he was right. So v22 rebuilt the swing: momentum carries through, the rope doesn't jerk you anymore, softer gravity + hang time at the top. Solo dev, AI tools help with code — your comments decide what I fix. What's next? 👇
+
+▶ Grapples — free in your browser, link in bio
+
+#indiegame #gamedev #solodev #browsergame #gaming #grapplinghook

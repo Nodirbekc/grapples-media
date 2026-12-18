@@ -1,0 +1,4 @@
+TITLE: "Gravity's too strong, the swinging is choppy" — so I rebuilt the swing 🪝 #shorts
+DESC: A viewer wrote: "Honestly the gravity is a bit too strong and the swinging is kinda choppy." Fair. v22 = Swing 2.0: the rope no longer snaps your speed every frame, you keep your momentum through the swing, gravity is softer on the rope and right after you let go, and you hang for a moment at the top. Same roof, old vs new. Solo dev; AI tools help with code, your comments decide what changes.
+Play free in your browser: https://playgama.ai/play/jqnswxkj52ztwn
+#shorts #indiegame #gamedev #solodev #browsergame #grapplinghook
