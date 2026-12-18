@@ -586,3 +586,11 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - TikTok: no browser in this cloud run → queue WAITING (12-04..12-19 tt1..3, 48 files; 12-10+ all 60 fps). Evening report: one line.
 - Yandex Games 12-18: still not listed.
 - Repo .git ≈ 2.8 GB after today → ~3 GB tomorrow. git rm of old files does NOT shrink history; needs owner decision (new repo / LFS / history rewrite) soon.
+
+## 2026-12-18 evening run (~14:52–15:15 UTC)
+- IG: posted 2026-12-18-ig3 'Name a game with a BETTER rope swing' 14:55Z (media 17942675280405542, https://www.instagram.com/reel/DhGBDklhAmb/; 60/1 ✓; music funk seed 187, VO am_fenrir) and 2026-12-19-ig2 '"The gravity is a bit too strong and the swinging is kinda choppy"' 15:12Z (media 17910453750672931; 60/1 ✓; music phonk seed 196, VO bm_george). IG today = 3. Morning 12-19: post 2026-12-19-ig1 (Day 10, swing); evening 12-19: 2026-12-19-ig3 + 2026-12-20-ig2 (if made). Never re-post 12-18-ig1/ig2/ig3 or 12-19-ig2.
+- YT: 2FNBKtI_7Qc (rope 2D→3D) scheduled 15:00Z, on channel (0 views in Windsor cache at 14:56Z). Windsor upload used this morning → none tonight. Queue unchanged (next: 2026-12-19-yt1 'gravity/choppy' hater-quote + split).
+- Stats: IG Day 9 (rope) 1277 / 5.6 s / **50% skip** in ~7 h (weaker than Day 8 sky 1897 / 43%); '"AI sounds" 1/2/3' 1329 / 36%; 'BETTER sky' 1164 / 53%; hater→fan '4 days ago' stuck at 541. IG account views 12-16 3594, 12-17 4429 (best day), 12-18 partial 1264; followers 4. YT lifetime ≈ 16.4k across 38 Shorts (+~550 since last night), ZdgytVdg4uU 721, CzYjUZjTAwk 1019; YT daily analytics lag (last row 12-15). TikTok 12-12..17: 5/3/0/0/1/0 views, 0 followers.
+- Lesson: Day 9 skip 50% — rope split opener is too subtle in frame 1 on a phone; tomorrow's Day 10 opens on the 132 m climb, not the split.
+- Comments: nothing new on IG/YT/TikTok since the morning (all answered). Replies 0. No spam.
+- TikTok: no browser in this cloud run → queue WAITING (12-04..12-19 tt1..3, 48 files).
