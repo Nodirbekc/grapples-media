@@ -1,5 +1,14 @@
 # Grapples promo strategy (living doc, updated by the daily task)
 
+## !!! OWNER PRIORITY 2026-12-18 — PLAYERS, NOT VIEWS (overrides everything below where it differs) !!!
+Facts checked 12-18: Playgama has **114 plays total** (111 on Nov 27 → ~3 new players in 3 weeks of daily videos). Avg play time **3:55 / 5:00** = the ONLY missing qualification target (plays 114/100 ✅, ads 0.78/0.30 ✅). IG 4 followers / 56 posts, YT 2 subs / 38 videos. Views do not turn into players — fix that first.
+- **Live build on Playgama = v23** (12-18, deployed by chat Claude). v23 = v22 + retention pass: rewards at 1:00/3:00/**5:00 (+1500)**/10/15 min, auto-NEXT 8 s after a chapter, PLAY for returning players opens the next chapter's brief, and **Playgama analytics events** (`mission_start`, `mission_done`, `death`, `endless_start`, `quickplay`, `play_time{min}`, all with `play` seconds + build). New game versions must start from game/grapples-v23.html.
+- **Every video ends with a CTA to PLAY** (last 2 s, big text): "PLAY FREE · link in bio" (IG/TikTok) / "PLAY FREE · link on channel" (YT). IG caption line 1 and YT description line 1 = "▶ Play free: https://playgama.ai/play/jqnswxkj52ztwn". Comment-keyword CTA is OK as a second line; reply to those comments with the link.
+- Links in profiles are set: IG bio ✅, YT channel header link "▶ Play Grapples free" ✅ (12-18).
+- **Game improvements must raise avg play time** (first 5 minutes: fewer early deaths, clear next goal, rewards, less menu friction) — not only visuals. Use where players quit (Playgama analytics events / metrics) to pick the fix.
+- **Deploying:** the scheduled tasks cannot upload to Playgama. When a new version is ready, the evening report's FIRST line is: "Новая версия vNN готова — напиши в чат «залей vNN на Playgama»". Log here which build is live.
+- In the evening report always give Playgama numbers: plays, avg play time, ad shows (developer.playgama.com Overview) if a browser is available, else say "Playgama не проверял".
+
 ## !!! OWNER RULES 2026-12-09 — OVERRIDE the task prompt where it differs (prompt still says beat.py) !!!
 - EVERY video smooth **60 fps**, never less. Use ONLY the new frame-stepped pipeline in tools/README.md (rec60.py + bot2.js + sfx.py + edit60.py). Old rec.py / beat.py / edit.py (6–9 fps) are FORBIDDEN. Check ffprobe r_frame_rate=60/1 before posting.
 - Music DIFFERENT in every video: tools/music.py, rotate genre (phonk, drill, jersey, synthwave, hyperpop, trap, dnb) + seed, never repeat a combo; follow what styles trend in Shorts/Reels, but only our own generated music (no real tracks).
