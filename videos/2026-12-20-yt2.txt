@@ -1,0 +1,5 @@
+TITLE: "Add physics to the weapons" — so my gun finally moves 🪝 #shorts
+DESC: ▶ Play free in your browser: https://playgama.ai/play/jqnswxkj52ztwn
+
+A viewer wrote: "YOU (not Claude) should add physics to the weapons/tools so they rock and swing with you instead of being welded to your body." Fair. v26: the gun lags behind when you turn, floats up when you fall, swings with the rope and dips when you land. Same roof, old vs new. Solo dev; AI tools help with code, your comments decide what changes.
+#shorts #indiegame #gamedev #solodev #browsergame #grapplinghook

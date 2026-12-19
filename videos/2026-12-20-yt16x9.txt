@@ -1,0 +1,9 @@
+TITLE: Solo dev update v26: weapon sway from your comment + my real player numbers
+DESC: ▶ Play free in your browser: https://playgama.ai/play/jqnswxkj52ztwn
+
+00:00 v26
+00:06 Weapon sway — a viewer said the gun was welded to the camera. Now it lags behind when you turn, floats when you fall, swings with the rope and dips on landing (old vs new).
+00:12 Real numbers: 114 players, average session 3:55
+00:19 Rewards at 1, 3 and 5 minutes — the big one at 5:00
+Solo dev; AI tools (Claude) help with code, your comments decide what changes. Recorded at 60 fps from the real game.
+#indiegame #gamedev #solodev #browsergame #grapplinghook
