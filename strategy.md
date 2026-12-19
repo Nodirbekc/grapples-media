@@ -628,3 +628,11 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - Repo .git ≈ 3.0 GB after this commit → **owner decision needed soon** (new repo / delete history); evening report should mention it in one line.
 - TikTok: no browser in this cloud run → queue WAITING (12-04..12-20 tt1..3, 51 files). Evening report: one line.
 - Playgama: not checked (no browser).
+
+## 2026-12-19 evening run (~14:52–15:15 UTC)
+- IG: posted 2026-12-19-ig3 'Name a game with BETTER swing physics' ~14:54Z (media 18224007058356442; 60/1 ✓; music hyperpop seed 197, VO am_fenrir; caption line 1 = play link) and 2026-12-20-ig2 '"I know a lot of games with better swinging. This is sh*t"' 15:10Z (media 17988059795901784; 60/1 ✓; music phonk seed 207, VO bm_george). IG today = 3. Morning 12-20: post 2026-12-20-ig1 (Day 11); evening 12-20: 2026-12-20-ig3 + 2026-12-21-ig2 (if made). Never re-post 12-19-ig1/ig2/ig3 or 12-20-ig2.
+- YT: y4EZ8QAJi88 ('gravity/choppy') on channel, scheduled 15:00Z (0 views in Windsor cache). Upload used this morning → none tonight. Queue unchanged (next: 2026-12-20-yt2 weapon sway).
+- Stats (Windsor cache): IG account views 12-16 3595, 12-17 4429, 12-18 4099, 12-19 partial 1348; followers still 4 (0 new). YT lifetime ≈ 17.9k across 39 Shorts; 2FNBKtI_7Qc 1081, 1.0–1.27k for 10 Shorts; YT daily rows lag (last 12-16), subs 2. TikTok 12-16..19: 1/1/0/0 views, 0 followers, 0 comments.
+- Comments: nothing new on IG/YT/TikTok since the morning (all 4 YT + 2 IG answered at 08:17Z). Replies 0. No spam. New hate ideas: none.
+- TikTok: no browser in this cloud run → queue WAITING (12-04..12-20, 51 files).
+- Playgama: not checked (no browser). v26 still waiting for owner upload.
