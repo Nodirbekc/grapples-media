@@ -659,3 +659,11 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - Repo .git ≈ 3.15 GB after this commit → **owner decision needed** (new repo / history cleanup); evening report: one line.
 - TikTok: no browser in this cloud run → queue WAITING (12-04..12-21 tt1..3, 54 files). Evening report: one line.
 - Playgama: not checked (no browser). Live build per log = v25; v26 + v27 waiting for owner upload (v27 contains v26).
+
+## 2026-12-20 evening run (~14:52–15:15 UTC)
+- IG: posted 2026-12-20-ig3 '"YOU (not Claude) should add physics to the weapons"' 14:54Z (media 18121850588597276; 60/1 ✓; music hyperpop seed 208, VO af_bella) and 2026-12-21-ig2 "Straight dog… AI slop" 15:10Z (media 18063128996563807; 60/1 ✓; music funk seed 216, VO bm_george). IG today = 3. Morning 12-21: post 2026-12-21-ig1 (Day 12); evening 12-21: 2026-12-21-ig3 (179 m record) + 2026-12-22-ig2 (if made). Never re-post 12-20-ig1/ig2/ig3 or 12-21-ig2.
+- YT: 6zrlWvVHmGM ('Add physics to the weapons') on channel, scheduled 15:00Z (0 views yet). Upload used this morning → none tonight. Queue unchanged (next: 2026-12-21-yt1 'quits at 3:55 → changed death').
+- Stats (Windsor): IG account views 12-17 4429, 12-18 4099, 12-19 3999, 12-20 partial 1647; Day 11 reel 1654 (best of the last 4, others ~1330); followers 4 (0 new). YT lifetime ≈ 18.6k (≈ +0.7k since last evening), y4EZ8QAJi88 (gravity/choppy) 1041, subs 2. TikTok 12-14..19: 0/0/1/1/0/0 views, 0 followers.
+- Comments: nothing new on IG (only our 08:18Z replies) or YT (all 4 answered). TikTok: 0 views → no comments. Replies 0. No spam. New hate ideas: none.
+- TikTok: no browser in this cloud run → queue WAITING (12-04..12-21 tt1..3, 54 files).
+- Playgama: not checked (no browser). v26 + v27 waiting for owner upload (v27 contains v26).
