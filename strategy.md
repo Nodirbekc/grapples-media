@@ -2,7 +2,8 @@
 
 ## !!! OWNER PRIORITY 2026-12-18 — PLAYERS, NOT VIEWS (overrides everything below where it differs) !!!
 Facts checked 12-18: Playgama has **114 plays total** (111 on Nov 27 → ~3 new players in 3 weeks of daily videos). Avg play time **3:55 / 5:00** = the ONLY missing qualification target (plays 114/100 ✅, ads 0.78/0.30 ✅). IG 4 followers / 56 posts, YT 2 subs / 38 videos. Views do not turn into players — fix that first.
-- **NEW v26 ready (12-19 morning, repo game/grapples-v26.html): weapon sway — answer to YT @LuxionRoblox 'YOU (not Claude) should add physics to the weapons so they rock and swing with you instead of being welded to your body': gun lags behind turns, floats up when falling, rolls with the rope swing, damped dip on landing; launcher follows; damped when scoped. Only updateView changed + build tag v26. Tested in recorder (D/B/C takes, 0 page errors). Owner: «залей v26 на Playgama».**
+- **NEW v27 ready (12-20 morning, repo game/grapples-v27.html, built on v26): ROOFTOP RESCUE — first death of a run during the first ~5:30 of session play no longer ends the game: the hook yanks you onto the nearest rooftop (60% HP, ~4 s shield), banner 'ROOFTOP RESCUE', analytics event `rescue`. Aimed straight at avg play time (3:55 → 5:00: fewer early game-overs). Tested in recorder (R27 + C takes, 0 page errors). Project still full → repo only. Owner: «залей v27 на Playgama» (v27 includes v26 sway).**
+- **v26 ready (12-19 morning, repo game/grapples-v26.html): weapon sway — answer to YT @LuxionRoblox 'YOU (not Claude) should add physics to the weapons so they rock and swing with you instead of being welded to your body': gun lags behind turns, floats up when falling, rolls with the rope swing, damped dip on landing; launcher follows; damped when scoped. Only updateView changed + build tag v26. Tested in recorder (D/B/C takes, 0 page errors). Owner: «залей v26 на Playgama».**
 - **Live build on Playgama = v25** (12-19: AudioContext fixed at 48 kHz + latencyHint balanced — owner laptop audio device runs at 192 kHz, 4x audio CPU, sound dropped out on weak CPU. Start new versions from game/grapples-v25.html.) Previous v24 (12-18 evening: sound fix — "deafen" lowpass now only for explosions <6 m, floor 2.5 kHz, recovers in ~0.4 s, max once per 2.5 s (before: every blast <12 m cut sound to ~1.7 kHz for 1–2 s = owner heard sound cutting out); reverb sends disconnected on end (node leak); reverb IR 1.0 s. New versions start from game/grapples-v24.html.) Previous: v23 (12-18, deployed by chat Claude). v23 = v22 + retention pass: rewards at 1:00/3:00/**5:00 (+1500)**/10/15 min, auto-NEXT 8 s after a chapter, PLAY for returning players opens the next chapter's brief, and **Playgama analytics events** (`mission_start`, `mission_done`, `death`, `endless_start`, `quickplay`, `play_time{min}`, all with `play` seconds + build). 
 - **Every video ends with a CTA to PLAY** (last 2 s, big text): "PLAY FREE · link in bio" (IG/TikTok) / "PLAY FREE · link on channel" (YT). IG caption line 1 and YT description line 1 = "▶ Play free: https://playgama.ai/play/jqnswxkj52ztwn". Comment-keyword CTA is OK as a second line; reply to those comments with the link.
 - Links in profiles are set: IG bio ✅, YT channel header link "▶ Play Grapples free" ✅ (12-18).
@@ -121,13 +122,17 @@ Also seen (not broken down, not game promo): segmentzerostories DggY4khqsmL "Com
 | 12-18 08:2x | 12-18-ig1 'Day 9 — rope' (media 17935488186431461) | 1291 | 5.6s | 50% |
 | 12-18 14:55 | 12-18-ig3 'Name a game with a BETTER rope swing' (17942675280405542) | 1422 (~17h) | 5.6s | 52% + hater '…better swinging this is sh*t' → 12-20 ig2/tt2 |
 | 12-18 15:12 | 12-19-ig2 '"gravity too strong, swinging choppy"' (17910453750672931) | 1431 (~17h) | 6.8s | 48% |
-| 12-19 08:2x | 12-19-ig1 'Day 10 — swing' (media 17915893185667325) | new | | |
+| 12-19 08:2x | 12-19-ig1 'Day 10 — swing' (media 17915893185667325) | 1329 | 7.6s | 56% |
+| 12-19 14:53 | 12-19-ig3 'Name a game with BETTER swing physics' (18224007058356442) | 1330 (~17h) | 5.7s | 56% → 'Name a game' series = weakest now, retire it |
+| 12-19 15:09 | 12-20-ig2 '"I know a lot of games with better swinging. This is sh*t"' (17988059795901784) | 1329 (~17h) | **9.0s** | **34%** + 2 'Ai slop' comments → hater-quote still #1 (→ 12-21 ig2/yt2/tt2) |
+| 12-20 08:17 | 12-20-ig1 'Day 11 — 114 players, avg 3:55' (media 18075338843788421) | new | | |
 (12-14 refresh: '"looks 100% AI generated"' 2549 / 9.6 s, 'Nobody's gonna play this' 1695, Day 2 1403, Day 3 1363, 'BETTER swinging' 1223, 'BETTER rockets' 1173.)
 
 ### YouTube Shorts (Grapples)
 | Date (UTC) | Short | Views |
 |---|---|---|
-| 12-19 15:00 | "Gravity's too strong, the swinging is choppy" — so I rebuilt the swing (y4EZ8QAJi88, uploaded 12-19 morning) | scheduled |
+| 12-20 15:00 | "Add physics to the weapons" — so my gun finally moves (6zrlWvVHmGM, uploaded 12-20 morning) | scheduled |
+| 12-19 15:00 | "Gravity's too strong, the swinging is choppy" — so I rebuilt the swing (y4EZ8QAJi88) | **1055 / 0c in ~17 h** (comment-quote fix = 8th 1k+ Short) |
 | 12-18 15:00 | I'm a solo dev. My grappling rope was a flat 2D line. So I made it real (2FNBKtI_7Qc) | **1075 / 4c in ~17 h** (visible fix = YT winner again; 3 comments 'solo dev = Claude' → 12-20 yt1) |
 | 12-17 12:00 | 4 days ago: "UI, SFX, player model." Today: "Looks way better." (ZdgytVdg4uU) | 693 / 1c in ~20 h (hater→fan arc = mid; @LuxionRoblox 'gravity too strong, swinging choppy' → v22) |
 | 12-16 12:00 | I'm a solo dev. "You can tell AI made it by the sounds" — so I remade every sound (CzYjUZjTAwk) | **904 / 3c in ~20 h** (fix you can HEAR works; UI Short gr2Ig4rGJcY only 129) |
@@ -248,6 +253,8 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 55. (12-15) 'Ship of Theseus progress bar': every fix video ends with a 3/10 bar (hands, HUD, sounds …) and asks 'what's part 4?' — turns hate into a countdown series; part 4 candidates: enemy models (named twice), sky/lighting, menu.
 63. (12-19) **Honest player numbers as the hook (owner priority = players):** 'Day 11 — 114 players, avg 3:55, goal 5:00' + '114 people played. Can you last 5 minutes?' challenge tied to the real 5:00 reward (v23). Comment-your-time = cheap comments AND sends people into the game with a goal. Next: weekly 'players: 114 → N' update with the real Playgama number.
 64. (12-19) **'Solo dev? You mean someone who asks Claude?'** — 3 YT comments attack the 'solo dev' phrase → own it ('Yes. Claude writes code, I decide, you pick the fixes'). If it lands, switch YT opener from 'I'm a solo dev' to 'One person + Claude'.
+66. (12-20) **'Same death. Old vs new'** — every game change that touches failure (death, falling, missing a hook) as a synced OLD|NEW split with the death at ~4.5 s; honest, visual, and the payoff (being saved) is the hook. Next: 'POV: you've died 0 times in 5 minutes' once players report times.
+67. (12-20) **Comment → record pin**: 'My record 179 m. Beat it' (real HUD number, new 🏆 from the R27 take) on IG for the first time (12-21 ig3) — reply-video with the best comment's height.
 65. (12-19) **Viewer-picks duel:** ask haters to 'name one game with better swinging', then a 'Mine vs the game you named' side-by-side swing test (record only our game + describe theirs in words — no foreign footage/brands on screen).
 14. YT POV series ideas for next days (12-04 used 'late for school'): "POV: you're late for school but you have a GRAPPLING HOOK", "POV: the elevator is broken…", "POV: you dropped your phone off the roof…".
 
@@ -263,6 +270,7 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - YouTube upload via Windsor returned "rate-limited" on every try 11-30 15:00–16:00 UTC (6 tries). If it still fails on 12-01 morning after 4 tries, send a support request with contact_windsor (category support, in English, include connector youtube, action upload_video, account 138336, error text) and note it here.
 
 ## Yandex Games
+- 2026-12-20: WebSearch — still not on yandex.ru/games.
 - 2026-12-19: WebSearch — still not on yandex.ru/games.
 - 2026-12-18: WebSearch — still not on yandex.ru/games.
 - 2026-12-17: WebSearch — still not on yandex.ru/games.
@@ -636,3 +644,18 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - Comments: nothing new on IG/YT/TikTok since the morning (all 4 YT + 2 IG answered at 08:17Z). Replies 0. No spam. New hate ideas: none.
 - TikTok: no browser in this cloud run → queue WAITING (12-04..12-20, 51 files).
 - Playgama: not checked (no browser). v26 still waiting for owner upload.
+
+## 2026-12-20 morning run (~08:14–09:05 UTC)
+- IG: posted 2026-12-20-ig1 'Day 11 — 114 players' (media 18075338843788421), caption line 1 = play link. Evening 12-20: post 2026-12-20-ig3 ('"YOU (not Claude) should add physics to the weapons"') + **2026-12-21-ig2 ('"Straight dog… AI slop"' hater-quote)**. Morning 12-21: 2026-12-21-ig1 (Day 12, rooftop rescue). Never re-post 12-20-ig1/ig2.
+- YT (Windsor 1/day): uploaded 2026-12-20-yt2 '"Add physics to the weapons" — so my gun finally moves' as **6zrlWvVHmGM**, private, publish 2026-12-20 15:00Z, cat 20, description line 1 = play link.
+- **YT QUEUE (not uploaded, best first):** 2026-12-21-yt1 ('avg player quits at 3:55 → so I changed death', OLD/NEW split = winning visible-fix format), 2026-12-21-yt2 ('"AI slop" — name ONE thing'), 2026-12-20-yt1 ('Solo dev? You mean someone who asks Claude?'), 2026-12-21-yt16x9 (v27 update, 30.6 s), 2026-12-20-yt3, 2026-12-20-yt16x9, 2026-12-21-yt3 (179 m record), 2026-12-18-yt2, 2026-12-19-yt16x9, 2026-12-19-yt3, 2026-12-17-yt1, 2026-12-18-yt16x9, 2026-12-19-yt2, 2026-12-16-yt16x9, 2026-12-17-yt16x9, 2026-12-13-yt2, 2026-12-16-yt3, 2026-12-18-yt3, 2026-12-16-yt2, 2026-12-17-yt3, 2026-12-14-yt1, 2026-12-15-yt2, 2026-12-13-yt16x9, 2026-12-14-yt16x9, 2026-12-14-yt2, 2026-12-12-yt3, 2026-12-12-yt16x9, 2026-12-11-yt16x9, 2026-12-13-yt3, 2026-12-11-yt3, 2026-12-12-yt2, 2026-12-11-yt2, 2026-12-10-yt3, 2026-12-10-yt1; HUD-themed last: 2026-12-15-yt3, 2026-12-15-yt16x9. Next morning: upload 2026-12-21-yt1 for 12-21 15:00Z. 16:9 backlog = 10.
+- Stats (Windsor): YT y4EZ8QAJi88 (gravity/choppy) 1055 in ~17 h; 2FNBKtI_7Qc 1092/9c; 10+ Shorts at 1.0–1.27k. IG: hater-quote '"…This is sh*t"' 1329 / **9.0 s / 34%** (best watch since 12-15), Day 10 1329 / 56%, 'BETTER swing physics' 1330 / 56% → retire 'Name a game', Day series weakening (skip 56%) → Day 12 opens on the death split instead of a plain swing. TikTok 12-14..20: 0/0/1/1/0/0/0 views, 0 followers.
+- Comments: IG replied 2 new 'Ai slop' comments under 12-20-ig2 (@strike7ii, @_videogamedeveloper_) — honest (AI helps with code), asked for one concrete thing. YT: nothing new (all answered). TikTok: none. No spam.
+- **Game v27 (rooftop rescue)** — see owner-priority block. Repo game/grapples-v27.html; project_write refused again (project full).
+- Takes (60 fps, bot4, roof:3 day): A v26 vertical pure swing 42 s (weak: lots of street/walls; usable 0.3–2.0, 10.0–11.9 rise to 96 m, **33.2–36.2 skyline 124→143 m**), R26 v26 9 s forced death at bot frame 330 → YOU DIED (OLD), R27 v27 same setup 13 s → ROOFTOP RESCUE at ~5.2 s, then **7.4–11.0 climb to a new 179 m record**, C v27 16:9 rockets every 300 + death at 420 → rescue 6.5 s (0.3–4.6, 5.6–9.6, 10.4–14.4, 15.4–18.2, 21.5–24.5, 26–27.5, 30–31.4, 34.8–36.8). Splits SV (vertical OLD|NEW, labels y 0.245) + SH (16:9). Forced death: setup js rAF loop `if(__bot.frames>=N){P.inv=0;damagePlayer(999)}`; keep N < ~1200 because the rescue window uses real seconds (AdGate.play) and the recorder runs ~4x slower than real time.
+- Made 12-21 x10 (all 60/1, frames checked, real game audio): yt1 'AVG PLAYER QUITS AT 3:55 · SO I CHANGED DEATH' (SV+R27+A), yt2 '"AI SLOP" · name one thing' (R27+A), yt3 'MY RECORD: 179 M · BEAT IT' (R27+A), yt16x9 'Solo dev update v27' 4 chapters (C+SH, 30.6 s), ig1 'Day 12 · avg 3:55 · goal 5:00' (SV+R27+A), ig2 '"Straight dog… AI slop"' (A+R27+SV), ig3 'My record 179 m' (R27+A), tt1 'POV: you die… but the rope doesn't let go' (R27+A, whisper), tt2 '"AI slop"' (R27+SV+A), tt3 'OLD or NEW? 1 or 2' (SV+R27). Every video ends with PLAY FREE CTA; captions line 1 = play link.
+- **Music log 12-21 (seeds 211–220):** yt1 drill 211, yt2 phonk 212, yt3 jersey 213, yt16x9 synthwave 214, ig1 trap 215, ig2 funk 216, ig3 dnb 217, tt1 hyperpop 218, tt2 phonk 219, tt3 trap 220. Next run: seeds 221+. Trend check 12-20 (WebSearch): nothing new; phonk still the default.
+- VO voices 12-21: am_puck (yt1), am_fenrir (yt2), bm_fable (yt3), am_michael (16x9, ig1), bm_george (ig2), af_bella (ig3), af_heart (tt1 whisper), am_onyx (tt2), af_nicole (tt3).
+- Repo .git ≈ 3.15 GB after this commit → **owner decision needed** (new repo / history cleanup); evening report: one line.
+- TikTok: no browser in this cloud run → queue WAITING (12-04..12-21 tt1..3, 54 files). Evening report: one line.
+- Playgama: not checked (no browser). Live build per log = v25; v26 + v27 waiting for owner upload (v27 contains v26).

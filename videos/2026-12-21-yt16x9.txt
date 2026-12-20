@@ -1,0 +1,9 @@
+TITLE: Solo dev update v27: your first death doesn't end the game anymore (rooftop rescue)
+DESC: ▶ Play free in your browser: https://playgama.ai/play/jqnswxkj52ztwn
+
+00:00 v27
+00:05 Why: average play time is 3:55, my goal is 5:00
+00:10 Rooftop rescue — first death in a run (during your first ~5 minutes) pulls you onto the nearest roof with 60% HP (old vs new)
+00:20 Back in the fight: rockets from the rooftops
+Solo dev; AI tools (Claude) help with code, your comments decide what changes. Recorded at 60 fps from the real game.
+#indiegame #gamedev #solodev #browsergame #grapplinghook

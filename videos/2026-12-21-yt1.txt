@@ -1,0 +1,5 @@
+TITLE: The average player quits at 3:55. So I changed what happens when you die 🪝 #shorts
+DESC: ▶ Play free in your browser: https://playgama.ai/play/jqnswxkj52ztwn
+
+Real number from my game page: average play time 3:55. My goal is 5:00. So in v27 your first death in a run (during your first ~5 minutes) doesn't end it — the hook yanks you up onto the nearest rooftop with 60% HP. Same moment, old vs new. Solo dev; AI tools help with code, your comments decide what changes.
+#shorts #indiegame #gamedev #solodev #browsergame #grapplinghook
