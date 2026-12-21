@@ -1,0 +1,5 @@
+TITLE: The average player quits at 3:55. So my game now always gives you a next goal 🎯 #shorts
+DESC: ▶ Play free in your browser: https://playgama.ai/play/jqnswxkj52ztwn
+
+Real number from my game page: average play time 3:55, my goal is 5:00. So v28 adds live goals: a goal is always on screen (hook chain, kills, height, air kills, headshots). Finish it → coins → the next one gets harder. Solo dev; AI tools help with code, your comments decide what changes.
+#shorts #indiegame #gamedev #solodev #browsergame #grapplinghook

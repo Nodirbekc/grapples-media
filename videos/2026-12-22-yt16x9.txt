@@ -1,0 +1,10 @@
+TITLE: Solo dev update v28: players quit at 3:55, so I added live goals
+DESC: ▶ Play free in your browser: https://playgama.ai/play/jqnswxkj52ztwn
+
+Real data from my game page: the average player quits at 3:55. v28 adds live goals — there's always a next goal on screen (hook chain, kills, height, air kills, headshots). Finish one, get coins, get the next, harder one.
+00:00 Players quit at 3:55
+00:06 Live goals
+00:15 Boss + rockets
+00:20 The swing
+Comment the goal you want next — I'll add the best one. Solo dev; AI tools help with code, your comments decide what changes.
+#indiegame #gamedev #solodev #browsergame #grapplinghook
