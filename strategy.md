@@ -693,3 +693,11 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - TikTok: no browser in this cloud run → queue WAITING (12-04..12-22 tt1..3, 57 files). Evening report: one line.
 - Playgama: not checked (no browser). Live build per log = v25; v26/v27/v28 waiting for owner upload (v28 contains all).
 - Yandex Games 12-21: still not listed.
+
+## 2026-12-21 evening run (~14:52–15:15 UTC)
+- IG: posted 2026-12-21-ig3 'My record 179 m' ~14:52Z (media 18165049816506578; 60/1 ✓; music dnb seed 217, VO af_bella; caption line 1 = play link) and 2026-12-22-ig2 "Made by AI btw" ~15:09Z (media 18043458422652195; 60/1 ✓; music funk seed 225, VO bm_george). IG today = 3. Morning 12-22: post 2026-12-22-ig1 (Day 13, live goals); evening 12-22: 2026-12-22-ig3 ('Comment a goal') + 2026-12-23-ig2 (if made). Never re-post 12-21-ig1/ig2/ig3 or 12-22-ig2.
+- YT: ReDm_pNThYc ('quits at 3:55 → changed death') on channel, scheduled 15:00Z (0 views yet). Upload used this morning → none tonight. Queue unchanged (next: 2026-12-22-yt1 live goals).
+- Stats (Windsor): IG account views 12-19 3999, 12-20 4128, 12-21 partial 1205; Day 12 (rescue) 1204 in ~6.5 h, Day 11 1732 (best of the week); followers 4 (0 new). YT lifetime ≈ 19.8k across 41 Shorts (+≈0.3k since morning), 6zrlWvVHmGM 881/4c, **subs 4 (was 2 on 12-20)**. TikTok 12-15..20: 0/1/1/0/0/0 views, 0 followers.
+- Comments: nothing new on IG/YT since the morning (both 12-20 YT comments already answered); TikTok only our own link comment. Replies 0. No spam. New hate ideas: none.
+- TikTok: no browser in this cloud run → queue WAITING (12-04..12-22 tt1..3, 57 files).
+- Playgama: not checked (no browser). v26/v27/v28 waiting for owner upload (v28 contains all).
