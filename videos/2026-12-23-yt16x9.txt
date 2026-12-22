@@ -1,0 +1,11 @@
+TITLE: Solo dev update v29: players quit at 3:55, so 2 goals now turn your rope GOLD
+DESC: ▶ Play free in your browser: https://playgama.ai/play/jqnswxkj52ztwn
+
+Real data from my game page: average play time 3:55, goal 5:00. v28 added live goals; v29 adds the golden rope — every second goal turns your rope gold for 15 seconds with double coins on every kill.
+00:00 Players quit at 3:55
+00:04 2 goals = golden rope
+00:10 Coins ×2 for 15 seconds
+00:15 Old vs new
+00:18 Still climbs: 190 m
+Comment the goal you want next. Solo dev; AI tools help with code, your comments decide what changes.
+#indiegame #gamedev #solodev #browsergame #grapplinghook
