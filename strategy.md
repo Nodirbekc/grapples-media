@@ -727,3 +727,12 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - TikTok: no browser in this cloud run → queue WAITING (12-04..12-23 tt1..3, 60 files). Evening report: one line.
 - Playgama: not checked (no browser). Live build per log = v25; v26–v29 waiting for owner upload (v29 contains all).
 - Yandex Games 12-22: still not listed.
+
+## 2026-12-22 evening run (~14:52–15:12 UTC)
+- IG: posted 2026-12-22-ig3 'Comment a goal · I add the best one' ~14:53Z (media 18075929210502845; 60/1 ✓; music dnb seed 226, VO af_bella; caption line 1 = play link) and 2026-12-23-ig2 '"Nice Claude"' ~15:08Z (media 18053461124826489; 60/1 ✓; music hyperpop seed 236, VO bm_george). IG today = 3. Morning 12-23: post 2026-12-23-ig1 (Day 14, golden rope); evening 12-23: 2026-12-23-ig3 ('OLD or NEW rope?') + 2026-12-24-ig2 (if made). Never re-post 12-22-ig1/ig2/ig3 or 12-23-ig2.
+- YT: p3RmDIqc1bI ('quits at 3:55 → live goals') on channel, scheduled 15:00Z (0 views at 14:54Z). Upload used this morning → none tonight. Queue unchanged (next: 2026-12-23-yt1 golden rope).
+- Stats (Windsor): IG account views 12-20 4128, 12-21 3701, 12-22 partial 1222; Day 13 (live goals) 1207 / 42% skip / 6.4 s in ~6.5 h; '"Made by AI btw"' 1251 / 7.6 s; followers 4 (0 new), 67 media. YT lifetime ≈ 20.9k across grapples Shorts (channel also shows 4 non-Grapples 'What if' videos — not ours, ignore), ReDm_pNThYc 1026/2c, 6zrlWvVHmGM 918/4c, **subs 5 (was 4)**. TikTok 12-20..22: 0/0/0 views, 0 followers.
+- Comments: IG replied 1 (@dopamine.hacks 'Bro its an AI answering the comments too' → honest: AI helps draft replies, I read all, fixes are real); hid 1 abusive (@nayan_.sm 12-17 'kill yourself'). @dopamine.hacks 2nd comment (insult only) left unanswered. YT: no new Grapples comments. TikTok: none.
+- **Hate → video idea:** '"Even the replies are AI"' (IG @dopamine.hacks, 12-21) → reply video: owner's REAL recorded voice/face reading a comment + the change it caused (only a human voice disproves it; ask owner for a 10 s voice memo). Game idea: in-game 'Fixed by your comments' credits list on the menu (names + fix), proves the loop inside the game.
+- TikTok: no browser in this cloud run → queue WAITING (12-04..12-23 tt1..3, 60 files).
+- Playgama: not checked (no browser). v26–v29 waiting for owner upload (v29 contains all). Repo .git ≈ 3.4+ GB → owner decision pending.
