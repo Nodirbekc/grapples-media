@@ -24,6 +24,7 @@ async def main(html, evf, out, dur, f0):
           const map={hook:['hook'],latch:['attach'],rocket:['rocket'],kill:['kill'],nade:['throwG'],focus:['focusOn'],mg:['negev'],blade:['swing'],sniper:['awp']};
           for(const [fr,k] of ev){const t=(fr-f0)/60; if(t<0||t>=dur)continue;
             if(typeof k==='string'&&k[0]==='y'){ys.push([t,parseFloat(k.slice(1))]);continue;}
+            if(typeof k==='string'&&k.startsWith('ring')){window.__simT=t+0.01; S.ring&&S.ring(+k.slice(4)||1); continue;}
             const m=map[k]; if(!m)continue; if(k==='mg'&&t-(last.mg||-1)<0.06)continue; last[k]=t;
             window.__simT=t+0.01; m.forEach(n=>S[n]&&S[n]());
             if(k==='latch'){window.__simT=t+0.45; S.release&&S.release();}

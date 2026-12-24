@@ -728,6 +728,11 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - Playgama: not checked (no browser). Live build per log = v25; v26–v29 waiting for owner upload (v29 contains all).
 - Yandex Games 12-22: still not listed.
 
+## 2026-12-23 morning run — DELAYED (container paused ~23 h; resumed 12-24 07:26 UTC)
+- Done 12-23 08:28Z: YT uploaded 2026-12-23-yt1 'Finish 2 goals and your rope turns GOLD' as **YbSvFr-0E-o** (private, publish 2026-12-23 15:00Z). IG posted 2026-12-23-ig1 'Day 14 — golden rope' (media 17962453635324023).
+- 12-23 evening run left no commit: 2026-12-23-ig3 (OLD/NEW vote — vote format flops on IG) NOT posted, kept out on purpose.
+- **In progress (this run, 12-24 ~07:30–09:30Z): game v30 SKY RINGS (game/grapples-v30.html) + 12-24 x10 videos from v30 takes.** 12-24 morning run: do NOT make 12-24 files; make 12-25. The 12-24 YT upload slot is free for the 12-24 morning run (Windsor 1/day resets 08:00 UTC).
+
 ## 2026-12-22 evening run (~14:52–15:12 UTC)
 - IG: posted 2026-12-22-ig3 'Comment a goal · I add the best one' ~14:53Z (media 18075929210502845; 60/1 ✓; music dnb seed 226, VO af_bella; caption line 1 = play link) and 2026-12-23-ig2 '"Nice Claude"' ~15:08Z (media 18053461124826489; 60/1 ✓; music hyperpop seed 236, VO bm_george). IG today = 3. Morning 12-23: post 2026-12-23-ig1 (Day 14, golden rope); evening 12-23: 2026-12-23-ig3 ('OLD or NEW rope?') + 2026-12-24-ig2 (if made). Never re-post 12-22-ig1/ig2/ig3 or 12-23-ig2.
 - YT: p3RmDIqc1bI ('quits at 3:55 → live goals') on channel, scheduled 15:00Z (0 views at 14:54Z). Upload used this morning → none tonight. Queue unchanged (next: 2026-12-23-yt1 golden rope).
