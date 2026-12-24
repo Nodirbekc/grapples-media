@@ -2,6 +2,7 @@
 
 ## !!! OWNER PRIORITY 2026-12-18 — PLAYERS, NOT VIEWS (overrides everything below where it differs) !!!
 Facts checked 12-18: Playgama has **114 plays total** (111 on Nov 27 → ~3 new players in 3 weeks of daily videos). Avg play time **3:55 / 5:00** = the ONLY missing qualification target (plays 114/100 ✅, ads 0.78/0.30 ✅). IG 4 followers / 56 posts, YT 2 subs / 38 videos. Views do not turn into players — fix that first.
+- **NEW v30 ready (12-24, repo game/grapples-v30.html, built on v29): SKY RINGS — when you are airborne above ~24 m, a glowing ring appears on your flight line (gently drifts toward your path); fly through it → +10×streak coins (×2 during golden rope, ring turns gold), chime that rises with the streak, burst + FOV punch, HUD pill '◎ SKY RINGS ×N', 'RING STREAK ×3/6/…' announce; streak resets when you land. Analytics event `rings` {n,best} every 5 rings. Aimed at avg play time: constant moment-to-moment reward for swinging, guides new players upward. Tested in recorder: 3 takes (A 10 rings / streak ×3, B 9 rings / streak ×3, C 9 rings), 0 page errors. Recorder: expose RINGS in __grpx; game emits 'ringN' into window.__ev, tools/gamesfx.py now renders the ring chime. Project full → repo only. Owner: «залей v30 на Playgama» (v30 includes v26–v29).**
 - **NEW v29 ready (12-22 morning, repo game/grapples-v29.html, built on v28): GOLDEN ROPE RUSH — every 2nd completed live goal turns the rope gold for 15 s (gold cable + sparks, banner '⚡ GOLDEN ROPE', gold HUD pill with countdown under the goal pill) and doubles all kill coins; analytics event `rush` {n}. Aimed at avg play time: a visible mid-term reward every ~2 goals. Tested in recorder (smoke + A/B/C takes, 0 page errors). Project full → repo only. Owner: «залей v29 на Playgama» (v29 includes v26–v28). Note: bot4 rarely finishes goal 1 (hook chain ×3 without touching ground) in 40 s → for footage set GOALS.i=2 (alt 50 m) + RUSH.n=1 in setup js; real first-time players may also find chain ×3 hard — watch `goal_done` i=0 rate.**
 - **v28 ready (12-21 morning, repo game/grapples-v28.html, built on v27): LIVE GOALS — a goal pill is always on screen under the wave box (🎯 hook chain ×3 → kill 6 → swing up to 50 m → 2 air kills → 3 headshots → 12 kills → chain ×5 → 80 m; then the list repeats ×1.5 harder), progress bar, 'GOAL COMPLETE +N' coins + announce, analytics event `goal_done` {i,k,n}. Aimed at avg play time 3:55 → 5:00 (a clear next goal every ~30–60 s). Tested in recorder (smoke + A/B/C takes + final smoke, 0 page errors). Project full → repo only. Owner: «залей v28 на Playgama» (v28 includes v26 sway + v27 rescue).**
 - **NEW v27 ready (12-20 morning, repo game/grapples-v27.html, built on v26): ROOFTOP RESCUE — first death of a run during the first ~5:30 of session play no longer ends the game: the hook yanks you onto the nearest rooftop (60% HP, ~4 s shield), banner 'ROOFTOP RESCUE', analytics event `rescue`. Aimed straight at avg play time (3:55 → 5:00: fewer early game-overs). Tested in recorder (R27 + C takes, 0 page errors). Project still full → repo only. Owner: «залей v27 на Playgama» (v27 includes v26 sway).**
@@ -134,13 +135,18 @@ Also seen (not broken down, not game promo): segmentzerostories DggY4khqsmL "Com
 | 12-21 08:18 | 12-21-ig1 'Day 12 — rooftop rescue' (media 18000374729842102) | 1223 | 5.3s | 48% |
 | 12-21 14:53 | 12-21-ig3 'My record 179 m' (18165049816506578) | 1206 (~17h) | 5.0s | **64%** → record-challenge FLOP on IG, don't repeat |
 | 12-21 15:08 | 12-22-ig2 '"Made by AI btw"' (18043458422652195) | 1251 (~17h) | **7.6s** | 44% |
-| 12-22 08:22 | 12-22-ig1 'Day 13 — live goals' (media 17922103056263590) | new | | |
+| 12-22 08:22 | 12-22-ig1 'Day 13 — live goals' (media 17922103056263590) | 1214 | 6.4s | 42% |
+| 12-22 14:53 | 12-22-ig3 'Comment a goal' (18075929210502845) | 1315 | 5.7s | **64%** → comment-a-goal = flop like the record challenge |
+| 12-22 15:09 | 12-23-ig2 '"Nice Claude"' (18053461124826489) | **1594** | **8.1s** | **30% = best skip ever** → hater-quote with a short concrete claim |
+| 12-23 08:29 | 12-23-ig1 'Day 14 — golden rope' (17962453635324023) | 1251 | 5.6s | 52% |
+| 12-24 08:15 | 12-24-ig1 'Day 15 — sky rings' (17924113965540416) | new | | |
 (12-14 refresh: '"looks 100% AI generated"' 2549 / 9.6 s, 'Nobody's gonna play this' 1695, Day 2 1403, Day 3 1363, 'BETTER swinging' 1223, 'BETTER rockets' 1173.)
 
 ### YouTube Shorts (Grapples)
 | Date (UTC) | Short | Views |
 |---|---|---|
-| 12-22 15:00 | The average player quits at 3:55. So my game now always gives you a next goal (p3RmDIqc1bI, uploaded 12-22 morning) | scheduled |
+| 12-23 15:00 | Finish 2 goals and your rope turns GOLD (YbSvFr-0E-o) | 236 in ~17 h (weakest of the 'new feature' line) |
+| 12-22 15:00 | The average player quits at 3:55. So my game now always gives you a next goal (p3RmDIqc1bI) | 618–639 in ~17–41 h |
 | 12-21 15:00 | The average player quits at 3:55. So I changed what happens when you die (ReDm_pNThYc) | **1024 / 1c in ~17 h** |
 | 12-20 15:00 | "Add physics to the weapons" — so my gun finally moves (6zrlWvVHmGM) | **869 / 2c in ~17 h** (2 'AI' comments) |
 | 12-19 15:00 | "Gravity's too strong, the swinging is choppy" — so I rebuilt the swing (y4EZ8QAJi88) | **1055 / 0c in ~17 h** (comment-quote fix = 8th 1k+ Short) |
@@ -270,6 +276,8 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 69. (12-21) **Zoom-inset of the HUD element** (crop the goal pill ×2.4 and overlay it big under the header) — makes small UI changes readable on a phone (fixes the 12-15 HUD flop: 'invisible on a phone'). Recipe in the 12-21 morning log.
 70. (12-22) **'Same swing, one thing changed — 1 or 2?'** synced OLD|NEW split with NO label of what changed (12-23 ig3): spot-the-difference + vote in one; reveal in caption. bot4 + identical setup on two versions = frame-perfect sync (verified again v28/v29).
 71. (12-22) **'Can you keep it gold?'** — once v29 is live: 'My longest golden rope streak: N rushes in one run. Beat it' (real in-game event), plus a 'Watch the rope turn gold' rewatch-bait where the goal completes WHILE the rope is on screen (needs a take where GOALS completes mid-swing: start with goal i=2 but on a low roof, so alt 50 m is reached mid-flight).
+72. (12-24) **Ring streak record (v30):** 'My best ring streak ×N — beat it' with the real HUD pill; plus a 'Ring of the day' seeded course idea for the game (same ring path for everyone that day → comparable scores, daily return reason).
+73. (12-24) **'Christmas Eve, 140 m up'** seasonal POV — a 1-day timely hook (needs a snow/lights env in the game; build only if a holiday event version is planned).
 65. (12-19) **Viewer-picks duel:** ask haters to 'name one game with better swinging', then a 'Mine vs the game you named' side-by-side swing test (record only our game + describe theirs in words — no foreign footage/brands on screen).
 14. YT POV series ideas for next days (12-04 used 'late for school'): "POV: you're late for school but you have a GRAPPLING HOOK", "POV: the elevator is broken…", "POV: you dropped your phone off the roof…".
 
@@ -285,6 +293,7 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - YouTube upload via Windsor returned "rate-limited" on every try 11-30 15:00–16:00 UTC (6 tries). If it still fails on 12-01 morning after 4 tries, send a support request with contact_windsor (category support, in English, include connector youtube, action upload_video, account 138336, error text) and note it here.
 
 ## Yandex Games
+- 2026-12-24: WebSearch — still not on yandex.ru/games.
 - 2026-12-22: WebSearch — still not on yandex.ru/games.
 - 2026-12-21: WebSearch — still not on yandex.ru/games.
 - 2026-12-20: WebSearch — still not on yandex.ru/games.
@@ -741,6 +750,20 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - **Hate → video idea:** '"Even the replies are AI"' (IG @dopamine.hacks, 12-21) → reply video: owner's REAL recorded voice/face reading a comment + the change it caused (only a human voice disproves it; ask owner for a 10 s voice memo). Game idea: in-game 'Fixed by your comments' credits list on the menu (names + fix), proves the loop inside the game.
 - TikTok: no browser in this cloud run → queue WAITING (12-04..12-23 tt1..3, 60 files).
 - Playgama: not checked (no browser). v26–v29 waiting for owner upload (v29 contains all). Repo .git ≈ 3.4+ GB → owner decision pending.
+
+## 2026-12-24 run (= delayed 12-23 morning task, resumed 07:26–08:20 UTC)
+- **Game v30 SKY RINGS** — see owner-priority block. Project still full (project_write refused) → repo only.
+- Takes (60 fps, bot4, v30, day): A vertical rockets every 220 + mix/tank + pets, roof 4, GOALS.i=2 + RUSH.n=1, 40 s (**18.8–25.4 hero: ring → 2 rings → rockets down → ring ×3 → skyline 131 m**, 13.35–16.0 gold ring (13.0–13.2 green neon wall — avoid), 0.3–2.5 roof; walls/dark 4, 26–27, 30–37), B vertical pure swing roof 1, 40 s (3.9–7.9 ring streak ×3 (some close walls), **17.9–21.4 rope → big ring pass**, 24.6–27.0 skyline 107 m), C 16:9 rockets every 300 + boss/mix, roof 3, 36 s — weak (bot at street level most of it; usable 0.3–2.9, 9.0–13.8, 19.3–21.6). DP1–5 = vertical clips on blurred 16:9 bg.
+- Made 12-24 x10 (all 60/1, frames checked, real game audio incl. ring chime): yt1 'NEW: SKY RINGS · FLY THROUGH THEM' (12.75 s), yt2 '"BRO IT'S AN AI ANSWERING THE COMMENTS TOO"' (12.25 s, real IG quote @dopamine.hacks), yt3 'HOW MANY RINGS CAN YOU CHAIN?' (11.2 s), yt16x9 'Solo dev update v30 · sky rings' 3 chapters (30.15 s, chapters at y 0.87), ig1 'Day 15 · new: sky rings' (15 s), ig2 AI-replies hater-quote (15 s), ig3 'I added 1 thing so you never get bored mid-air' (15.3 s), tt1 'POV: a ring just appeared in front of you' (whisper, 11.6 s), tt2 AI-replies quote (12.3 s), tt3 '3 rings in a row · no ground · can you?' (10 s). Every video ends with PLAY FREE CTA; captions line 1 = play link.
+- **Music log 12-24 (seeds 241–250):** yt1 synthwave 241, yt2 drill 242, yt3 hyperpop 243, yt16x9 funk 244, ig1 phonk 245, ig2 trap 246, ig3 dnb 247, tt1 jersey 248, tt2 synthwave 249, tt3 drill 250. Next run: seeds 251+. Trend check 12-23 (WebSearch): nothing new.
+- VO voices 12-24: am_puck (yt1), am_fenrir (yt2), bm_fable (yt3), am_michael (16x9, ig1), bm_george (ig2), af_bella (ig3), af_heart (tt1 whisper), am_onyx (tt2), af_nicole (tt3).
+- IG: posted **2026-12-24-ig1 'Day 15 — sky rings'** 08:15Z (media 17924113965540416). IG today: 12-23-ig3 (07:30Z, by the evening re-run) + 12-24-ig1. Evening 12-24: post **2026-12-24-ig2 (AI-replies hater-quote — the #1 IG format)** + 2026-12-24-ig3 or 2026-12-25-ig2. Never re-post 12-24-ig1.
+- YT: no upload in this run (12-24 PT quota reportedly used by the owner's 'Hook a Pet' task). **YT QUEUE top (best first):** 2026-12-24-yt2 (AI-replies hater-quote), 2026-12-21-yt2 ('"AI slop" — name ONE thing'), 2026-12-22-yt2 ('"Made by AI btw"'), 2026-12-23-yt2 ('"Nice Claude"'), 2026-12-24-yt16x9 (v30 update), 2026-12-24-yt1 (sky rings), 2026-12-23-yt16x9, 2026-12-22-yt16x9, 2026-12-24-yt3, then the rest of the 12-22 queue. 'New feature' Shorts are fading on YT (236/639) → lead with hater-quotes.
+- Stats (Windsor 12-23 08:28Z / 12-24): see tables. IG: '"Nice Claude"' 1594 / 8.1 s / 30% (best skip ever); comment-a-goal 64% skip (flop). YT p3RmDIqc1bI 618 in ~17 h; ReDm_pNThYc 1235. TikTok 12-18..22: 0 views, 0 followers.
+- Comments: YT — all Grapples comments already answered; IG — nothing new on Grapples posts (only self-comments under the owner's other animation reels); TikTok — only our link comment. Replies 0, spam 0.
+- TikTok: no browser in this cloud run → queue WAITING (12-04..12-24 tt1..3, 63 files).
+- Playgama: not checked (no browser). Live = v25 per log; v26–v30 waiting (v30 contains all).
+- Yandex Games 12-24: still not listed.
 
 ## 2026-12-23 evening run (failed on usage limit at 14:52Z, re-ran 2026-12-24 ~07:26–08:15 UTC)
 - 12-23 morning run hit the usage limit mid-way (no commit/log): it DID post IG 2026-12-23-ig1 (Day 14 golden rope, media 17962453635324023) and upload YT 2026-12-23-yt1 'Finish 2 goals and your rope turns GOLD' (08:28Z, scheduled 15:00Z). No 12-24 files were made → next morning run (12-24 08:13Z) makes 12-24 x10.
