@@ -741,3 +741,15 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - **Hate → video idea:** '"Even the replies are AI"' (IG @dopamine.hacks, 12-21) → reply video: owner's REAL recorded voice/face reading a comment + the change it caused (only a human voice disproves it; ask owner for a 10 s voice memo). Game idea: in-game 'Fixed by your comments' credits list on the menu (names + fix), proves the loop inside the game.
 - TikTok: no browser in this cloud run → queue WAITING (12-04..12-23 tt1..3, 60 files).
 - Playgama: not checked (no browser). v26–v29 waiting for owner upload (v29 contains all). Repo .git ≈ 3.4+ GB → owner decision pending.
+
+## 2026-12-23 evening run (failed on usage limit at 14:52Z, re-ran 2026-12-24 ~07:26–08:15 UTC)
+- 12-23 morning run hit the usage limit mid-way (no commit/log): it DID post IG 2026-12-23-ig1 (Day 14 golden rope, media 17962453635324023) and upload YT 2026-12-23-yt1 'Finish 2 goals and your rope turns GOLD' (08:28Z, scheduled 15:00Z). No 12-24 files were made → next morning run (12-24 08:13Z) makes 12-24 x10.
+- IG: posted 2026-12-23-ig3 'OLD or NEW rope? 1 or 2' 12-24 ~07:30Z (media 18022254341978092; 60/1 ✓; music jersey seed 237, VO af_bella). 2026-12-24-ig2 not made yet. Never re-post 12-23-ig1/ig2/ig3.
+- YT: no upload in this run (12-23 PT quota used by the morning upload; the 12-24 PT quota is taken by the owner's 'Hook a Pet' trailer task at 08:07Z → **the 12-24 morning Grapples upload will hit the 1/day limit**; queue unchanged, next: 2026-12-21-yt2 '"AI slop" — name ONE thing').
+- Owner also posts his Roblox 'Hook a Pet' trailer on grapples.game IG (12-23 18:01Z): 120 views vs ~1.2–1.6k for Grapples reels — different game/audience on this account.
+- Stats (Windsor): IG account views 12-20 4129, 12-21 3701, 12-22 4094, 12-23 partial 1425; **'"Nice Claude"' 1594 = best reel of the week** (hater-quote with a concrete claim works), 'Comment a goal' 1315, Day 14 1251, Day 13 1214; followers 4 (0 new). TikTok 12-20..23: 0 views, 0 followers.
+- Comments: IG nothing new since 12-22 (cache ~23 h). TikTok: 0 views. Replies/spam: see below.
+- TikTok: no browser in this cloud run → queue WAITING (12-04..12-23 tt1..3, 60 files).
+- Playgama: not checked (no browser). v26–v29 waiting for owner upload (v29 contains all).
+- YT (Windsor, 08:02Z 12-24): YbSvFr-0E-o (2026-12-23-yt1 golden rope) on channel, **236 views in ~17 h = weakest of the 'avg player quits' line** (p3RmDIqc1bI live goals 639, ReDm_pNThYc 1239) → the 'new feature' Shorts are fading; next upload should be a hater-quote ('"AI slop" — name ONE thing'), which kept 1k+ on YT and 1.6k on IG. Lifetime ≈ 22.0k across 43 Shorts (+≈1.1k since 12-22 evening), subs 5.
+- Comments: YT no new (only @GeometryGDasher 12-21, already answered); IG none; TikTok none. Replies 0, spam 0. New hate ideas: none.
