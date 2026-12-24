@@ -1,0 +1,9 @@
+TITLE: Solo dev update v30: sky rings — my grappling hook game keeps you in the air
+DESC: ▶ Play free in your browser: https://playgama.ai/play/jqnswxkj52ztwn
+
+Update v30 of Grapples, my free 3D browser shooter with a grappling hook.
+0:00 Sky rings — a ring appears on your flight line when you swing high
+0:10 Golden rope + gold rings, rockets from the rooftops
+0:20 Boss and the rest of the city
+Why: players quit at 3:55 on average, my goal is 5:00. Every update tries to give you a reason to stay. AI tools help with code; your comments decide what I fix.
+#indiegame #gamedev #solodev #browsergame #grapplinghook

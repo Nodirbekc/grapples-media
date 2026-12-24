@@ -1,0 +1,5 @@
+TITLE: I added sky rings to my grappling hook game 🪝 #shorts
+DESC: ▶ Play free in your browser: https://playgama.ai/play/jqnswxkj52ztwn
+
+New in v30: when you swing high, a glowing ring appears on your flight line. Fly through it for coins, chain them without touching the ground for more. Players quit at 3:55 on average — my goal is 5:00, so the sky now gives you a reason to keep swinging. Solo dev; AI tools help with code, your comments decide what changes.
+#shorts #indiegame #gamedev #solodev #browsergame #grapplinghook
