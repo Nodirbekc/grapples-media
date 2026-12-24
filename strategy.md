@@ -795,3 +795,11 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - Playgama: not checked (no browser). Live = v25 per log; v26–v31 waiting (v31 contains all).
 - Repo .git ≈ 3.9 GB after this commit → owner decision on cleanup still pending; evening report: one line.
 - Yandex Games 12-24 (2nd check): still not listed.
+
+## 2026-12-24 evening run (~14:52–15:15 UTC)
+- IG: posted **2026-12-24-ig2** '"Bro it's an AI answering the comments too"' 14:56Z (media 18136157281818496; 60/1 ✓; music trap seed 246, VO bm_george) and **2026-12-25-ig2** '"I don't like that music"' 15:12Z (media 17993760795094059; 60/1 ✓; music phonk seed 256 + own sleigh bells, VO bm_george). Morning 12-25: post **2026-12-25-ig1 (Day 16, Christmas snow)** on the 25th. Never re-post 12-24-ig1/ig2, 12-25-ig2.
+- YT: upload of 2026-12-24-yt2 refused again ('1 upload a day, 0 remain, resets midnight PT') — 12-24 PT slot = owner's Hook a Pet (rxX0KzxeN5g). No Grapples Short on 12-24. Queue unchanged; **12-25 morning: upload 2026-12-25-yt1 (Christmas snow) public — seasonal, only works on the day**; then 2026-12-24-yt2, 2026-12-25-yt2, 2026-12-21-yt2 …
+- Stats (Windsor ~14:55Z): IG account views 12-22 4094, 12-23 1512, **12-24 3500 (partial)**; **Day 15 sky rings 2412 = best IG reel so far** (vs '"Nice Claude"' 1594); OLD/NEW 1242; followers 4 (0 new). YT lifetime ≈ 22.0k across 44 videos (Windsor lag, ~no change since morning), subs 5. TikTok 12-22..23: 0 views, 0 followers, 0 profile views.
+- What worked: the 'Day N + concrete new feature + honest number (3:55)' format jumped to 2.4k on IG with v30 sky rings → keep Day N daily with a visible new mechanic.
+- Comments: YT all answered (7 in last 7 d, each has a reply); IG all answered (cache ~7 h); TikTok only our link comment. Replies 0, spam 0. New hate ideas: none.
+- TikTok: no browser in this cloud run → queue WAITING (12-04..12-25 tt1..3). Playgama: not checked (no browser); v26–v31 waiting (v31 contains all). Repo .git 3.9 GB → cleanup decision pending.
