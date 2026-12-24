@@ -38,7 +38,7 @@ fc.append("[vc]" + (",".join(flt) if flt else "null") + "[vo]")
 # music
 m = sp.get("music")
 mus = os.path.join(tmp, "m.wav")
-run(["python3", "-I", os.path.join(TOOLS, "music.py"), mus, str(total + 0.5), m.get("genre", "phonk"), str(m.get("seed", 0))])
+subprocess.run(["python3", "-I", os.path.join(TOOLS, "music.py"), mus, str(total + 0.5), m.get("genre", "phonk"), str(m.get("seed", 0))], check=True, env=dict(os.environ, **({"BELLS": "1"} if m.get("bells") else {})))
 inputs += ["-i", mus]
 vos = sp.get("vo", [])
 if vos:

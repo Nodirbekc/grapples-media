@@ -132,6 +132,20 @@ for k in range(steps):
         if s in (4, 12, 14): add(clap(), tm, 0.1, 0.9 if s != 14 else 0.5)
         if s % 2 == 0: add(hat(), tm, 0.25, 0.6)
         if s in (1, 3, 6, 9, 11, 14): add(cowbell(note(mel[(k // 2) % 8] + ch, 3)), tm, -0.2, 1.1)
+# optional seasonal layer (env BELLS=1): own synthesized sleigh-bell shaker on 8ths + bright bell tones on bar starts
+import os
+if os.environ.get('BELLS'):
+    def jingle():
+        n = noise(0.09); y = np.zeros_like(n)
+        for f in (6200, 7800, 9400): y += np.sin(2 * np.pi * f * t(0.09)) * n
+        return env(hp(y, 5000), 0.002, 0.08) * 0.10
+    def bell(fr):
+        x = t(1.2); return (np.sin(2*np.pi*fr*x) + 0.5*np.sin(2*np.pi*fr*2.76*x) + 0.25*np.sin(2*np.pi*fr*5.4*x)) * np.exp(-x*3.5) * 0.18
+    tm = 0.0; i = 0
+    while tm < dur:
+        add(jingle(), tm + rng.uniform(0, 0.008), 0.35 if i % 2 else -0.35, 1.0 if i % 2 == 0 else 0.6)
+        if i % 8 == 0: add(bell(note(mel[(i // 8) % 8], 4)), tm, 0.2)
+        tm += beat / 2; i += 1
 mix = np.stack([L, R], 1)[:int(SR * dur)]
 mix = np.stack([reverb(mix[:, 0], 0.12), reverb(mix[:, 1], 0.12)], 1)
 fade = int(SR * 1.5); mix[-fade:] *= np.linspace(1, 0, fade)[:, None]

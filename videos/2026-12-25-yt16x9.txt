@@ -1,0 +1,10 @@
+TITLE: Solo dev update v31: it snows in my grappling hook game (holiday update)
+DESC: ▶ Play free in your browser: https://playgama.ai/play/jqnswxkj52ztwn
+
+Update v31 of Grapples, my free 3D browser shooter with a grappling hook.
+0:00 Snow over the whole city + gift rings (chain 5 sky rings, the 5th is red — +250 coins)
+0:08 Rings and rockets from the rooftops
+0:14 120 m above the city
+0:22 Merry Christmas
+Why: players quit at 3:55 on average, my goal is 5:00. A ring streak of 5 gives you a reason to stay in the air longer. AI tools help with code; your comments decide what I fix.
+#indiegame #gamedev #solodev #browsergame #grapplinghook #christmas
