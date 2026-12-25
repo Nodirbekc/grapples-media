@@ -21,7 +21,7 @@ async def main(html, evf, out, dur, f0):
         await pg.goto("file://" + html); await pg.wait_for_timeout(2500)
         js = """async (a)=>{const [ev,f0,dur]=a; const X=window.__grpx, Sv=window.__grp.Save; Sv.data.sfx=true; Sv.data.music=false; window.__simT=0; X.Sfx.init(); X.Sfx.setMusic(false);
           const ctx=X.Sfx.ctx, S=X.Sfx.S, last={}; let ys=[];
-          const map={hook:['hook'],latch:['attach'],rocket:['rocket'],kill:['kill'],nade:['throwG'],focus:['focusOn'],mg:['negev'],blade:['swing'],sniper:['awp']};
+          const map={hook:['hook'],latch:['attach'],rocket:['rocket'],kill:['kill'],nade:['throwG'],focus:['focusOn'],mg:['negev'],blade:['swing'],sniper:['awp'],fw:['fw']};
           for(const [fr,k] of ev){const t=(fr-f0)/60; if(t<0||t>=dur)continue;
             if(typeof k==='string'&&k[0]==='y'){ys.push([t,parseFloat(k.slice(1))]);continue;}
             if(typeof k==='string'&&k.startsWith('ring')){window.__simT=t+0.01; S.ring&&S.ring(+k.slice(4)||1); continue;}

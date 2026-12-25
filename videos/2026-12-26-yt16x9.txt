@@ -1,0 +1,9 @@
+TITLE: Solo dev update v32: my game now celebrates you with fireworks
+DESC: ▶ Play free in your browser: https://playgama.ai/play/jqnswxkj52ztwn
+
+v32 of Grapples, my browser grappling-hook shooter:
+0:00 Finish a goal → fireworks
+0:10 Survive 5:00 → a full fireworks show (+1500 coins)
+0:20 New Year's Eve → fireworks over the city all night
+Why: the average player quits at 3:55. I want minute 5 to feel worth it. AI tools help with code; every change comes from your comments.
+#indiegame #gamedev #solodev #browsergame #grapplinghook
