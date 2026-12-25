@@ -827,3 +827,10 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - TikTok: no browser in this cloud run → queue WAITING (12-04..12-26 tt1..3, 69 files). Evening report: one line.
 - Playgama: not checked (no browser). Live = v25 per log; v26–v32 waiting (v32 contains all).
 - Repo .git ≈ 4.1+ GB after this commit → owner decision on cleanup still pending; evening report: one line.
+
+## 2026-12-25 evening run (~14:52–15:15 UTC)
+- IG: posted **2026-12-26-ig2** '"74 posts and 4 followers"' 14:53Z (media 17885771517543448; 60/1 ✓; music phonk seed 265, VO bm_george) and **2026-12-25-ig3** 'POV: Christmas morning, 120 m above the city' 15:09Z (media 17921454051492050; 60/1 ✓; music dnb seed 257 + own bells, VO af_bella) — posted on the 25th, seasonal. Morning 12-26: **2026-12-26-ig1 (Day 17, fireworks)**; evening 12-26: 2026-12-26-ig3 ('POV: you lasted 5 minutes') + 2026-12-27-ig2 if made. Never re-post 12-25-ig1/ig2/ig3, 12-26-ig2.
+- YT: PALoVehoZ5s (Christmas snow) on channel, scheduled 15:00Z, 0 views at 14:56Z → morning upload worked, none tonight. Queue unchanged (next: 2026-12-26-yt1 '74 posts' hater-quote).
+- Stats (Windsor 14:56Z): IG followers **5 (was 4 — the '74 posts' comment asked for #5, it happened)**; IG views 12-21 3701, 12-22 4094, 12-23 1512, 12-24 6259 (best day). YT Grapples lifetime ≈ 22.06k / 44 Shorts, subs 5. TikTok 12-23..25: 0 views, 0 followers (nothing posted since 12-03).
+- Comments: IG nothing new (cache ~6.5 h; @anton '74 posts' answered this morning); YT all 7 recent answered; TikTok none. Replies 0, spam 0. New hate ideas: none.
+- TikTok: no browser in this cloud run → queue WAITING. Playgama not checked; v32 waiting.
