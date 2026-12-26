@@ -1,0 +1,10 @@
+TITLE: Solo dev update v33: sky beacons — swing toward the light 🗼 (browser grappling-hook shooter)
+DESC: ▶ Play free in your browser: https://playgama.ai/play/jqnswxkj52ztwn
+
+Update v33 of my free browser grappling-hook shooter. Players quit at 3:55 on average, so every update gives you a reason to keep swinging:
+00:00 Sky beacons — a pillar of golden light on a rooftop ahead
+• swing through it → coins + fireworks, the next beacon lights up further away
+• sky rings, gift rings, golden rope and live goals still on
+• rockets from 100 m up
+AI tools (Claude) help me write the code; every feature comes from your comments. What should v34 be?
+#indiegame #gamedev #solodev #browsergame #grapplinghook
