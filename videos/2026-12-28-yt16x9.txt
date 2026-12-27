@@ -1,0 +1,10 @@
+TITLE: 4 updates in 4 days: sky rings, gifts, fireworks, beacons — solo dev week recap (browser grappling-hook shooter)
+DESC: ▶ Play free in your browser: https://playgama.ai/play/jqnswxkj52ztwn
+
+The average player quits at 3:55, so this week every update gave you one more reason to keep swinging:
+• v30 sky rings — fly through rings high above the city, chain them without touching the ground
+• v31 gift rings — every 5th ring in a streak is a red gift ring (+250)
+• v32 fireworks — goals, gifts, records and minute 5 light up the sky
+• v33 sky beacons — a pillar of golden light on a rooftop ahead; swing through it, the next one lights up further away
+AI tools (Claude) help me write the code; every feature came from your comments. Next update: you pick — city, enemies or lighting?
+#indiegame #gamedev #solodev #browsergame #grapplinghook
