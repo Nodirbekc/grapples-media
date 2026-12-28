@@ -1,0 +1,6 @@
+TITLE: Solo dev update v34: golden hour lighting — before/after (browser grappling-hook shooter)
+DESC: ▶ Play free in your browser: https://playgama.ai/play/jqnswxkj52ztwn
+
+A comment said "tell Claude to make it look better", so this update is all about light: same frame before/after, a low golden-hour sun with long shadows, warm haze, windows that glow at sunset, sun glare that hides behind buildings, blinking red lights on the tallest roofs — plus sky beacons, rockets and fireworks at golden hour.
+Free, no download, runs in the browser (desktop and phone). AI tools (Claude) help me write the code; every change comes from a comment. What should I fix next: the city or the enemies?
+#indiegame #gamedev #solodev #browsergame #grapplinghook #threejs
