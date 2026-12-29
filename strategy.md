@@ -949,3 +949,11 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - Playgama: not checked (no browser). Live = v25 per log; v26–v35 waiting (v35 contains all). Honesty risk unchanged → owner deploy of v35 is the #1 action. Dec 31 fireworks (v32+) only work for players if deployed before Dec 31 18:00.
 - Next run (12-30 morning, makes 12-31 files): NYE content — 'POV: midnight, 120 m above the city' with __FW=1 (backlog #77) + 2 emergency-floor POVs.
 - Yandex Games 12-29 (WebSearch): still not listed.
+
+## 2026-12-29 evening run (~14:53–15:10 UTC)
+- IG: posted **2026-12-29-ig3** 'POV: golden hour, one rope' 14:54Z (media 17967308448252504; 60/1 ✓; music synthwave seed 296 + bells, VO af_nicole whisper) and **2026-12-30-ig2** 'POV: power outage on the 70th floor' 15:09Z (media 17902160115413718; 60/1 ✓; music drill seed 302, VO af_bella whisper). IG today = 3 (29-ig1, 29-ig3, 30-ig2). Morning 12-30: **2026-12-30-ig1 (Day 21, WINGSUIT)**; evening 12-30: 2026-12-30-ig3 + 2026-12-31-ig2. Never re-post 12-29-ig1/ig2/ig3, 12-30-ig2.
+- YT (3/day task): today public clCMBF0c8nY = 12-29-yt1 lighting before/after (09:00Z, **418 views** in ~6 h), -5a6LpszZ_4 = 12-29-yt16x9 (12:00Z, 0 in cache). Uploaded 12-29 10:52Z, scheduled: ytsUzILgNB4 = 2026-12-30-yt1 (power outage), W-dYM1W2CuY = 2026-12-30-yt2 (wingsuit fall), PLAClrl3-k4 = 2026-12-29-yt3 (golden hour POV) → removed from YT QUEUE. nRCtCkweun8 (12-29-yt2 0 votes) still private/scheduled.
+- YT QUEUE (not uploaded, best first): 2026-12-28-yt3, 2026-12-30-yt3, 2026-12-30-yt16x9, 2026-12-28-yt16x9, 2026-12-25-yt2, 2026-12-22-yt2, 2026-12-27-yt3, 2026-12-23-yt2, 2026-12-27-yt16x9, 2026-12-26-yt3, 2026-12-24-yt1, 2026-12-26-yt16x9, 2026-12-25-yt16x9, 2026-12-24-yt16x9, 2026-12-25-yt3, 2026-12-24-yt3, 2026-12-23-yt16x9, 2026-12-22-yt16x9
+- Comments: YT nothing new since the morning reply (@TDX_Advisor thread shows 2 replies — no new top-level comments). IG none new. TikTok none. Replies 0, spam 0, new hate ideas none.
+- Stats (Windsor ~15:00Z): IG followers 6 (=), account views 12-28 3578, 12-29 partial 913. YT subs 5 (=), lifetime ~24,650 views (cache), fire-alarm POV 865. TikTok 12-27 1 view, 12-28 0, followers 0.
+- Game: no new version this evening (v35 latest, waiting for owner deploy). TikTok queue WAITING (no browser in cloud run).
