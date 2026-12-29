@@ -1,0 +1,3 @@
+TITLE: Solo dev update v35: I added a WINGSUIT to my grappling-hook game 🪽 (browser 3D shooter)
+DESC: ▶ Play free in your browser: https://playgama.ai/play/jqnswxkj52ztwn
+v35 adds a wingsuit: falling used to end your run, now you hold SPACE in the air and glide. Steer with the mouse, look down to dive, and glides over 40 m pay coins (record saved). Rings, beacons and fireworks still work mid-glide. v35 is built and going live on Playgama soon. Made by one person with AI tools — features picked from your comments. #indiegame #gamedev #solodev #browsergame

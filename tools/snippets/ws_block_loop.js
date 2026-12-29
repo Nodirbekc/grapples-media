@@ -1,0 +1,2 @@
+(function(){var g=window.__grp,wrapped=false,bl=0,last=-999;window.__WSBL=0;function L(){try{var b=window.__bot;if(b&&b.frames>0){if(!wrapped&&g.fireHook){var f=g.fireHook;g.fireHook=function(){if(bl>0)return;f();};wrapped=true;}
+var c=g.camera.position;if(bl>0){bl--;}else if(b.frames-last>(window.__WSGAP||420)&&c.y>(window.__WSMINY||24)&&g.HK.state!==2&&b.frames>90){bl=window.__WSLEN||230;last=b.frames;}window.__WSBL=bl;}}catch(e){}requestAnimationFrame(L);}L();})();
