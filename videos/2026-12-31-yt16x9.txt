@@ -1,0 +1,4 @@
+TITLE: New Year's Eve over the city — wingsuit, fireworks & a grappling hook (solo dev update v36)
+DESC: ▶ Play free in your browser: https://playgama.ai/play/jqnswxkj52ztwn
+Last update of 2026 for my free browser game Grapples. In the newest build: fireworks over the city all New Year's night, a countdown to midnight, a wingsuit for the falls between hooks, and a new daily streak that pays you for coming back. v36 is built and going live on Playgama soon. Built by one person with AI tools — tell me what to fix in 2027 👇
+#indiegame #gamedev #browsergame #grapplinghook #newyear
