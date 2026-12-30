@@ -974,3 +974,10 @@ Make a SEPARATE video for each platform every day, tuned to what wins there:
 - Playgama: not checked (no browser; bridge.playgama.com blocked by session network). Live = v25 per log; v26–v36 waiting (v36 contains all). Dec 31 countdown/fireworks only reach players if v36 is deployed before Dec 31 18:00.
 - Yandex Games 12-30 (WebSearch): still not listed.
 - Repo .git 5.3 GB (over the 3 GB note) — cleanup of posted videos >14 days still pending owner decision; not done by this run.
+
+## 2026-12-30 evening run (~14:53–15:20 UTC)
+- **WINDSOR READS STILL PAUSED** (same error: 5 accounts on Free plan, 1 included) → no stats, no comment reads on IG/YT/TikTok. vidIQ 2 credits (reset 12-31 14:46Z) → no fallback; youtube.com blocked from the cloud shell, web-fetch prompts unanswered. YT uploads of today NOT verifiable.
+- IG: posted **2026-12-30-ig3** 'POV: you jumped off the roof on purpose' ~14:54Z (media 17934664686439686; 60/1 ✓; music dnb seed 307, VO af_nicole) and **2026-12-31-ig2** 'POV: New Year's Eve, 160 m above the city' 15:10Z (media 18130551943916883; 60/1 ✓; music synthwave seed 315 + bells, VO af_bella whisper). Morning 12-31: **2026-12-31-ig1 (Day 22, v36 streak + NYE)**; evening 12-31: 2026-12-31-ig3. Never re-post 12-30-ig1/ig2/ig3, 12-31-ig2.
+- YT QUEUE unchanged from the morning line (channel list unreadable).
+- Comments: replies 0, spam 0, new hate ideas none (reads paused).
+- Game: no new version since v36 (morning). TikTok queue WAITING (no browser in cloud run).
