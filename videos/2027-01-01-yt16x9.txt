@@ -1,0 +1,4 @@
+TITLE: One solo dev, one month: every update I added to my browser game (wingsuit, bazooka, fireworks)
+DESC: ▶ Play free: https://playgama.ai/play/jqnswxkj52ztwn
+Everything I added to Grapples in December, in 30 seconds: daily streak (v36), wingsuit (v35), golden hour lighting (v34), sky beacons (v33), fireworks (v32), snow + gift rings (v31), sky rings (v30), bazooka from 100 m up. I build it solo with AI tools helping (Claude writes a lot of the code, I decide what goes in). Newest versions are going live on Playgama soon. What should I add next? Comment below.
+#indiegame #gamedev #solodev #browsergame #devlog
