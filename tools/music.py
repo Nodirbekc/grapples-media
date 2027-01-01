@@ -1,12 +1,14 @@
 # Original music generator, several trending-style genres. No samples, no copyrighted material.
 # usage: python3 -I music.py out.wav seconds genre seed
-# genres: phonk, drill, jersey, synthwave, hyperpop, trap, dnb, funk
+# genres: phonk, drill, jersey, synthwave, hyperpop, trap, dnb, funk, slowfunk (funk rendered 0.8x slower + lower + more reverb = 'slowed' edit style, 2027-01 trend)
 import numpy as np, sys
 from scipy.io import wavfile
 from scipy.signal import butter, lfilter
 SR = 44100
 out_path, dur, genre = sys.argv[1], float(sys.argv[2]), sys.argv[3]
 seed = int(sys.argv[4]) if len(sys.argv) > 4 else 0
+SLOW = 1.0
+if genre == 'slowfunk': genre = 'funk'; SLOW = 0.8; out_dur = dur; dur = dur * SLOW + 0.2
 rng = np.random.default_rng(seed)
 N = int(SR * dur) + SR
 L = np.zeros(N); R = np.zeros(N)
@@ -147,6 +149,10 @@ if os.environ.get('BELLS'):
         if i % 8 == 0: add(bell(note(mel[(i // 8) % 8], 4)), tm, 0.2)
         tm += beat / 2; i += 1
 mix = np.stack([L, R], 1)[:int(SR * dur)]
+if SLOW != 1.0:
+    from scipy.signal import resample
+    mix = resample(mix, int(len(mix) / SLOW), axis=0)[:int(SR * out_dur)]
+    mix = np.stack([reverb(mix[:, 0], 0.22, 2.2), reverb(mix[:, 1], 0.22, 2.2)], 1)
 mix = np.stack([reverb(mix[:, 0], 0.12), reverb(mix[:, 1], 0.12)], 1)
 fade = int(SR * 1.5); mix[-fade:] *= np.linspace(1, 0, fade)[:, None]
 mix = np.tanh(mix * 1.4 / (np.max(np.abs(mix)) + 1e-9)) * 0.85
