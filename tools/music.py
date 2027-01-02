@@ -1,6 +1,6 @@
 # Original music generator, several trending-style genres. No samples, no copyrighted material.
 # usage: python3 -I music.py out.wav seconds genre seed
-# genres: phonk, drill, jersey, synthwave, hyperpop, trap, dnb, funk, slowfunk (funk rendered 0.8x slower + lower + more reverb = 'slowed' edit style, 2027-01 trend)
+# genres: phonk, drill, jersey, synthwave, hyperpop, trap, dnb, funk, slowfunk (funk rendered 0.8x slower + lower + more reverb = 'slowed' edit style, 2027-01 trend), electro (own 80s electro/italo 'electro edit' style: four-on-floor, offbeat octave bass, arp — gameplay-clip trend 2027-01)
 import numpy as np, sys
 from scipy.io import wavfile
 from scipy.signal import butter, lfilter
@@ -69,7 +69,8 @@ cfg = {
     'hyperpop':  dict(bpm=(150, 165), scale='minor'),
     'trap':      dict(bpm=(130, 145), scale='minor'),
     'dnb':       dict(bpm=(170, 175), scale='minor'),
-    'funk':      dict(bpm=(128, 134), scale='phrygian'),  # Brazilian phonk / funk-style (2026 Shorts trend), own synthesis
+    'funk':      dict(bpm=(128, 134), scale='phrygian'),
+    'electro':   dict(bpm=(122, 128), scale='minor'),  # Brazilian phonk / funk-style (2026 Shorts trend), own synthesis
 }[genre]
 bpm = rng.uniform(*cfg['bpm']); beat = 60 / bpm; st = beat / 4
 root = 55 * 2 ** (rng.integers(0, 12) / 12)  # A1..G#2
@@ -134,6 +135,13 @@ for k in range(steps):
         if s in (4, 12, 14): add(clap(), tm, 0.1, 0.9 if s != 14 else 0.5)
         if s % 2 == 0: add(hat(), tm, 0.25, 0.6)
         if s in (1, 3, 6, 9, 11, 14): add(cowbell(note(mel[(k // 2) % 8] + ch, 3)), tm, -0.2, 1.1)
+    elif genre == 'electro':
+        if s % 4 == 0 and not intro: add(kick(1.1, 0.3), tm)
+        if s in (4, 12): add(clap(), tm, 0.0, 0.8)
+        if s % 4 == 2: add(hat(True), tm, 0.25, 0.7)
+        add(lp(saw(note(ch, 1 if s % 2 == 0 else 2), st * 0.8, 0.004), 1400) * (0.22 if s % 2 else 0.16), tm)
+        arp = [0, 2, 4, 7, 9, 7, 4, 2][s % 8]; add(pluck(note(ch + arp, 3), 0.18, 5000), tm, 0.35 if s % 2 else -0.35, 0.8)
+        if s == 0: add(pad(note(ch, 2), beat * 4) * 0.8, tm)
 # optional seasonal layer (env BELLS=1): own synthesized sleigh-bell shaker on 8ths + bright bell tones on bar starts
 import os
 if os.environ.get('BELLS'):
