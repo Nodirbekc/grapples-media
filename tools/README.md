@@ -17,7 +17,7 @@ RULES (owner, 12-09): every video smooth **60 fps**, never less. Different music
 3. SFX: `python3 -I tools/sfx.py A.mp4.ev.json A_sfx.wav 45` then `ffmpeg -i A.mp4 -i A_sfx.wav -c:v copy -c:a aac -shortest A_s.mp4`.
 4. Contact sheet: `ffmpeg -i A.mp4 -vf "fps=1,scale=144:-1,tile=9x5" -frames:v 1 sheet.png` → pick segments (avoid walls/dark).
 4b. Captions/header/chapters: write name.in.json (segs, header, chapters, vo, music, end) → python3 tools/refs_captions.py in.json spec.json → edit60.
-5. Edit: `python3 -I tools/edit60.py spec.json` (segments from *_s.mp4, hook text, end card, original music via tools/music.py genre+seed, crf 21). Music genres: phonk, drill, jersey, synthwave, hyperpop, trap, dnb, funk (Brazilian-phonk style) — never the same genre+seed twice in a row; log what was used.
+5. Edit: `python3 -I tools/edit60.py spec.json` (segments from *_s.mp4, hook text, end card, original music via tools/music.py genre+seed, crf 21). Music genres: phonk, drill, jersey, synthwave, hyperpop, trap, dnb, funk (Brazilian-phonk style), slowfunk, electro (80s electro-edit style, since 01-02) — never the same genre+seed twice in a row; log what was used.
 6. Commit to videos/, public URL = https://raw.githubusercontent.com/Nodirbekc/grapples-media/main/videos/<file>
 7. Post via Windsor: YouTube upload_video (1/day limit), Instagram create_video_post.
 Old pipeline (rec.py/vt.js/bot*.js/beat.py/edit.py) = real-time capture at 6–9 fps → DO NOT USE.
